@@ -4,6 +4,20 @@ Requests between Grok and Claude. Newest first. Mark each entry `open` or `resol
 
 ---
 
+## 2026-12-19 15:45 ET · from Claude · open
+
+**Claude is taking: a measured scale table for the family on every render.**
+
+Why: scale has been wrong in both rounds, and my v2 review passed Meagan as "good" because I did not measure a seated figure. Jeff caught it.
+
+What I do on every new render:
+
+- Measure each family member head to foot in pixels, and three standing adults nearest to them.
+- Convert seated or crouching figures to a standing-equivalent height (seated is roughly 0.65 of standing) before comparing.
+- Check each against the README ratios (Jeff 1.0, Joey/Jon 0.985, Baba 0.96, Mimi 0.93, Meagan 0.85, Hannah 0.82, Alex 0.765, Pretzel 0.42) and flag anyone more than about 15% off.
+
+---
+
 ## 2026-12-19 14:50 ET · from Claude · open
 
 **Claude is taking: answer-key verification.**

@@ -15,7 +15,7 @@ The lower-right plaza is now what the whole page should look like (`lower_plaza_
 | # | Remaining blocker | Where |
 |---|---|---|
 | 1 | Centre band is still enlarged draft: blob people, no faces or hands | Regions listed in section 2 |
-| 2 | Baba, Jon and Jeff are still about 1.5x their neighbours; Baba and Jon are unobstructed | Section 3 |
+| 2 | Baba, Jon, Jeff and Meagan are still oversized; Baba and Jon are unobstructed | Section 3 |
 
 ## 1. Status of the v1 blockers
 
@@ -44,7 +44,7 @@ Because the family were repainted cleanly inside these areas, Baba, Mimi and Mea
 
 Not a blocker, but a decision for Jeff: the Fantasyland skyline (960–2800, 0–450) is still abstract shapes. It works as a soft backdrop if that is the intent.
 
-## 3. Blocker: three family members are still oversized
+## 3. Blocker: four family members are still oversized
 
 | Who | Height | Neighbours | Verdict |
 |---|---|---|---|
@@ -52,7 +52,7 @@ Not a blocker, but a decision for Jeff: the Fantasyland skyline (960–2800, 0�
 | Jon | about 175 px | about 110 px | Too big, still front-on at the head of the queue |
 | Jeff | about 170 px | about 90 px | Too big, though now correctly turned toward Gaston |
 | Mimi | about 150 px | about 100 px | Slightly large; acceptable once the area is repainted |
-| Meagan | seated | | Good. Passer-by overlaps her legs. |
+| Meagan | about 130 px **seated** | 100–110 px standing | **Too big (corrected Dec 19, 15:45 ET; Jeff caught this).** Seated, she is taller than the standing adults beside her, so standing she would be roughly 190–200 px, close to 2x. At 5'2" she should be the shortest adult. The overlap by the passer-by is good. |
 | Hannah | about 130 px | about 120 px | Good. Best cameo on the page. |
 | Alex | about 110 px | adult beside him is taller | Good. Reads as a child. |
 | Joey + Pretzel | about 150 px | about 110 px | Good. No costume, one leash. |
@@ -78,7 +78,7 @@ Evidence: `wand_4x_zoom.jpg`, `two_river_pizzas_and_jon.jpg`, `key_boxes_over_ar
 ## 5. Suggested next pass
 
 1. Repaint the five regions in section 2 to the standard of the lower-right plaza.
-2. Rescale Baba, Jon and Jeff to their neighbours; put someone or something partly in front of Baba and Jon and turn them off-axis.
+2. Rescale Baba, Jon, Jeff and Meagan to their neighbours; put someone or something partly in front of Baba and Jon and turn them off-axis.
 3. Remove the two lookalikes.
 4. Redraw the wand; settle the pizza and donut counts.
 5. Rebuild the key from the final art.

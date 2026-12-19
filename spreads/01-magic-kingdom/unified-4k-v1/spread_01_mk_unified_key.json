@@ -1,0 +1,448 @@
+{
+  "spread": "01-magic-kingdom-unified",
+  "resolution": [
+    3840,
+    2160
+  ],
+  "image_4k": "/workspace/wheres-baba/final/spread_01_mk_unified_4k.png",
+  "preview_1080p": "/workspace/wheres-baba/final/spread_01_mk_unified_preview.png",
+  "targets": [
+    {
+      "id": "F1_Baba",
+      "category": "family",
+      "label": "F1: Baba (pretzel, Main St)",
+      "cx": 2035,
+      "cy": 1840,
+      "box": [
+        1960,
+        1740,
+        2110,
+        1940
+      ],
+      "norm_center": [
+        0.5299,
+        0.8519
+      ],
+      "norm_box": [
+        0.5104,
+        0.8056,
+        0.5495,
+        0.8981
+      ]
+    },
+    {
+      "id": "F2_Mimi",
+      "category": "family",
+      "label": "F2: Mimi (itinerary map, Hub W)",
+      "cx": 1665,
+      "cy": 1220,
+      "box": [
+        1590,
+        1130,
+        1740,
+        1310
+      ],
+      "norm_center": [
+        0.4336,
+        0.5648
+      ],
+      "norm_box": [
+        0.4141,
+        0.5231,
+        0.4531,
+        0.6065
+      ]
+    },
+    {
+      "id": "F3_Jeff_Gaston",
+      "category": "family",
+      "label": "F3: Jeff + Gaston juggling eggs",
+      "cx": 2700,
+      "cy": 1060,
+      "box": [
+        2560,
+        960,
+        2840,
+        1160
+      ],
+      "norm_center": [
+        0.7031,
+        0.4907
+      ],
+      "norm_box": [
+        0.6667,
+        0.4444,
+        0.7396,
+        0.537
+      ]
+    },
+    {
+      "id": "F4_Meagan",
+      "category": "family",
+      "label": "F4: Meagan (LEGO castle, Hub E)",
+      "cx": 2070,
+      "cy": 1175,
+      "box": [
+        1995,
+        1095,
+        2150,
+        1255
+      ],
+      "norm_center": [
+        0.5391,
+        0.544
+      ],
+      "norm_box": [
+        0.5195,
+        0.5069,
+        0.5599,
+        0.581
+      ]
+    },
+    {
+      "id": "F5_Hannah",
+      "category": "family",
+      "label": "F5: Hannah (dancing, Main St SE)",
+      "cx": 3115,
+      "cy": 1860,
+      "box": [
+        3045,
+        1785,
+        3185,
+        1935
+      ],
+      "norm_center": [
+        0.8112,
+        0.8611
+      ],
+      "norm_box": [
+        0.793,
+        0.8264,
+        0.8294,
+        0.8958
+      ]
+    },
+    {
+      "id": "F6_Alex",
+      "category": "family",
+      "label": "F6: Alex (wand, Villains Land)",
+      "cx": 1205,
+      "cy": 860,
+      "box": [
+        1135,
+        780,
+        1275,
+        940
+      ],
+      "norm_center": [
+        0.3138,
+        0.3981
+      ],
+      "norm_box": [
+        0.2956,
+        0.3611,
+        0.332,
+        0.4352
+      ]
+    },
+    {
+      "id": "F7_Joey_Pretzel",
+      "category": "family",
+      "label": "F7: Joey + Pretzel (no costume, 1 leash)",
+      "cx": 1105,
+      "cy": 1945,
+      "box": [
+        1010,
+        1865,
+        1210,
+        2025
+      ],
+      "norm_center": [
+        0.2878,
+        0.9005
+      ],
+      "norm_box": [
+        0.263,
+        0.8634,
+        0.3151,
+        0.9375
+      ]
+    },
+    {
+      "id": "F8_Jon",
+      "category": "family",
+      "label": "F8: Jon (no sunglasses, 2 Dole Whips)",
+      "cx": 325,
+      "cy": 1875,
+      "box": [
+        255,
+        1790,
+        395,
+        1960
+      ],
+      "norm_center": [
+        0.0846,
+        0.8681
+      ],
+      "norm_box": [
+        0.0664,
+        0.8287,
+        0.1029,
+        0.9074
+      ]
+    },
+    {
+      "id": "B1_PinkDonut",
+      "category": "bonus",
+      "label": "B1: Pretzel's bitten pink donut",
+      "cx": 1932,
+      "cy": 1105,
+      "box": [
+        1885,
+        1060,
+        1980,
+        1150
+      ],
+      "norm_center": [
+        0.5031,
+        0.5116
+      ],
+      "norm_box": [
+        0.4909,
+        0.4907,
+        0.5156,
+        0.5324
+      ]
+    },
+    {
+      "id": "B2_MagicWand",
+      "category": "bonus",
+      "label": "B2: Alex's magic wand (bridge)",
+      "cx": 1900,
+      "cy": 960,
+      "box": [
+        1835,
+        905,
+        1965,
+        1015
+      ],
+      "norm_center": [
+        0.4948,
+        0.4444
+      ],
+      "norm_box": [
+        0.4779,
+        0.419,
+        0.5117,
+        0.4699
+      ]
+    },
+    {
+      "id": "B3_ShoesCompact",
+      "category": "bonus",
+      "label": "B3: Dance shoes + pink compact",
+      "cx": 3605,
+      "cy": 1750,
+      "box": [
+        3545,
+        1695,
+        3665,
+        1805
+      ],
+      "norm_center": [
+        0.9388,
+        0.8102
+      ],
+      "norm_box": [
+        0.9232,
+        0.7847,
+        0.9544,
+        0.8356
+      ]
+    },
+    {
+      "id": "B4_MiniVacuum",
+      "category": "bonus",
+      "label": "B4: Mimi's mini table vacuum",
+      "cx": 2700,
+      "cy": 925,
+      "box": [
+        2640,
+        875,
+        2760,
+        975
+      ],
+      "norm_center": [
+        0.7031,
+        0.4282
+      ],
+      "norm_box": [
+        0.6875,
+        0.4051,
+        0.7188,
+        0.4514
+      ]
+    },
+    {
+      "id": "B5_AirPods",
+      "category": "bonus",
+      "label": "B5: Baba's white AirPods case",
+      "cx": 708,
+      "cy": 1720,
+      "box": [
+        655,
+        1665,
+        760,
+        1775
+      ],
+      "norm_center": [
+        0.1844,
+        0.7963
+      ],
+      "norm_box": [
+        0.1706,
+        0.7708,
+        0.1979,
+        0.8218
+      ]
+    },
+    {
+      "id": "B6a_PizzaRocket",
+      "category": "bonus",
+      "label": "B6a: Pizza slice (Rocket base)",
+      "cx": 3545,
+      "cy": 635,
+      "box": [
+        3495,
+        585,
+        3595,
+        685
+      ],
+      "norm_center": [
+        0.9232,
+        0.294
+      ],
+      "norm_box": [
+        0.9102,
+        0.2708,
+        0.9362,
+        0.3171
+      ]
+    },
+    {
+      "id": "B6b_PizzaRiverRock",
+      "category": "bonus",
+      "label": "B6b: Pizza slice (River rock)",
+      "cx": 625,
+      "cy": 1895,
+      "box": [
+        575,
+        1845,
+        675,
+        1945
+      ],
+      "norm_center": [
+        0.1628,
+        0.8773
+      ],
+      "norm_box": [
+        0.1497,
+        0.8542,
+        0.1758,
+        0.9005
+      ]
+    },
+    {
+      "id": "B6c_PizzaShopRoof",
+      "category": "bonus",
+      "label": "B6c: Pizza slice (Main St roof)",
+      "cx": 2665,
+      "cy": 1365,
+      "box": [
+        2615,
+        1315,
+        2715,
+        1415
+      ],
+      "norm_center": [
+        0.694,
+        0.6319
+      ],
+      "norm_box": [
+        0.681,
+        0.6088,
+        0.707,
+        0.6551
+      ]
+    },
+    {
+      "id": "E1_FrozenWalt",
+      "category": "easter_egg",
+      "label": "E1: Frozen Walt cryo-jar + PC",
+      "cx": 3370,
+      "cy": 965,
+      "box": [
+        3270,
+        875,
+        3470,
+        1055
+      ],
+      "norm_center": [
+        0.8776,
+        0.4468
+      ],
+      "norm_box": [
+        0.8516,
+        0.4051,
+        0.9036,
+        0.4884
+      ]
+    },
+    {
+      "id": "E2_DapperDans",
+      "category": "easter_egg",
+      "label": "E2: Dapper Dans quartet",
+      "cx": 2995,
+      "cy": 1435,
+      "box": [
+        2880,
+        1330,
+        3115,
+        1540
+      ],
+      "norm_center": [
+        0.7799,
+        0.6644
+      ],
+      "norm_box": [
+        0.75,
+        0.6157,
+        0.8112,
+        0.713
+      ]
+    },
+    {
+      "id": "E3_DrummingJanitors",
+      "category": "easter_egg",
+      "label": "E3: 2 Drumming Custodians",
+      "cx": 3290,
+      "cy": 1885,
+      "box": [
+        3160,
+        1775,
+        3420,
+        1995
+      ],
+      "norm_center": [
+        0.8568,
+        0.8727
+      ],
+      "norm_box": [
+        0.8229,
+        0.8218,
+        0.8906,
+        0.9236
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "spread": "Spread 01: Magic Kingdom",
+  "resolution": {
+    "width": 3840,
+    "height": 2160
+  },
+  "file_4k": "/workspace/wheres-baba/final/spread_01_magic_kingdom_iso_4k.png",
+  "file_preview": "/workspace/wheres-baba/final/spread_01_magic_kingdom_iso_preview.png",
+  "targets": [
+    {
+      "id": "fam_baba",
+      "category": "family",
+      "name": "Baba (biting pretzel)",
+      "zone": "Central Hub (Row 1, Col 1)",
+      "bbox": [
+        2130,
+        865,
+        2320,
+        1185
+      ],
+      "bbox_norm": [
+        0.5547,
+        0.4005,
+        0.6042,
+        0.5486
+      ]
+    },
+    {
+      "id": "fam_mimi",
+      "category": "family",
+      "name": "Mimi / Lori (Wigs & Toppers)",
+      "zone": "Cinderella Castle Plaza (Row 0, Col 1)",
+      "bbox": [
+        1630,
+        190,
+        1890,
+        520
+      ],
+      "bbox_norm": [
+        0.4245,
+        0.088,
+        0.4922,
+        0.2407
+      ]
+    },
+    {
+      "id": "fam_jeff",
+      "category": "family",
+      "name": "Jeff (Go Bills shirt, filming Gaston)",
+      "zone": "Gaston's Tavern (Row 1, Col 2)",
+      "bbox": [
+        3085,
+        920,
+        3295,
+        1255
+      ],
+      "bbox_norm": [
+        0.8034,
+        0.4259,
+        0.8581,
+        0.581
+      ]
+    },
+    {
+      "id": "fam_meagan",
+      "category": "family",
+      "name": "Meagan (building Disney castle LEGO)",
+      "zone": "Adventureland (Row 1, Col 0)",
+      "bbox": [
+        690,
+        875,
+        1020,
+        1200
+      ],
+      "bbox_norm": [
+        0.1797,
+        0.4051,
+        0.2656,
+        0.5556
+      ]
+    },
+    {
+      "id": "fam_hannah",
+      "category": "family",
+      "name": "Hannah (dancing on Main Street)",
+      "zone": "Main Street Center (Row 2, Col 1)",
+      "bbox": [
+        1620,
+        1645,
+        1810,
+        1930
+      ],
+      "bbox_norm": [
+        0.4219,
+        0.7616,
+        0.4714,
+        0.8935
+      ]
+    },
+    {
+      "id": "fam_alex",
+      "category": "family",
+      "name": "Alex (glowing wand in Villains Land)",
+      "zone": "Villains Land (Row 0, Col 0)",
+      "bbox": [
+        540,
+        325,
+        705,
+        535
+      ],
+      "bbox_norm": [
+        0.1406,
+        0.1505,
+        0.1836,
+        0.2477
+      ]
+    },
+    {
+      "id": "fam_joey_jon",
+      "category": "family",
+      "name": "Joey & Jon (Jon NO sunglasses!)",
+      "zone": "Tomorrowland (Row 0, Col 2)",
+      "bbox": [
+        3070,
+        200,
+        3330,
+        480
+      ],
+      "bbox_norm": [
+        0.7995,
+        0.0926,
+        0.8672,
+        0.2222
+      ]
+    },
+    {
+      "id": "fam_pretzel",
+      "category": "family",
+      "name": "Pretzel (no costume, single red leash)",
+      "zone": "Main Street West (Row 2, Col 0)",
+      "bbox": [
+        410,
+        1790,
+        665,
+        2015
+      ],
+      "bbox_norm": [
+        0.1068,
+        0.8287,
+        0.1732,
+        0.9329
+      ]
+    },
+    {
+      "id": "item_wand",
+      "category": "bonus_item",
+      "name": "Alex's Magic Wand (thorny planter)",
+      "zone": "Villains Land (Row 0, Col 0)",
+      "bbox": [
+        230,
+        505,
+        465,
+        705
+      ],
+      "bbox_norm": [
+        0.0599,
+        0.2338,
+        0.1211,
+        0.3264
+      ]
+    },
+    {
+      "id": "item_vacuum",
+      "category": "bonus_item",
+      "name": "Mimi's Mini Table Vacuum",
+      "zone": "Cinderella Castle Plaza (Row 0, Col 1)",
+      "bbox": [
+        2190,
+        405,
+        2365,
+        565
+      ],
+      "bbox_norm": [
+        0.5703,
+        0.1875,
+        0.6159,
+        0.2616
+      ]
+    },
+    {
+      "id": "item_airpods",
+      "category": "bonus_item",
+      "name": "Baba's AirPods (bench)",
+      "zone": "Tomorrowland (Row 0, Col 2)",
+      "bbox": [
+        3060,
+        480,
+        3220,
+        610
+      ],
+      "bbox_norm": [
+        0.7969,
+        0.2222,
+        0.8385,
+        0.2824
+      ]
+    },
+    {
+      "id": "item_pizza_1",
+      "category": "bonus_item",
+      "name": "Pepperoni Pizza Slice (dock crate)",
+      "zone": "Adventureland (Row 1, Col 0)",
+      "bbox": [
+        350,
+        1150,
+        515,
+        1300
+      ],
+      "bbox_norm": [
+        0.0911,
+        0.5324,
+        0.1341,
+        0.6019
+      ]
+    },
+    {
+      "id": "item_donut",
+      "category": "bonus_item",
+      "name": "Pretzel's Bitten Pink Donut (bench)",
+      "zone": "Main Street West (Row 2, Col 0)",
+      "bbox": [
+        990,
+        1850,
+        1215,
+        2015
+      ],
+      "bbox_norm": [
+        0.2578,
+        0.8565,
+        0.3164,
+        0.9329
+      ]
+    },
+    {
+      "id": "item_dance_shoes",
+      "category": "bonus_item",
+      "name": "Hannah's Dance Shoes & Compact",
+      "zone": "Main Street Center (Row 2, Col 1)",
+      "bbox": [
+        1380,
+        1800,
+        1600,
+        2005
+      ],
+      "bbox_norm": [
+        0.3594,
+        0.8333,
+        0.4167,
+        0.9282
+      ]
+    },
+    {
+      "id": "item_pizza_2",
+      "category": "bonus_item",
+      "name": "Bonus Pepperoni Pizza Slice (cafe)",
+      "zone": "Main Street East (Row 2, Col 2)",
+      "bbox": [
+        2875,
+        1525,
+        3095,
+        1740
+      ],
+      "bbox_norm": [
+        0.7487,
+        0.706,
+        0.806,
+        0.8056
+      ]
+    },
+    {
+      "id": "egg_villains",
+      "category": "easter_egg",
+      "name": "Villains Land (Maleficent & Ursula)",
+      "zone": "Top-Left (Row 0, Col 0)",
+      "bbox": [
+        20,
+        20,
+        960,
+        540
+      ],
+      "bbox_norm": [
+        0.0052,
+        0.0093,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "id": "egg_walt_jar",
+      "category": "easter_egg",
+      "name": "Frozen Walt Head in Cryo-Jar",
+      "zone": "Tomorrowland (Row 0, Col 2)",
+      "bbox": [
+        2750,
+        185,
+        3060,
+        515
+      ],
+      "bbox_norm": [
+        0.7161,
+        0.0856,
+        0.7969,
+        0.2384
+      ]
+    },
+    {
+      "id": "egg_janitors",
+      "category": "easter_egg",
+      "name": "Drumming Janitors (upside-down cans)",
+      "zone": "Central Hub (Row 1, Col 1)",
+      "bbox": [
+        1730,
+        1000,
+        2170,
+        1345
+      ],
+      "bbox_norm": [
+        0.4505,
+        0.463,
+        0.5651,
+        0.6227
+      ]
+    },
+    {
+      "id": "egg_gaston",
+      "category": "easter_egg",
+      "name": "Jeff Filming Gaston Juggling 5 Eggs",
+      "zone": "Gaston's Tavern (Row 1, Col 2)",
+      "bbox": [
+        3075,
+        830,
+        3550,
+        1280
+      ],
+      "bbox_norm": [
+        0.8008,
+        0.3843,
+        0.9245,
+        0.5926
+      ]
+    },
+    {
+      "id": "egg_dapper_dans",
+      "category": "easter_egg",
+      "name": "Dapper Dans Barbershop Quartet",
+      "zone": "Main Street Center (Row 2, Col 1)",
+      "bbox": [
+        1395,
+        1550,
+        1660,
+        1825
+      ],
+      "bbox_norm": [
+        0.3633,
+        0.7176,
+        0.4323,
+        0.8449
+      ]
+    }
+  ]
+}

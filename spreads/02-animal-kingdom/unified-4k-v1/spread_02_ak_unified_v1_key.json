@@ -1,0 +1,492 @@
+{
+ "spread": "02-animal-kingdom",
+ "version": "unified-4k-v1",
+ "dimensions": {
+  "width": 3840,
+  "height": 2160
+ },
+ "target_count": 20,
+ "image": "spread_02_ak_unified_4k_v1.png",
+ "targets": [
+  {
+   "id": "F1",
+   "category": "family",
+   "name": "Baba (gray hair & beard, black starburst tee, blue cargo shorts, rust sneakers, biting twisted soft pretzel; 3/4 view)",
+   "box": [
+    806,
+    705,
+    868,
+    829
+   ],
+   "zone": "Africa / Harambe village, beside the street drummers",
+   "center": [
+    837,
+    767
+   ],
+   "size": [
+    62,
+    124
+   ],
+   "norm_center": [
+    0.218,
+    0.3551
+   ]
+  },
+  {
+   "id": "F2",
+   "category": "family",
+   "name": "Mimi / Lori (short brown hair, gray-blue shirt, white capris, reading folded trip itinerary map)",
+   "box": [
+    2192,
+    834,
+    2246,
+    918
+   ],
+   "zone": "Discovery Island, east side of the Tree of Life plaza",
+   "center": [
+    2219,
+    876
+   ],
+   "size": [
+    54,
+    84
+   ],
+   "norm_center": [
+    0.5779,
+    0.4056
+   ]
+  },
+  {
+   "id": "F3",
+   "category": "family",
+   "name": "Jeff (bald, beard, royal-blue Bills shirt, jeans, photographing the Harambe scene; 3/4 view)",
+   "box": [
+    840,
+    574,
+    896,
+    683
+   ],
+   "zone": "Africa / Harambe market",
+   "center": [
+    868,
+    628
+   ],
+   "size": [
+    56,
+    109
+   ],
+   "norm_center": [
+    0.226,
+    0.2907
+   ]
+  },
+  {
+   "id": "F4",
+   "category": "family",
+   "name": "Meagan (seated on wooden bench, glasses, wavy brown hair, blue tee, rolled jeans, blue sneakers, building a tiny LEGO set)",
+   "box": [
+    1692,
+    1050,
+    1726,
+    1120
+   ],
+   "zone": "Discovery Island plaza, bench south-east of the Tree of Life",
+   "center": [
+    1709,
+    1085
+   ],
+   "size": [
+    34,
+    70
+   ],
+   "norm_center": [
+    0.4451,
+    0.5023
+   ]
+  },
+  {
+   "id": "F5",
+   "category": "family",
+   "name": "Hannah (long wavy hair, pink tee, denim shorts, dancing beside the Harambe street drummers)",
+   "box": [
+    926,
+    664,
+    976,
+    755
+   ],
+   "zone": "Africa / Harambe street drummers",
+   "center": [
+    951,
+    709
+   ],
+   "size": [
+    50,
+    91
+   ],
+   "norm_center": [
+    0.2477,
+    0.3282
+   ]
+  },
+  {
+   "id": "F6",
+   "category": "family",
+   "name": "Alex (Mickey-ear hat, white castle tee, pointing white star-tipped wand toward Expedition Everest; child scale, no glow)",
+   "box": [
+    2346,
+    382,
+    2422,
+    477
+   ],
+   "zone": "Asia, path below Expedition Everest",
+   "center": [
+    2384,
+    429
+   ],
+   "size": [
+    76,
+    95
+   ],
+   "norm_center": [
+    0.6208,
+    0.1986
+   ]
+  },
+  {
+   "id": "F7",
+   "category": "family",
+   "name": "Joey & Pretzel (Joey: blue cap, glasses, beard, blue plaid shirt, dark shorts, blue sneakers; Pretzel: curly reddish-brown goldendoodle, no costume, single short red leash; walking inside wooden footbridge with railings on both sides)",
+   "box": [
+    2476,
+    1084,
+    2604,
+    1203
+   ],
+   "zone": "Discovery River wooden footbridge, lower-right of the Tree of Life",
+   "center": [
+    2540,
+    1143
+   ],
+   "size": [
+    128,
+    119
+   ],
+   "norm_center": [
+    0.6615,
+    0.5292
+   ]
+  },
+  {
+   "id": "F8",
+   "category": "family",
+   "name": "Jon (beard, no sunglasses, olive tee, jeans, carrying two tropical drinks)",
+   "box": [
+    1006,
+    1730,
+    1064,
+    1836
+   ],
+   "zone": "Pandora / lower-left boardwalk by the river",
+   "center": [
+    1035,
+    1783
+   ],
+   "size": [
+    58,
+    106
+   ],
+   "norm_center": [
+    0.2695,
+    0.8255
+   ]
+  },
+  {
+   "id": "B1",
+   "category": "bonus_item",
+   "name": "Pretzel's bitten pink-frosted donut plush toy (on mossy rock beside Pandora bridge)",
+   "box": [
+    648,
+    1911,
+    702,
+    1964
+   ],
+   "zone": "Pandora bridge, far left",
+   "center": [
+    675,
+    1937
+   ],
+   "size": [
+    54,
+    53
+   ],
+   "norm_center": [
+    0.1758,
+    0.8968
+   ]
+  },
+  {
+   "id": "B2",
+   "category": "bonus_item",
+   "name": "Alex's magic wand lying on a wooden bench (no glow)",
+   "box": [
+    1476,
+    1142,
+    1544,
+    1167
+   ],
+   "zone": "Discovery Island bench south of the Tree of Life",
+   "center": [
+    1510,
+    1154
+   ],
+   "size": [
+    68,
+    25
+   ],
+   "norm_center": [
+    0.3932,
+    0.5343
+   ]
+  },
+  {
+   "id": "B3",
+   "category": "bonus_item",
+   "name": "Hannah's black dance shoes & pink makeup compact (DinoLand dig pit)",
+   "box": [
+    2946,
+    1615,
+    3071,
+    1674
+   ],
+   "zone": "DinoLand U.S.A. fossil dig",
+   "center": [
+    3008,
+    1644
+   ],
+   "size": [
+    125,
+    59
+   ],
+   "norm_center": [
+    0.7833,
+    0.7611
+   ]
+  },
+  {
+   "id": "B4",
+   "category": "bonus_item",
+   "name": "Mimi's mini table vacuum on a wooden bench",
+   "box": [
+    1632,
+    1148,
+    1687,
+    1202
+   ],
+   "zone": "Discovery Island bench south of the Tree of Life",
+   "center": [
+    1659,
+    1175
+   ],
+   "size": [
+    55,
+    54
+   ],
+   "norm_center": [
+    0.432,
+    0.544
+   ]
+  },
+  {
+   "id": "B5",
+   "category": "bonus_item",
+   "name": "Baba's small white AirPods case on the Pandora boardwalk",
+   "box": [
+    818,
+    1951,
+    861,
+    1986
+   ],
+   "zone": "Pandora boardwalk, lower left",
+   "center": [
+    839,
+    1968
+   ],
+   "size": [
+    43,
+    35
+   ],
+   "norm_center": [
+    0.2185,
+    0.9111
+   ]
+  },
+  {
+   "id": "B6a",
+   "category": "bonus_item",
+   "name": "Pepperoni pizza slice #1 (DinoLand dig pit)",
+   "box": [
+    3079,
+    1641,
+    3117,
+    1682
+   ],
+   "zone": "DinoLand U.S.A. fossil dig",
+   "center": [
+    3098,
+    1661
+   ],
+   "size": [
+    38,
+    41
+   ],
+   "norm_center": [
+    0.8068,
+    0.769
+   ]
+  },
+  {
+   "id": "B6b",
+   "category": "bonus_item",
+   "name": "Pepperoni pizza slice #2 (savanna ground near safari truck)",
+   "box": [
+    307,
+    482,
+    369,
+    521
+   ],
+   "zone": "Africa / Kilimanjaro Safaris savanna",
+   "center": [
+    338,
+    501
+   ],
+   "size": [
+    62,
+    39
+   ],
+   "norm_center": [
+    0.088,
+    0.2319
+   ]
+  },
+  {
+   "id": "B6c",
+   "category": "bonus_item",
+   "name": "Pepperoni pizza slice #3 (paving on lower Discovery River plaza)",
+   "box": [
+    2011,
+    2030,
+    2052,
+    2087
+   ],
+   "zone": "Lower plaza by Discovery River",
+   "center": [
+    2031,
+    2058
+   ],
+   "size": [
+    41,
+    57
+   ],
+   "norm_center": [
+    0.5289,
+    0.9528
+   ]
+  },
+  {
+   "id": "E1",
+   "category": "easter_egg",
+   "name": "Yeti shrine statues in the Expedition Everest cave",
+   "box": [
+    3440,
+    230,
+    3720,
+    480
+   ],
+   "zone": "Asia / Expedition Everest cave",
+   "center": [
+    3580,
+    355
+   ],
+   "size": [
+    280,
+    250
+   ],
+   "norm_center": [
+    0.9323,
+    0.1644
+   ]
+  },
+  {
+   "id": "E2",
+   "category": "easter_egg",
+   "name": "T-rex skeleton in the DinoLand fossil dig",
+   "box": [
+    3000,
+    1330,
+    3760,
+    1620
+   ],
+   "zone": "DinoLand U.S.A.",
+   "center": [
+    3380,
+    1475
+   ],
+   "size": [
+    760,
+    290
+   ],
+   "norm_center": [
+    0.8802,
+    0.6829
+   ]
+  },
+  {
+   "id": "E3",
+   "category": "easter_egg",
+   "name": "Kilimanjaro Safaris savanna animals (giraffes, elephants, rhinos)",
+   "box": [
+    0,
+    40,
+    620,
+    330
+   ],
+   "zone": "Africa / Kilimanjaro Safaris",
+   "center": [
+    310,
+    185
+   ],
+   "size": [
+    620,
+    290
+   ],
+   "norm_center": [
+    0.0807,
+    0.0856
+   ]
+  },
+  {
+   "id": "E4",
+   "category": "easter_egg",
+   "name": "Expedition Everest coaster train on the mountain track",
+   "box": [
+    2400,
+    290,
+    2790,
+    470
+   ],
+   "zone": "Asia / Expedition Everest",
+   "center": [
+    2595,
+    380
+   ],
+   "size": [
+    390,
+    180
+   ],
+   "norm_center": [
+    0.6758,
+    0.1759
+   ]
+  }
+ ]
+}

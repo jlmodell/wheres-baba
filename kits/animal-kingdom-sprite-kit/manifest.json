@@ -1,0 +1,670 @@
+{
+ "kit": "animal-kingdom-sprite-kit",
+ "scene": "animal-kingdom",
+ "backgrounds": {
+  "bg/animal_kingdom_blank_bg_4k.png": {
+   "width": 3840,
+   "height": 2160,
+   "notes": "Empty Animal Kingdom, no people or animals. Copy of kits/parks-sprite-kit/bg/ak_blank_bg_4k.png. The Pandora crew is pre-placed in kits/parks-sprite-kit/bg/ak_prepopulated_4k.png (boxes in kits/parks-sprite-kit/preplaced_boxes.json)."
+  },
+  "bg/walkable_mask.png": {
+   "width": 3840,
+   "height": 2160,
+   "notes": "White (255) = paved walkways, plazas and bridges where guests walk; black (0) = everything else. Traced at 1280x720 and upscaled 3x nearest-neighbour."
+  },
+  "bg/habitat_mask.png": {
+   "width": 3840,
+   "height": 2160,
+   "colors": {
+    "savanna": "#E6C229",
+    "water": "#1B98E0",
+    "canopy": "#2E7D32",
+    "rocks": "#8D6E63",
+    "paths": "#FFFFFF"
+   },
+   "notes": "Flat colour per zone. Savanna = Kilimanjaro Safaris grassland (top-left) and the dry dino dig/fossil area (bottom-right). Water = Discovery River ring and the river/ponds on the left and bottom. Canopy = dense jungle and tree masses (Pandora jungle left, top edge, Harambe trees). Rocks = buildings, rockwork, Everest mountain, tree trunk, ground not otherwise zoned (fallback). Paths = walkable paved areas, same as walkable_mask. No separate aviary colour was used; birds can go in canopy or paths."
+  }
+ },
+ "height_ratio_basis": "Adult human (Jeff) = 1.0. On the 4K canvas an adult is about 90-100 px tall on the far/top walkways, about 130-140 px mid-ground, about 180-190 px in the foreground; interpolate with foot y. Multiply by height_ratio. For animals measured at the shoulder/back, giraffe uses full standing height.",
+ "habitat_zones": {
+  "water": 16,
+  "savanna": 20,
+  "paths": 12,
+  "canopy": 10,
+  "asia": 4
+ },
+ "categories": {
+  "animals": 55,
+  "safari": 7
+ },
+ "sprites": [
+  {
+   "path": "sprites/animals/alligator_back_eyes_peeking_water.png",
+   "name": "alligator back eyes peeking water",
+   "category": "animals",
+   "width": 299,
+   "height": 101,
+   "height_ratio": 0.18,
+   "habitat_zone": "water",
+   "partial": false,
+   "notes": "Back and eyes above the water; includes a small water ripple."
+  },
+  {
+   "path": "sprites/animals/alligator_full_body_crawling.png",
+   "name": "alligator full body crawling",
+   "category": "animals",
+   "width": 406,
+   "height": 112,
+   "height_ratio": 0.35,
+   "habitat_zone": "water",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/duck_mallard_drake_a.png",
+   "name": "duck mallard drake a",
+   "category": "animals",
+   "width": 173,
+   "height": 165,
+   "height_ratio": 0.3,
+   "habitat_zone": "water",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/duck_mallard_drake_b.png",
+   "name": "duck mallard drake b",
+   "category": "animals",
+   "width": 172,
+   "height": 165,
+   "height_ratio": 0.3,
+   "habitat_zone": "water",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/duck_mallard_hen.png",
+   "name": "duck mallard hen",
+   "category": "animals",
+   "width": 180,
+   "height": 158,
+   "height_ratio": 0.28,
+   "habitat_zone": "water",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/elephant_adult_walking.png",
+   "name": "elephant adult walking",
+   "category": "animals",
+   "width": 328,
+   "height": 221,
+   "height_ratio": 1.8,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/elephant_calf_walking.png",
+   "name": "elephant calf walking",
+   "category": "animals",
+   "width": 190,
+   "height": 126,
+   "height_ratio": 0.95,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/flamingo_dipping_head_drinking.png",
+   "name": "flamingo dipping head drinking",
+   "category": "animals",
+   "width": 187,
+   "height": 181,
+   "height_ratio": 0.42,
+   "habitat_zone": "water",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/flamingo_pair.png",
+   "name": "flamingo pair",
+   "category": "animals",
+   "width": 201,
+   "height": 218,
+   "height_ratio": 0.55,
+   "habitat_zone": "water",
+   "partial": false,
+   "notes": "Two flamingos together."
+  },
+  {
+   "path": "sprites/animals/flamingo_standing.png",
+   "name": "flamingo standing",
+   "category": "animals",
+   "width": 145,
+   "height": 223,
+   "height_ratio": 0.55,
+   "habitat_zone": "water",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/flamingo_walking_left.png",
+   "name": "flamingo walking left",
+   "category": "animals",
+   "width": 163,
+   "height": 191,
+   "height_ratio": 0.55,
+   "habitat_zone": "water",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/flamingo_walking_right.png",
+   "name": "flamingo walking right",
+   "category": "animals",
+   "width": 161,
+   "height": 221,
+   "height_ratio": 0.55,
+   "habitat_zone": "water",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/flamingo_wings_stretched.png",
+   "name": "flamingo wings stretched",
+   "category": "animals",
+   "width": 293,
+   "height": 234,
+   "height_ratio": 0.6,
+   "habitat_zone": "water",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/gazelle_standing_a.png",
+   "name": "gazelle standing a",
+   "category": "animals",
+   "width": 136,
+   "height": 183,
+   "height_ratio": 0.5,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/gazelle_standing_b.png",
+   "name": "gazelle standing b",
+   "category": "animals",
+   "width": 106,
+   "height": 144,
+   "height_ratio": 0.5,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/giraffe_head_lowered_eating.png",
+   "name": "giraffe head lowered eating",
+   "category": "animals",
+   "width": 249,
+   "height": 207,
+   "height_ratio": 1.9,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/giraffe_standing.png",
+   "name": "giraffe standing",
+   "category": "animals",
+   "width": 198,
+   "height": 267,
+   "height_ratio": 2.8,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/goat_standing.png",
+   "name": "goat standing",
+   "category": "animals",
+   "width": 134,
+   "height": 170,
+   "height_ratio": 0.5,
+   "habitat_zone": "paths",
+   "partial": false,
+   "notes": "Separated from the komodo dragon it touched on the source sheet."
+  },
+  {
+   "path": "sprites/animals/gorilla_seated.png",
+   "name": "gorilla seated",
+   "category": "animals",
+   "width": 195,
+   "height": 215,
+   "height_ratio": 0.75,
+   "habitat_zone": "canopy",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/hippo_eyes_ears_peeking_water.png",
+   "name": "hippo eyes ears peeking water",
+   "category": "animals",
+   "width": 206,
+   "height": 119,
+   "height_ratio": 0.25,
+   "habitat_zone": "water",
+   "partial": false,
+   "notes": "Only eyes and ears above the water; includes a small water ripple."
+  },
+  {
+   "path": "sprites/animals/hippo_full_body_walking.png",
+   "name": "hippo full body walking",
+   "category": "animals",
+   "width": 337,
+   "height": 178,
+   "height_ratio": 0.9,
+   "habitat_zone": "water",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/hyena_prowling.png",
+   "name": "hyena prowling",
+   "category": "animals",
+   "width": 206,
+   "height": 142,
+   "height_ratio": 0.48,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/hyena_sitting_laughing.png",
+   "name": "hyena sitting laughing",
+   "category": "animals",
+   "width": 140,
+   "height": 181,
+   "height_ratio": 0.48,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/hyena_standing.png",
+   "name": "hyena standing",
+   "category": "animals",
+   "width": 206,
+   "height": 154,
+   "height_ratio": 0.48,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/ibis_white_walking.png",
+   "name": "ibis white walking",
+   "category": "animals",
+   "width": 200,
+   "height": 202,
+   "height_ratio": 0.4,
+   "habitat_zone": "paths",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/komodo_dragon_standing.png",
+   "name": "komodo dragon standing",
+   "category": "animals",
+   "width": 233,
+   "height": 134,
+   "height_ratio": 0.4,
+   "habitat_zone": "asia",
+   "partial": false,
+   "notes": "Separated from the goat it touched on the source sheet."
+  },
+  {
+   "path": "sprites/animals/lion_male_walking.png",
+   "name": "lion male walking",
+   "category": "animals",
+   "width": 293,
+   "height": 174,
+   "height_ratio": 0.65,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/lioness_resting.png",
+   "name": "lioness resting",
+   "category": "animals",
+   "width": 247,
+   "height": 133,
+   "height_ratio": 0.5,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/macaw_scarlet_perched.png",
+   "name": "macaw scarlet perched",
+   "category": "animals",
+   "width": 108,
+   "height": 211,
+   "height_ratio": 0.45,
+   "habitat_zone": "canopy",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/meerkat_sentry_a.png",
+   "name": "meerkat sentry a",
+   "category": "animals",
+   "width": 75,
+   "height": 179,
+   "height_ratio": 0.17,
+   "habitat_zone": "paths",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/meerkat_sentry_b.png",
+   "name": "meerkat sentry b",
+   "category": "animals",
+   "width": 143,
+   "height": 167,
+   "height_ratio": 0.17,
+   "habitat_zone": "paths",
+   "partial": false,
+   "notes": "Two meerkats standing upright side by side (with meerkat_sentry_a this makes the sentry trio)."
+  },
+  {
+   "path": "sprites/animals/monkey_hanging_from_branch.png",
+   "name": "monkey hanging from branch",
+   "category": "animals",
+   "width": 141,
+   "height": 219,
+   "height_ratio": 0.45,
+   "habitat_zone": "canopy",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/monkey_holding_banana.png",
+   "name": "monkey holding banana",
+   "category": "animals",
+   "width": 191,
+   "height": 190,
+   "height_ratio": 0.4,
+   "habitat_zone": "canopy",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/monkey_running.png",
+   "name": "monkey running",
+   "category": "animals",
+   "width": 261,
+   "height": 140,
+   "height_ratio": 0.3,
+   "habitat_zone": "canopy",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/monkey_sitting.png",
+   "name": "monkey sitting",
+   "category": "animals",
+   "width": 175,
+   "height": 184,
+   "height_ratio": 0.35,
+   "habitat_zone": "canopy",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/ostrich_walking.png",
+   "name": "ostrich walking",
+   "category": "animals",
+   "width": 184,
+   "height": 219,
+   "height_ratio": 1.1,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/partial_crocodile_eyes_water.png",
+   "name": "partial crocodile eyes water",
+   "category": "animals",
+   "width": 192,
+   "height": 107,
+   "height_ratio": 0.15,
+   "habitat_zone": "water",
+   "partial": true
+  },
+  {
+   "path": "sprites/animals/partial_elephant_trunk_reaching.png",
+   "name": "partial elephant trunk reaching",
+   "category": "animals",
+   "width": 208,
+   "height": 214,
+   "height_ratio": 1.0,
+   "habitat_zone": "savanna",
+   "partial": true
+  },
+  {
+   "path": "sprites/animals/partial_giraffe_head_neck.png",
+   "name": "partial giraffe head neck",
+   "category": "animals",
+   "width": 176,
+   "height": 240,
+   "height_ratio": 1.6,
+   "habitat_zone": "savanna",
+   "partial": true
+  },
+  {
+   "path": "sprites/animals/partial_monkey_arm_reaching_snack.png",
+   "name": "partial monkey arm reaching snack",
+   "category": "animals",
+   "width": 191,
+   "height": 168,
+   "height_ratio": 0.35,
+   "habitat_zone": "canopy",
+   "partial": true
+  },
+  {
+   "path": "sprites/animals/partial_tiger_tail_behind_rock.png",
+   "name": "partial tiger tail behind rock",
+   "category": "animals",
+   "width": 141,
+   "height": 184,
+   "height_ratio": 0.45,
+   "habitat_zone": "asia",
+   "partial": true
+  },
+  {
+   "path": "sprites/animals/peacock_tail_spread.png",
+   "name": "peacock tail spread",
+   "category": "animals",
+   "width": 282,
+   "height": 236,
+   "height_ratio": 0.55,
+   "habitat_zone": "paths",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/pelican_standing.png",
+   "name": "pelican standing",
+   "category": "animals",
+   "width": 183,
+   "height": 230,
+   "height_ratio": 0.6,
+   "habitat_zone": "water",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/python_coiled_on_branch.png",
+   "name": "python coiled on branch",
+   "category": "animals",
+   "width": 190,
+   "height": 101,
+   "height_ratio": 0.25,
+   "habitat_zone": "canopy",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/rhino_white_standing.png",
+   "name": "rhino white standing",
+   "category": "animals",
+   "width": 287,
+   "height": 169,
+   "height_ratio": 1.0,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/river_otter_sitting.png",
+   "name": "river otter sitting",
+   "category": "animals",
+   "width": 183,
+   "height": 196,
+   "height_ratio": 0.3,
+   "habitat_zone": "water",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/sloth_hanging_from_branch.png",
+   "name": "sloth hanging from branch",
+   "category": "animals",
+   "width": 160,
+   "height": 150,
+   "height_ratio": 0.35,
+   "habitat_zone": "canopy",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/tiger_bengal_lying_down.png",
+   "name": "tiger bengal lying down",
+   "category": "animals",
+   "width": 253,
+   "height": 139,
+   "height_ratio": 0.4,
+   "habitat_zone": "asia",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/tiger_bengal_walking.png",
+   "name": "tiger bengal walking",
+   "category": "animals",
+   "width": 314,
+   "height": 164,
+   "height_ratio": 0.65,
+   "habitat_zone": "asia",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/tortoise_giant.png",
+   "name": "tortoise giant",
+   "category": "animals",
+   "width": 233,
+   "height": 159,
+   "height_ratio": 0.3,
+   "habitat_zone": "paths",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/toucan_perched.png",
+   "name": "toucan perched",
+   "category": "animals",
+   "width": 148,
+   "height": 170,
+   "height_ratio": 0.3,
+   "habitat_zone": "canopy",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/warthog_standing.png",
+   "name": "warthog standing",
+   "category": "animals",
+   "width": 198,
+   "height": 166,
+   "height_ratio": 0.45,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/wildebeest_standing.png",
+   "name": "wildebeest standing",
+   "category": "animals",
+   "width": 231,
+   "height": 192,
+   "height_ratio": 0.8,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/zebra_grazing.png",
+   "name": "zebra grazing",
+   "category": "animals",
+   "width": 224,
+   "height": 166,
+   "height_ratio": 0.7,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/animals/zebra_walking_side.png",
+   "name": "zebra walking side",
+   "category": "animals",
+   "width": 242,
+   "height": 185,
+   "height_ratio": 0.8,
+   "habitat_zone": "savanna",
+   "partial": false
+  },
+  {
+   "path": "sprites/safari/drummers_trio.png",
+   "name": "drummers trio",
+   "category": "safari",
+   "width": 304,
+   "height": 252,
+   "height_ratio": 1.0,
+   "habitat_zone": "paths",
+   "partial": false,
+   "notes": "Three safari drummers with djembe drums."
+  },
+  {
+   "path": "sprites/safari/safari_guide_binoculars.png",
+   "name": "safari guide binoculars",
+   "category": "safari",
+   "width": 146,
+   "height": 243,
+   "height_ratio": 1.0,
+   "habitat_zone": "paths",
+   "partial": false
+  },
+  {
+   "path": "sprites/safari/safari_keeper_cart.png",
+   "name": "safari keeper cart",
+   "category": "safari",
+   "width": 187,
+   "height": 131,
+   "height_ratio": 1.0,
+   "habitat_zone": "paths",
+   "partial": false
+  },
+  {
+   "path": "sprites/safari/safari_truck_open_canopy_3q.png",
+   "name": "safari truck open canopy 3q",
+   "category": "safari",
+   "width": 337,
+   "height": 234,
+   "height_ratio": 1.9,
+   "habitat_zone": "savanna",
+   "partial": false,
+   "notes": "Open-air Kilimanjaro Safaris style canopy truck; gaps under the canopy roof and between wheels are transparent."
+  },
+  {
+   "path": "sprites/safari/vet_with_clipboard.png",
+   "name": "vet with clipboard",
+   "category": "safari",
+   "width": 149,
+   "height": 242,
+   "height_ratio": 1.0,
+   "habitat_zone": "paths",
+   "partial": false
+  },
+  {
+   "path": "sprites/safari/wildlife_photographer_telephoto.png",
+   "name": "wildlife photographer telephoto",
+   "category": "safari",
+   "width": 167,
+   "height": 241,
+   "height_ratio": 1.0,
+   "habitat_zone": "paths",
+   "partial": false
+  },
+  {
+   "path": "sprites/safari/zoo_keeper_with_bucket.png",
+   "name": "zoo keeper with bucket",
+   "category": "safari",
+   "width": 144,
+   "height": 265,
+   "height_ratio": 1.0,
+   "habitat_zone": "paths",
+   "partial": false
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+  "spread": "03-hollywood-studios",
+  "version": "unified-4k-v3",
+  "dimensions": {
+    "width": 3840,
+    "height": 2160
+  },
+  "target_count": 16,
+  "image": "spread_03_hs_unified_4k_v3.png",
+  "verified": false,
+  "note": "v3: 8 family entries covering the 9 family members (F7 = Joey & Pretzel) plus 8 bonus items = 16 targets. Hollywood Studios Easter eggs (E1-E3) are not defined in the brief, so the key has 16 targets rather than 19. Boxes placed by Grok; NOT verified. Revised before push for Claude's v2 review: Baba shirt starburst, Jeff redrawn faced, Mimi short hair, Jon plain cups, Meagan bench moved clear of coaster track.",
+  "targets": [
+    {
+      "id": "F1",
+      "category": "family",
+      "name": "Baba (gray hair & beard, black starburst tee, blue shorts, rust sneakers, holding pretzel; side/3-4 view, crowd nearby)",
+      "box": [
+        1756,
+        1776,
+        1840,
+        1944
+      ],
+      "zone": "lower center, stone plaza below Echo Lake",
+      "center": [
+        1798,
+        1860
+      ],
+      "size": [
+        84,
+        168
+      ],
+      "norm_center": [
+        0.4682,
+        0.8611
+      ]
+    },
+    {
+      "id": "F2",
+      "category": "family",
+      "name": "Mimi / Lori (short brown hair/topper, gray cardigan, white pants, reading folded map; side view)",
+      "box": [
+        3478,
+        420,
+        3532,
+        558
+      ],
+      "zone": "upper right, path by the Hollywood Tower Hotel",
+      "center": [
+        3505,
+        489
+      ],
+      "size": [
+        54,
+        138
+      ],
+      "norm_center": [
+        0.9128,
+        0.2264
+      ]
+    },
+    {
+      "id": "F3",
+      "category": "family",
+      "name": "Jeff (bald, gray beard, royal-blue shirt, jeans, sneakers; faced, crisp style, front/3-4 view)",
+      "box": [
+        1018,
+        681,
+        1066,
+        800
+      ],
+      "zone": "left of center, Galaxy's Edge rockwork area",
+      "center": [
+        1042,
+        740
+      ],
+      "size": [
+        48,
+        119
+      ],
+      "norm_center": [
+        0.2714,
+        0.3426
+      ]
+    },
+    {
+      "id": "F4",
+      "category": "family",
+      "name": "Meagan (seated on wooden bench on stone paving clear of the coaster track, glasses, wavy brown hair, blue tee, jeans, building tiny LEGO set)",
+      "box": [
+        796,
+        1742,
+        910,
+        1872
+      ],
+      "zone": "lower left, Toy Story Land edge, bench behind coaster track",
+      "center": [
+        853,
+        1807
+      ],
+      "size": [
+        114,
+        130
+      ],
+      "norm_center": [
+        0.2221,
+        0.8366
+      ]
+    },
+    {
+      "id": "F5",
+      "category": "family",
+      "name": "Hannah (long wavy hair, pink tee, denim shorts, pink sneakers, dancing; front-angled)",
+      "box": [
+        588,
+        1764,
+        654,
+        1890
+      ],
+      "zone": "lower left, Toy Story Land plaza",
+      "center": [
+        621,
+        1827
+      ],
+      "size": [
+        66,
+        126
+      ],
+      "norm_center": [
+        0.1617,
+        0.8458
+      ]
+    },
+    {
+      "id": "F6",
+      "category": "family",
+      "name": "Alex (blue Mickey-ear hat, white castle tee, blue shorts, pointing white star-tipped wand, no glow; 3/4 view; child scale)",
+      "box": [
+        2130,
+        1734,
+        2269,
+        1848
+      ],
+      "zone": "lower center-right, stone plaza east of the footbridges, between two green-shirted adults seen from behind",
+      "center": [
+        2200,
+        1791
+      ],
+      "size": [
+        139,
+        114
+      ],
+      "norm_center": [
+        0.5729,
+        0.8292
+      ]
+    },
+    {
+      "id": "F7",
+      "category": "family",
+      "name": "Joey & Pretzel (Joey: blue cap, glasses, beard, blue plaid shirt, dark shorts; Pretzel: curly reddish-brown goldendoodle, single red leash) on wooden bridge with railings both sides",
+      "box": [
+        2372,
+        1312,
+        2492,
+        1432
+      ],
+      "zone": "mid right, wooden footbridge over Echo Lake",
+      "center": [
+        2432,
+        1372
+      ],
+      "size": [
+        120,
+        120
+      ],
+      "norm_center": [
+        0.6333,
+        0.6352
+      ]
+    },
+    {
+      "id": "F8",
+      "category": "family",
+      "name": "Jon (beard, no sunglasses, olive tee, jeans, carrying two plain cups)",
+      "box": [
+        2498,
+        1794,
+        2566,
+        1940
+      ],
+      "zone": "lower right, plaza near Monsters, Inc.",
+      "center": [
+        2532,
+        1867
+      ],
+      "size": [
+        68,
+        146
+      ],
+      "norm_center": [
+        0.6594,
+        0.8644
+      ]
+    },
+    {
+      "id": "B1",
+      "category": "bonus_item",
+      "name": "Pretzel's bitten pink-frosted donut toy",
+      "box": [
+        777,
+        835,
+        823,
+        881
+      ],
+      "zone": "mid left, Galaxy's Edge market crowd",
+      "center": [
+        800,
+        858
+      ],
+      "size": [
+        46,
+        46
+      ],
+      "norm_center": [
+        0.2083,
+        0.3972
+      ]
+    },
+    {
+      "id": "B2",
+      "category": "bonus_item",
+      "name": "Alex's white star-tipped magic wand (white shaft, banded handle, star tip, no glow)",
+      "box": [
+        3315,
+        1158,
+        3366,
+        1187
+      ],
+      "zone": "mid right, paving below the door coaster track, Monsters Inc. side",
+      "center": [
+        3340,
+        1172
+      ],
+      "size": [
+        51,
+        29
+      ],
+      "norm_center": [
+        0.8698,
+        0.5426
+      ]
+    },
+    {
+      "id": "B3",
+      "category": "bonus_item",
+      "name": "Hannah's black dance shoes + pink makeup compact",
+      "box": [
+        2952,
+        2017,
+        2998,
+        2053
+      ],
+      "zone": "bottom right, sidewalk in front of Monsters, Inc.",
+      "center": [
+        2975,
+        2035
+      ],
+      "size": [
+        46,
+        36
+      ],
+      "norm_center": [
+        0.7747,
+        0.9421
+      ]
+    },
+    {
+      "id": "B4",
+      "category": "bonus_item",
+      "name": "Mimi's mini table vacuum",
+      "box": [
+        1147,
+        2069,
+        1177,
+        2107
+      ],
+      "zone": "bottom left, Toy Story Land crowd near bottom edge",
+      "center": [
+        1162,
+        2088
+      ],
+      "size": [
+        30,
+        38
+      ],
+      "norm_center": [
+        0.3026,
+        0.9667
+      ]
+    },
+    {
+      "id": "B5",
+      "category": "bonus_item",
+      "name": "Baba's white AirPods case",
+      "box": [
+        1686,
+        2052,
+        1714,
+        2083
+      ],
+      "zone": "bottom center, paving below Echo Lake",
+      "center": [
+        1700,
+        2068
+      ],
+      "size": [
+        28,
+        31
+      ],
+      "norm_center": [
+        0.4427,
+        0.9574
+      ]
+    },
+    {
+      "id": "B6a",
+      "category": "bonus_item",
+      "name": "Pepperoni pizza slice #1",
+      "box": [
+        2547,
+        1661,
+        2583,
+        1703
+      ],
+      "zone": "lower center-right, paving above Jon",
+      "center": [
+        2565,
+        1682
+      ],
+      "size": [
+        36,
+        42
+      ],
+      "norm_center": [
+        0.668,
+        0.7787
+      ]
+    },
+    {
+      "id": "B6b",
+      "category": "bonus_item",
+      "name": "Pepperoni pizza slice #2",
+      "box": [
+        591,
+        1139,
+        627,
+        1183
+      ],
+      "zone": "mid left, Toy Story Land blocks",
+      "center": [
+        609,
+        1161
+      ],
+      "size": [
+        36,
+        44
+      ],
+      "norm_center": [
+        0.1586,
+        0.5375
+      ]
+    },
+    {
+      "id": "B6c",
+      "category": "bonus_item",
+      "name": "Pepperoni pizza slice #3",
+      "box": [
+        3676,
+        1139,
+        3712,
+        1182
+      ],
+      "zone": "mid right edge, Toy Story blocks below the door coaster",
+      "center": [
+        3694,
+        1160
+      ],
+      "size": [
+        36,
+        43
+      ],
+      "norm_center": [
+        0.962,
+        0.537
+      ]
+    }
+  ]
+}

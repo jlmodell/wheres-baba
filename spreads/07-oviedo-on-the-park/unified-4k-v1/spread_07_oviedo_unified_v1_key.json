@@ -1,0 +1,206 @@
+{
+ "spread": "07-oviedo-on-the-park",
+ "version": "unified-4k-v1",
+ "dimensions": {
+  "width": 3840,
+  "height": 2160
+ },
+ "target_count": 8,
+ "image": "spread_07_oviedo_unified_4k_v1.png",
+ "verified": false,
+ "note": "PARTIAL v1: 8 family entries (9 family members incl. Pretzel). The 6 bonus items (B1-B5, B6a-c) are NOT placed and not keyed. Most family members are drawn well above crowd scale. Boxes read by Grok from ruled native crops; NOT verified. Pending Claude review.",
+ "targets": [
+  {
+   "id": "F1",
+   "category": "family",
+   "name": "Baba (gray hair & gray beard, black tee with black starburst, blue cargo shorts, white socks, rust sneakers, biting twisted pretzel; 3/4 profile)",
+   "box": [
+    392,
+    936,
+    508,
+    1170
+   ],
+   "zone": "lower left, plaza paving left of the lake",
+   "center": [
+    450,
+    1053
+   ],
+   "size": [
+    116,
+    234
+   ],
+   "norm_center": [
+    0.1172,
+    0.4875
+   ]
+  },
+  {
+   "id": "F2",
+   "category": "family",
+   "name": "Mimi / Lori (short brown hair, gray zip cardigan, white pants, checking folded trip itinerary map)",
+   "box": [
+    414,
+    616,
+    546,
+    814
+   ],
+   "zone": "mid left, plaza paving",
+   "center": [
+    480,
+    715
+   ],
+   "size": [
+    132,
+    198
+   ],
+   "norm_center": [
+    0.125,
+    0.331
+   ]
+  },
+  {
+   "id": "F3",
+   "category": "family",
+   "name": "Jeff (bald, neat beard, royal-blue shirt, dark jeans)",
+   "box": [
+    1986,
+    1502,
+    2074,
+    1680
+   ],
+   "zone": "lower center, paving below the lake",
+   "center": [
+    2030,
+    1591
+   ],
+   "size": [
+    88,
+    178
+   ],
+   "norm_center": [
+    0.5286,
+    0.7366
+   ]
+  },
+  {
+   "id": "F4",
+   "category": "family",
+   "name": "Meagan (wavy brown hair, glasses, blue tee, jeans, seated on bench building a tiny LEGO set)",
+   "box": [
+    526,
+    748,
+    684,
+    910
+   ],
+   "zone": "mid left, bench",
+   "center": [
+    605,
+    829
+   ],
+   "size": [
+    158,
+    162
+   ],
+   "norm_center": [
+    0.1576,
+    0.3838
+   ]
+  },
+  {
+   "id": "F5",
+   "category": "family",
+   "name": "Hannah (curly hair, pink tee, denim shorts, dancing)",
+   "box": [
+    2966,
+    1490,
+    3036,
+    1610
+   ],
+   "zone": "lower right, paving near splash pad",
+   "center": [
+    3001,
+    1550
+   ],
+   "size": [
+    70,
+    120
+   ],
+   "norm_center": [
+    0.7815,
+    0.7176
+   ]
+  },
+  {
+   "id": "F6",
+   "category": "family",
+   "name": "Alex (blue Mickey-ear hat, white castle tee, blue shorts, pointing white star-tipped wand, no glow)",
+   "box": [
+    3128,
+    1560,
+    3258,
+    1774
+   ],
+   "zone": "lower right, paving",
+   "center": [
+    3193,
+    1667
+   ],
+   "size": [
+    130,
+    214
+   ],
+   "norm_center": [
+    0.8315,
+    0.7718
+   ]
+  },
+  {
+   "id": "F7",
+   "category": "family",
+   "name": "Joey (blue cap, glasses, beard, blue plaid shirt, dark shorts) walking Pretzel (curly reddish-brown goldendoodle, single red leash) on the wooden bridge",
+   "box": [
+    2104,
+    650,
+    2356,
+    928
+   ],
+   "zone": "center, wooden footbridge over the lake neck",
+   "center": [
+    2230,
+    789
+   ],
+   "size": [
+    252,
+    278
+   ],
+   "norm_center": [
+    0.5807,
+    0.3653
+   ]
+  },
+  {
+   "id": "F8",
+   "category": "family",
+   "name": "Jon (short brown hair, beard, no sunglasses, olive tee, jeans, carrying two plain tropical drink cups)",
+   "box": [
+    3042,
+    704,
+    3168,
+    908
+   ],
+   "zone": "upper right, lawn/path",
+   "center": [
+    3105,
+    806
+   ],
+   "size": [
+    126,
+    204
+   ],
+   "norm_center": [
+    0.8086,
+    0.3731
+   ]
+  }
+ ]
+}

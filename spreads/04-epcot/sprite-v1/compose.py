@@ -15,7 +15,7 @@ def recolor(im, shift, skin=0):
     if shift==0 and skin==0: return im
     hsv=cv2.cvtColor(im[:,:,:3],cv2.COLOR_BGR2HSV).astype(np.int16)
     h,s,v=hsv[:,:,0],hsv[:,:,1],hsv[:,:,2]
-    cloth=((h>32)|(h<3)|(h>170))&(s>70)          # leave skin/hair/khaki hues alone
+    cloth=(((h>26)&(s>55)&(v>140))|((h>32)|(h<3)|(h>170))&(s>70)|((h>=20)&(h<=26)&(s>170)&(v>200)))   # clothes incl. yellow; skin/hair left alone
     h[cloth]=(h[cloth]+shift)%180
     if skin:                                      # darken skin+hair tones a little
         sk=(h>=5)&(h<=24)&(s>40)&(s<170)&(v>120)
@@ -107,24 +107,25 @@ for n,(x,y),r in [('float_pink_flamingo',(2250,1180),0.55),('float_yellow_rubber
     put(n,load(KIT+f'sprites/props/{n}.png'),x,y,r,kind='item' if 'float' in n else 'special'); occupied.append((x,y,60))
 # ---------- crowd ----------
 crowd=[(os.path.basename(f)[:-4],load(f)) for f in sorted(glob.glob(KIT+'sprites/crowd/*.png'))]
-crowd=crowd+[c for c in crowd if c[0].startswith('dyn_') and 'tumbling' not in c[0] and 'yoga' not in c[0] and 'climbing' not in c[0]]
+crowd=crowd+[c for c in crowd if c[0].startswith('dyn_') and not any(k in c[0] for k in ('tumbling','yoga','climbing','jogging'))]
 def cput(name,im,x,y):
     shift=rng.choice([0,0,18,35,60,85,110,140,160]); skin=rng.choice([0,0,0,1,2,3])
     ratio=(man[name+'.png'].get('height_ratio') or 1.0)*rng.uniform(0.93,1.05)
     put(name,recolor(im,shift,skin),x,y,ratio,flip=rng.random()<0.5); occupied.append((x,y,adult_h(y)*0.27)); last.setdefault(name,[]).append((x,y))
 last={}
 # bridge walkers
-bc=[(1200,1030),(1500,965),(1800,930),(2000,922),(2200,928),(2500,960),(2750,1020),(2860,1080)]
 walkers=[c for c in crowd if not any(k in c[0] for k in ('seated','crosslegged','kneeling','tumbling','yoga','climbing','stool','wheelchair','stroller'))]
-for i in range(13):
-    t=(i+rng.uniform(0.15,0.85))/13*(len(bc)-1); k=int(t); f=t-k
-    x=int(bc[k][0]*(1-f)+bc[k+1][0]*f); y=int(bc[k][1]*(1-f)+bc[k+1][1]*f)+rng.randint(0,12)
+deck=[d for d in json.load(open('deck.json')) if 1260<=d[0]<=2640 and d[2]-d[1]<85]
+_c=np.array([(d[1]+d[2])/2 for d in deck]); _m=np.array([np.median(_c[max(0,i-4):i+5]) for i in range(len(deck))]); deck=[d for d,a,b in zip(deck,_c,_m) if abs(a-b)<14]
+for i in range(15):
+    d=deck[int((i+rng.uniform(0.1,0.9))/15*len(deck))]
+    x=d[0]+rng.randint(-8,8); y=int(d[1]+(d[2]-d[1])*rng.uniform(0.45,0.8))
     name,im=walkers[rng.randrange(len(walkers))]; cput(name,im,x,y)
 N=int(sys.argv[2]) if len(sys.argv)>2 else 300; n=0; fails=0
 while n<N and fails<4000:
     name,im=crowd[rng.randrange(len(crowd))]
     x,y=pts[nrng.integers(len(pts))]; x,y=int(x),int(y); r=adult_h(y)*0.27
-    if y>H-6 or not free(x,y,r) or any((px-x)**2+(py-y)**2<270**2 for px,py in last.get(name,[])): fails+=1; continue
+    if y>H-6 or not free(x,y,r) or any((px-x)**2+(py-y)**2<235**2 for px,py in last.get(name,[])): fails+=1; continue
     cput(name,im,x,y); n+=1
 print('crowd placed',n,'specials',len(specials))
 render()

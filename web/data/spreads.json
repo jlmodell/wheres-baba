@@ -767,9 +767,9 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/epcot/full-1mj12yo.webp",
-    "mid": "/spreads/epcot/mid-1mj12yo.webp",
-    "thumb": "/spreads/epcot/thumb-1mj12yo.webp",
+    "full": "/spreads/epcot/full-3uy52yo.webp",
+    "mid": "/spreads/epcot/mid-3uy52yo.webp",
+    "thumb": "/spreads/epcot/thumb-3uy52yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -777,10 +777,10 @@
         "name": "Baba",
         "hint": null,
         "box": [
-          2588,
-          1652,
-          2645,
-          1800
+          2612,
+          1629,
+          2668,
+          1776
         ],
         "art": "/cast/F1.webp"
       },
@@ -790,10 +790,10 @@
         "name": "Mimi",
         "hint": null,
         "box": [
-          869,
-          1173,
-          907,
-          1296
+          881,
+          1176,
+          919,
+          1300
         ],
         "art": "/cast/F2.webp"
       },
@@ -829,10 +829,10 @@
         "name": "Hannah",
         "hint": null,
         "box": [
-          2928,
-          1187,
-          2960,
-          1296
+          2944,
+          1191,
+          2976,
+          1300
         ],
         "art": "/cast/F5.webp"
       },
@@ -881,10 +881,10 @@
         "name": "Pretzel's pink donut",
         "hint": null,
         "box": [
-          1137,
-          1806,
-          1168,
-          1840
+          1129,
+          1798,
+          1160,
+          1832
         ],
         "art": "/cast/B1.webp"
       },
@@ -933,10 +933,10 @@
         "name": "Baba's AirPods",
         "hint": null,
         "box": [
-          2640,
-          1075,
-          2657,
-          1096
+          2720,
+          1171,
+          2737,
+          1192
         ],
         "art": "/cast/B5.webp"
       },
@@ -946,10 +946,10 @@
         "name": "Pizza slice 1",
         "hint": null,
         "box": [
-          1808,
-          528,
-          1824,
-          552
+          1632,
+          568,
+          1648,
+          592
         ],
         "art": "/cast/B6.webp"
       },
@@ -973,9 +973,9 @@
         "hint": null,
         "box": [
           2861,
-          1494,
+          1502,
           2884,
-          1528
+          1536
         ],
         "art": "/cast/B6.webp"
       }

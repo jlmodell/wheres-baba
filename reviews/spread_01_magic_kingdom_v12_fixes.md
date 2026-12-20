@@ -83,3 +83,14 @@ Jeff circled a smudged girl in a purple/pink shirt walking right in front of Gas
 ![Jeff and Gaston after fix](unified-4k-v12/gaston_jeff_fix_native.png)
 
 Family-scene audit (F1-F8), visual only, nothing else edited: F8 Jon (Dole Whip stand) has a glaring oddity right beside him. Just left of Jon there is a small pale grey/white figure with no clear face, next to the girl in the red vest. F1, F2, F4, F5, F6 and F7 look clean around the family member. F3 is fixed as above.
+
+## Touch-up: Jon (F8) Dole Whip stand scene
+
+The family-scene audit found a small pale grey/white faceless blob figure just left of Jon (F8, green shirt, carrying 2 Dole Whips), between Jon and the girl in the red shirt.
+
+- One image-edit pass on a tight 152x202 crop (x 190-342, y 1836-2038). The blob was removed and replaced with the stand's background paving/shadow, and the girl's right arm (previously hidden behind the blob) came out clean.
+- Only a feathered mask traced to the blob was pasted back (changed area x 246-271, y 1899-1974, 1,406 px). The blob's pale shoe tip reaches x 272-273, which is inside Jon's key box [272, 1836, 344, 1974], so that ~2x3 px sliver was deliberately left untouched to keep F8 at 0 changed pixels; it reads as a tiny pale speck at the foot of the thin background pole.
+- Jon (F8) and all 19 key targets: 0 changed pixels.
+- Preview regenerated at half size. Web images resynced to `*-b1g52yo.webp`.
+
+![Jon and the Dole Whip stand after fix](unified-4k-v12/jon_dole_whip_fix_native.png)

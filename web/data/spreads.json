@@ -767,20 +767,20 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/epcot/full-ejd72yo.webp",
-    "mid": "/spreads/epcot/mid-ejd72yo.webp",
-    "thumb": "/spreads/epcot/thumb-ejd72yo.webp",
+    "full": "/spreads/epcot/full-1mj12yo.webp",
+    "mid": "/spreads/epcot/mid-1mj12yo.webp",
+    "thumb": "/spreads/epcot/thumb-1mj12yo.webp",
     "targets": [
       {
         "id": "F1",
         "category": "family",
         "name": "Baba",
-        "hint": "lower center, paving",
+        "hint": null,
         "box": [
-          1852,
-          1842,
-          1940,
-          2048
+          2588,
+          1652,
+          2645,
+          1800
         ],
         "art": "/cast/F1.webp"
       },
@@ -788,12 +788,12 @@
         "id": "F2",
         "category": "family",
         "name": "Mimi",
-        "hint": "lower center",
+        "hint": null,
         "box": [
-          2102,
-          1848,
-          2192,
-          1994
+          869,
+          1173,
+          907,
+          1296
         ],
         "art": "/cast/F2.webp"
       },
@@ -801,12 +801,12 @@
         "id": "F3",
         "category": "family",
         "name": "Jeff",
-        "hint": "mid right, promenade",
+        "hint": null,
         "box": [
-          2998,
-          1422,
-          3084,
-          1566
+          2244,
+          373,
+          2276,
+          470
         ],
         "art": "/cast/F3.webp"
       },
@@ -814,12 +814,12 @@
         "id": "F4",
         "category": "family",
         "name": "Meagan",
-        "hint": "bottom left, bench",
+        "hint": null,
         "box": [
-          852,
-          1926,
-          1010,
-          2148
+          1394,
+          1871,
+          1447,
+          2010
         ],
         "art": "/cast/F4.webp"
       },
@@ -827,12 +827,12 @@
         "id": "F5",
         "category": "family",
         "name": "Hannah",
-        "hint": "lower right, paving",
+        "hint": null,
         "box": [
-          3224,
-          1796,
-          3296,
-          1944
+          2928,
+          1187,
+          2960,
+          1296
         ],
         "art": "/cast/F5.webp"
       },
@@ -840,12 +840,12 @@
         "id": "F6",
         "category": "family",
         "name": "Alex",
-        "hint": "mid left, paving",
+        "hint": null,
         "box": [
-          596,
-          1214,
-          694,
-          1352
+          807,
+          637,
+          834,
+          720
         ],
         "art": "/cast/F6.webp"
       },
@@ -853,12 +853,12 @@
         "id": "F7",
         "category": "family",
         "name": "Joey & Pretzel",
-        "hint": "center, footbridge over the lagoon",
+        "hint": null,
         "box": [
-          1862,
-          782,
-          1962,
-          892
+          1783,
+          1639,
+          1944,
+          1796
         ],
         "art": "/cast/F7.webp"
       },
@@ -866,12 +866,12 @@
         "id": "F8",
         "category": "family",
         "name": "Jon",
-        "hint": "lower right",
+        "hint": null,
         "box": [
-          3078,
-          1898,
-          3166,
-          2068
+          2715,
+          1801,
+          2766,
+          1960
         ],
         "art": "/cast/F8.webp"
       },
@@ -879,12 +879,12 @@
         "id": "B1",
         "category": "bonus",
         "name": "Pretzel's pink donut",
-        "hint": "upper center, tree foliage",
+        "hint": null,
         "box": [
-          1556,
-          196,
-          1712,
-          358
+          1137,
+          1806,
+          1168,
+          1840
         ],
         "art": "/cast/B1.webp"
       },
@@ -892,12 +892,12 @@
         "id": "B2",
         "category": "bonus",
         "name": "Alex's magic wand",
-        "hint": "bottom left, paving near the bottom edge",
+        "hint": null,
         "box": [
-          690,
-          2094,
-          752,
-          2160
+          3045,
+          1754,
+          3056,
+          1800
         ],
         "art": "/cast/B2.webp"
       },
@@ -905,12 +905,12 @@
         "id": "B3",
         "category": "bonus",
         "name": "Dance shoes & compact",
-        "hint": "bottom right, paving",
+        "hint": null,
         "box": [
-          2778,
-          2072,
-          2890,
-          2160
+          2025,
+          2027,
+          2076,
+          2060
         ],
         "art": "/cast/B3.webp"
       },
@@ -918,12 +918,12 @@
         "id": "B4",
         "category": "bonus",
         "name": "Mimi's mini vacuum",
-        "hint": "bottom left, low wall / paving by the benches",
+        "hint": null,
         "box": [
-          478,
-          2014,
-          550,
-          2092
+          689,
+          1024,
+          712,
+          1050
         ],
         "art": "/cast/B4.webp"
       },
@@ -931,12 +931,12 @@
         "id": "B5",
         "category": "bonus",
         "name": "Baba's AirPods",
-        "hint": "bottom right corner, bush foliage",
+        "hint": null,
         "box": [
-          3646,
-          1978,
-          3796,
-          2156
+          2640,
+          1075,
+          2657,
+          1096
         ],
         "art": "/cast/B5.webp"
       },
@@ -944,12 +944,12 @@
         "id": "B6a",
         "category": "bonus",
         "name": "Pizza slice 1",
-        "hint": "bottom left, on the low stone wall",
+        "hint": null,
         "box": [
-          320,
-          1992,
-          430,
-          2092
+          1808,
+          528,
+          1824,
+          552
         ],
         "art": "/cast/B6.webp"
       },
@@ -957,12 +957,12 @@
         "id": "B6b",
         "category": "bonus",
         "name": "Pizza slice 2",
-        "hint": "bottom center-right, paving",
+        "hint": null,
         "box": [
-          2278,
-          1964,
-          2392,
-          2058
+          987,
+          1862,
+          1013,
+          1900
         ],
         "art": "/cast/B6.webp"
       },
@@ -970,12 +970,12 @@
         "id": "B6c",
         "category": "bonus",
         "name": "Pizza slice 3",
-        "hint": "bottom center-right, on the bushes",
+        "hint": null,
         "box": [
-          2596,
-          2022,
-          2764,
-          2140
+          2861,
+          1494,
+          2884,
+          1528
         ],
         "art": "/cast/B6.webp"
       }

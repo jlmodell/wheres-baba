@@ -82,8 +82,8 @@
       "title": "EPCOT",
       "order": 4,
       "status": "draft",
-      "image": "spreads/04-epcot/unified-4k-v4/spread_04_epcot_unified_4k_v4.png",
-      "key": "spreads/04-epcot/unified-4k-v4/spread_04_epcot_unified_v4_key.json",
+      "image": "spreads/04-epcot/sprite-v1/spread_04_epcot_sprite_v1.png",
+      "key": "spreads/04-epcot/sprite-v1/spread_04_epcot_sprite_v1_key.json",
       "names": {
         "F1": "Baba",
         "F2": "Mimi",

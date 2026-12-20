@@ -1,0 +1,86 @@
+{
+ "spread": "03-hollywood-studios",
+ "version": "unified-4k-v1",
+ "dimensions": {
+  "width": 3840,
+  "height": 2160
+ },
+ "target_count": 3,
+ "image": "spread_03_hs_unified_4k_v1.png",
+ "verified": false,
+ "note": "INCOMPLETE v1: only F1, F4, F7 are on the art. F2 Mimi, F3 Jeff, F5 Hannah, F6 Alex, F8 Jon and bonus items B1-B5, B6a-c are NOT yet placed, so they have no boxes. Boxes placed by Grok; NOT verified.",
+ "targets": [
+  {
+   "id": "F1",
+   "category": "family",
+   "name": "Baba (gray hair & beard, black starburst tee, blue shorts, rust sneakers, holding pretzel; 3/4 view)",
+   "box": [
+    1754,
+    1779,
+    1837,
+    1942
+   ],
+   "zone": "lower center, stone plaza below Echo Lake",
+   "center": [
+    1795,
+    1860
+   ],
+   "size": [
+    83,
+    163
+   ],
+   "norm_center": [
+    0.4676,
+    0.8613
+   ]
+  },
+  {
+   "id": "F4",
+   "category": "family",
+   "name": "Meagan (seated on wooden bench, glasses, wavy brown hair, blue tee, building tiny LEGO set)",
+   "box": [
+    791,
+    1778,
+    888,
+    1946
+   ],
+   "zone": "lower left, Toy Story Land edge, bench behind coaster track",
+   "center": [
+    839,
+    1862
+   ],
+   "size": [
+    97,
+    168
+   ],
+   "norm_center": [
+    0.2186,
+    0.862
+   ]
+  },
+  {
+   "id": "F7",
+   "category": "family",
+   "name": "Joey & Pretzel (Joey: blue cap, glasses, beard, blue plaid shirt; Pretzel on single red leash) on wooden bridge with railings both sides",
+   "box": [
+    2333,
+    1291,
+    2490,
+    1542
+   ],
+   "zone": "mid right, wooden footbridge over Echo Lake",
+   "center": [
+    2411,
+    1416
+   ],
+   "size": [
+    157,
+    251
+   ],
+   "norm_center": [
+    0.628,
+    0.6558
+   ]
+  }
+ ]
+}

@@ -4,7 +4,7 @@
  "image": "spread_02_animal_kingdom_sprite_v1.png",
  "width": 3840,
  "height": 2160,
- "note": "Boxes written from actual sprite placements.",
+ "note": "Boxes written from actual sprite placements. + 9 Pandora crew sprites (kind \"pandora\", non-target) added by Grok 2026-12-20.",
  "targets": [
   {
    "id": "F1",
@@ -3803,6 +3803,150 @@
     2895,
     1194
    ]
+  },
+  {
+   "sprite": "pandora/navi_archer_with_bow_3q.png",
+   "kind": "pandora",
+   "name": "Na'vi archer with bow",
+   "box": [
+    693,
+    721,
+    777,
+    880
+   ],
+   "foot": [
+    735,
+    880
+   ],
+   "height_px": 159
+  },
+  {
+   "sprite": "pandora/banshee_ikran_standing.png",
+   "kind": "pandora",
+   "name": "Banshee (ikran) flying",
+   "box": [
+    374,
+    888,
+    487,
+    1010
+   ],
+   "foot": [
+    430,
+    1010
+   ],
+   "height_px": 122
+  },
+  {
+   "sprite": "pandora/woodsprite_glowing.png",
+   "kind": "pandora",
+   "name": "Woodsprite",
+   "box": [
+    398,
+    1125,
+    442,
+    1200
+   ],
+   "foot": [
+    420,
+    1200
+   ],
+   "height_px": 75
+  },
+  {
+   "sprite": "pandora/navi_banshee_rider_gear_3q.png",
+   "kind": "pandora",
+   "name": "Na'vi in banshee rider gear",
+   "box": [
+    260,
+    1083,
+    340,
+    1265
+   ],
+   "foot": [
+    300,
+    1265
+   ],
+   "height_px": 182
+  },
+  {
+   "sprite": "pandora/navi_kneeling_touching_flora.png",
+   "kind": "pandora",
+   "name": "Na'vi kneeling touching flora",
+   "box": [
+    505,
+    1270,
+    715,
+    1465
+   ],
+   "foot": [
+    610,
+    1465
+   ],
+   "height_px": 195
+  },
+  {
+   "sprite": "pandora/navi_sitting_crosslegged.png",
+   "kind": "pandora",
+   "name": "Na'vi sitting cross-legged",
+   "box": [
+    267,
+    1313,
+    414,
+    1510
+   ],
+   "foot": [
+    340,
+    1510
+   ],
+   "height_px": 197
+  },
+  {
+   "sprite": "pandora/navi_warrior_spear_walking.png",
+   "kind": "pandora",
+   "name": "Na'vi warrior with spear",
+   "box": [
+    79,
+    1528,
+    241,
+    1740
+   ],
+   "foot": [
+    160,
+    1740
+   ],
+   "height_px": 212
+  },
+  {
+   "sprite": "pandora/navi_walking_away_back.png",
+   "kind": "pandora",
+   "name": "Na'vi walking away",
+   "box": [
+    288,
+    1575,
+    373,
+    1790
+   ],
+   "foot": [
+    330,
+    1790
+   ],
+   "height_px": 215
+  },
+  {
+   "sprite": "pandora/rda_amp_mech_suit.png",
+   "kind": "pandora",
+   "name": "RDA AMP mech suit",
+   "box": [
+    682,
+    1784,
+    839,
+    2060
+   ],
+   "foot": [
+    760,
+    2060
+   ],
+   "height_px": 276
   }
  ]
 }

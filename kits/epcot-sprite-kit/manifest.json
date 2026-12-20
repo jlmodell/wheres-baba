@@ -16,7 +16,8 @@
     "whimsical": 30,
     "heads": 25,
     "wardrobe": 28,
-    "props": 11
+    "props": 11,
+    "seats": 16
   },
   "crossover_note": "The crossover sprites are out-of-place Easter eggs reusable in BOTH Magic Kingdom and EPCOT. Includes intentional Waldo/Wenda/Odlaw/wizard/Woof cameos requested by Jeff.",
   "sprites": [
@@ -555,7 +556,14 @@
       "width": 141,
       "height": 204,
       "height_class": "child",
-      "height_ratio": 0.72
+      "height_ratio": 0.72,
+      "seat_anchor": [
+        70,
+        132
+      ],
+      "seated": true,
+      "seat_note": "Already drawn sitting on its own folding stool, so no extra seat is needed. seat_anchor [x, y] is the point under the hips in sprite pixels; align it with a seat's seat_anchor.",
+      "facing": "3/4-front"
     },
     {
       "path": "sprites/crowd/girl_pink_cotton_candy.png",
@@ -983,7 +991,13 @@
         "seated",
         "side"
       ],
-      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height.",
+      "seat_anchor": [
+        140,
+        200
+      ],
+      "seated": true,
+      "seat_note": "Bench/chair sitter: pair with any chair, bench, wall, crate, barrel, suitcase, stool or throne seat. seat_anchor [x, y] is the point under the hips in sprite pixels; align it with a seat's seat_anchor."
     },
     {
       "path": "sprites/crowd/dyn_teen_boy_walking_left_eating_icecream.png",
@@ -1014,7 +1028,13 @@
         "drinking",
         "seated"
       ],
-      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height.",
+      "seat_anchor": [
+        125,
+        222
+      ],
+      "seated": true,
+      "seat_note": "Ground sitter (cross-legged): pair with the picnic blanket or the ground. seat_anchor [x, y] is the point under the hips in sprite pixels; align it with a seat's seat_anchor."
     },
     {
       "path": "sprites/crowd/dyn_woman_jogging_right_waving.png",
@@ -1206,7 +1226,13 @@
         "seated",
         "side"
       ],
-      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height.",
+      "seat_anchor": [
+        135,
+        212
+      ],
+      "seated": true,
+      "seat_note": "Already drawn sitting on its own barrel, so no extra seat is needed. seat_anchor is the top of that barrel under the hips. seat_anchor [x, y] is the point under the hips in sprite pixels; align it with a seat's seat_anchor."
     },
     {
       "path": "sprites/whimsical/dyn_viking_climbing_side.png",
@@ -1236,7 +1262,13 @@
         "drinking",
         "seated"
       ],
-      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height.",
+      "seat_anchor": [
+        120,
+        250
+      ],
+      "seated": true,
+      "seat_note": "Ground sitter (cross-legged): pair with the picnic blanket or the ground. seat_anchor [x, y] is the point under the hips in sprite pixels; align it with a seat's seat_anchor."
     },
     {
       "path": "sprites/crossover/walt_frozen_head.png",
@@ -1908,9 +1940,309 @@
       "kind": "vehicle",
       "height_ratio": 0.6,
       "notes": "Standalone prop. height_ratio is the suggested height of the sprite relative to an adult standing height."
+    },
+    {
+      "path": "sprites/seats/bench_park_wood_iron_3q_front.png",
+      "category": "seats",
+      "width": 521,
+      "height": 442,
+      "name": "Wooden park bench with wrought-iron ends",
+      "seat_anchor": [
+        255,
+        215
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.48
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor."
+    },
+    {
+      "path": "sprites/seats/bench_park_wood_iron_3q_front_b.png",
+      "category": "seats",
+      "width": 524,
+      "height": 444,
+      "name": "Wooden park bench with wrought-iron ends (second drawing)",
+      "seat_anchor": [
+        255,
+        220
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.48
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor. Requested as a side profile, but it was drawn as another 3/4-front bench, nearly the same as bench_park_wood_iron_3q_front. Mirror it for the opposite direction."
+    },
+    {
+      "path": "sprites/seats/wall_low_stone_segment_3q.png",
+      "category": "seats",
+      "width": 464,
+      "height": 388,
+      "name": "Low stone wall segment",
+      "seat_anchor": [
+        235,
+        70
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.3
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor. seat_anchor is on the flat top of the wall."
+    },
+    {
+      "path": "sprites/seats/planter_brick_edge_3q.png",
+      "category": "seats",
+      "width": 545,
+      "height": 374,
+      "name": "Brick planter edge / curb seat",
+      "seat_anchor": [
+        240,
+        160
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.3
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor. Sit on the brick rim; plants fill the middle, so use the front or side rim. seat_anchor is on the front rim."
+    },
+    {
+      "path": "sprites/seats/chair_bistro_cafe_side.png",
+      "category": "seats",
+      "width": 289,
+      "height": 482,
+      "name": "Bistro cafe chair with scrolled iron back",
+      "seat_anchor": [
+        110,
+        240
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.5
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor. Requested as a side profile; drawn 3/4. Mirror for the opposite direction."
+    },
+    {
+      "path": "sprites/seats/cafe_table_two_chairs_3q.png",
+      "category": "seats",
+      "width": 558,
+      "height": 452,
+      "name": "Cafe table with two bistro chairs",
+      "seat_anchor": [
+        115,
+        222
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.5
+      ],
+      "mirrorable": true,
+      "seat_anchors": [
+        [
+          115,
+          222
+        ],
+        [
+          425,
+          222
+        ]
+      ],
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor. Two seats: seat_anchor is the left chair; seat_anchors lists both chairs."
+    },
+    {
+      "path": "sprites/seats/chair_folding_camp_blue_3q.png",
+      "category": "seats",
+      "width": 356,
+      "height": 480,
+      "name": "Blue folding camp chair",
+      "seat_anchor": [
+        185,
+        265
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.48
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor."
+    },
+    {
+      "path": "sprites/seats/picnic_blanket_checkered_blue_yellow.png",
+      "category": "seats",
+      "width": 669,
+      "height": 380,
+      "name": "Checkered picnic blanket (blue and yellow), spread flat",
+      "seat_anchor": [
+        335,
+        190
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.08
+      ],
+      "mirrorable": true,
+      "fits": "ground sitters",
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor. For ground sitters (cross-legged sprites). Flat on the ground, so height_ratio is small; scale by width instead (about 2 adult heights wide)."
+    },
+    {
+      "path": "sprites/seats/crate_wooden_upturned_3q.png",
+      "category": "seats",
+      "width": 469,
+      "height": 472,
+      "name": "Wooden crate, upturned",
+      "seat_anchor": [
+        235,
+        75
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.3
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor."
+    },
+    {
+      "path": "sprites/seats/barrel_wooden_3q.png",
+      "category": "seats",
+      "width": 355,
+      "height": 476,
+      "name": "Wooden barrel with iron hoops",
+      "seat_anchor": [
+        175,
+        50
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.36
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor."
+    },
+    {
+      "path": "sprites/seats/suitcase_vintage_hardshell_3q.png",
+      "category": "seats",
+      "width": 527,
+      "height": 402,
+      "name": "Vintage brown hard-shell suitcase lying flat",
+      "seat_anchor": [
+        260,
+        95
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.25
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor."
+    },
+    {
+      "path": "sprites/seats/throne_royal_gold_red_velvet_3q_front.png",
+      "category": "seats",
+      "width": 420,
+      "height": 634,
+      "name": "Ornate royal gold-and-red-velvet throne",
+      "seat_anchor": [
+        200,
+        360
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.75
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor. Silly seat. Armrests are at the sides, so drawing the throne behind the sitter works."
+    },
+    {
+      "path": "sprites/seats/beanbag_purple_teal_3q.png",
+      "category": "seats",
+      "width": 505,
+      "height": 506,
+      "name": "Plump purple-and-teal beanbag chair",
+      "seat_anchor": [
+        225,
+        300
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.38
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor. Silly seat. seat_anchor is in the sunken middle; the front lobe can overlap the sitter's legs."
+    },
+    {
+      "path": "sprites/seats/deckchair_striped_blue_yellow.png",
+      "category": "seats",
+      "width": 503,
+      "height": 596,
+      "name": "Wooden deckchair with blue-and-yellow striped canvas",
+      "seat_anchor": [
+        190,
+        355
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.5
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor. Silly seat. Reclined seat; the lowest part of the sling is the seat_anchor."
+    },
+    {
+      "path": "sprites/seats/stool_tall_bar_3q.png",
+      "category": "seats",
+      "width": 331,
+      "height": 539,
+      "name": "Tall wooden bar stool",
+      "seat_anchor": [
+        160,
+        50
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.45
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor. Silly seat. High seat: the sitter's feet will dangle or rest on a rung."
+    },
+    {
+      "path": "sprites/seats/rocking_chair_wooden.png",
+      "category": "seats",
+      "width": 465,
+      "height": 608,
+      "name": "Wooden rocking chair",
+      "seat_anchor": [
+        205,
+        355
+      ],
+      "layer": "behind",
+      "facing": "3/4-front",
+      "height_ratio": [
+        0.58
+      ],
+      "mirrorable": true,
+      "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor. Silly seat. Drawn 3/4 side; mirror for the opposite direction."
     }
   ],
   "heads_note": "sprites/heads/: 25 mix-and-match heads (neck-up) for swapping onto crowd bodies. neck_anchor gives the bottom-centre of the neck in sprite pixels.",
   "props_note": "sprites/props/: 11 props (4 scooters, 4 inflatable floats for the lagoon, 3 hoverboard sprites incl. a teal+orange pair). Inner holes of the floats/donut and gaps in the scooters are transparent.",
-  "cleanup_note": "Enclosed pure-white background pockets (between limbs, props, sticks, ring centres) were removed across all sprites; intentional whites (shirts, eyes, teeth, socks, highlights, astronaut suits) were kept."
+  "cleanup_note": "Enclosed pure-white background pockets (between limbs, props, sticks, ring centres) were removed across all sprites; intentional whites (shirts, eyes, teeth, socks, highlights, astronaut suits) were kept.",
+  "seats_note": "sprites/seats/: 16 standalone seat sprites. Each has seat_anchor [x, y] (sprite pixels, where the sitter's hips land), layer ('behind' = draw the seat before the sitter) and facing. Seated people have their own seat_anchor under the hips. To pair: scale seat and sitter with the same depth factor, then place the sitter so sitter.seat_anchor == seat.seat_anchor (after scaling). Every seat is drawn 3/4 from the front/side and can be mirrored horizontally (mirror both the sprite and seat_anchor x -> width-1-x)."
 }

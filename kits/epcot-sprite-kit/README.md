@@ -41,6 +41,12 @@ Use a handful per scene, not all of them; they are meant to be surprising finds.
 - **White-pocket cleanup.** Enclosed pure-white background pockets (between arms and bodies, legs, sticks, canes, ring centres) were removed from every sprite. Intended whites such as shirts, eyes, teeth, socks, highlights and astronaut suits were kept. tools/hole_cleanup.py has the removal step.
 - **TMNT scale.** All four turtle ninjas use height_ratio 0.90 and are drawn at matching body scale.
 
+## Seats
+
+`sprites/seats/` has 16 standalone seats: benches, a stone wall, a planter edge, a bistro chair, a cafe table with two chairs, a camp chair, a picnic blanket, a crate, a barrel, a suitcase, a throne, a beanbag, a deckchair, a bar stool and a rocking chair. Each manifest entry has `seat_anchor` [x, y] in sprite pixels (where the sitter's hips land), `layer` (`"behind"`: draw the seat before the sitter) and `facing`. `cafe_table_two_chairs_3q` also lists `seat_anchors` for its two chairs.
+
+The seated people (`dyn_man_seated_sideways_eating_sandwich`, `dyn_woman_crosslegged_drinking_iced`, `dyn_wizard_crosslegged_drinking_tea`, and the pirate and elderly woman, who already have their own seats) carry their own `seat_anchor` under the hips. To seat someone: scale seat and sitter by the same depth factor, place the seat, then place the sitter so `sitter.seat_anchor` lands on `seat.seat_anchor`. The cross-legged sitters belong on the picnic blanket or the ground. Every seat is a 3/4 view and can be mirrored (then seat_anchor x becomes width - 1 - x).
+
 ## How to composite
 
 1. Load bg/epcot_blank_bg_4k.png as the base layer.

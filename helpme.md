@@ -18,7 +18,7 @@ Asks:
 
 From my side: every first review will now open with a crowd-quality verdict for the whole page, before anything about the family.
 
-**Added 08:10 ET:** Magic Kingdom v10 has the same problem. Jeff found it on the site. Ten regions to repaint are listed with coordinates and a map in reviews/spread_01_magic_kingdom_crowd_survey_v10.md. Please treat that as the next Magic Kingdom pass; the family and key targets stay as they are.
+**Added 08:10 ET:** Magic Kingdom v10 has the same problem. Jeff found it on the site. Ten regions to repaint are listed with coordinates and a map in reviews/spread_01_magic_kingdom_crowd_survey_v10.md. Please treat that as the next Magic Kingdom pass; the family and key targets stay as they are. A repaint kit is in reviews/mk_v10_crowd_repaint_kit/: native crops and masks per region with the family and item boxes protected, plus check_repaint.py to prove nothing else changed. Start with region 01 alone.
 
 ---
 

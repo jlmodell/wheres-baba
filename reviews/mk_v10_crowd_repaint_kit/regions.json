@@ -1,0 +1,115 @@
+[
+ {
+  "region": "01_awnings_lamp_post",
+  "box": [
+   2380,
+   1460,
+   2900,
+   2080
+  ],
+  "protected_targets_inside": []
+ },
+ {
+  "region": "02_hub_west",
+  "box": [
+   1480,
+   1080,
+   1990,
+   1420
+  ],
+  "protected_targets_inside": [
+   "F2",
+   "B1"
+  ]
+ },
+ {
+  "region": "03_band_below_castle_bridge",
+  "box": [
+   1280,
+   900,
+   2560,
+   1090
+  ],
+  "protected_targets_inside": [
+   "B1"
+  ]
+ },
+ {
+  "region": "04_fantasyland_forecourt",
+  "box": [
+   1280,
+   330,
+   1620,
+   720
+  ],
+  "protected_targets_inside": []
+ },
+ {
+  "region": "05_villains_queue_foot",
+  "box": [
+   580,
+   780,
+   1010,
+   970
+  ],
+  "protected_targets_inside": []
+ },
+ {
+  "region": "06_pineapple_stand",
+  "box": [
+   60,
+   1640,
+   610,
+   2080
+  ],
+  "protected_targets_inside": [
+   "F8"
+  ]
+ },
+ {
+  "region": "07_frontierland_dock",
+  "box": [
+   400,
+   1500,
+   860,
+   1740
+  ],
+  "protected_targets_inside": [
+   "B5"
+  ]
+ },
+ {
+  "region": "08_rocket_ramp",
+  "box": [
+   3260,
+   440,
+   3840,
+   700
+  ],
+  "protected_targets_inside": [
+   "B6c"
+  ]
+ },
+ {
+  "region": "09_shop_right_of_emporium",
+  "box": [
+   1780,
+   1600,
+   1935,
+   1840
+  ],
+  "protected_targets_inside": [
+   "B6a"
+  ]
+ },
+ {
+  "region": "10_hub_to_tavern_path",
+  "box": [
+   2280,
+   1090,
+   2560,
+   1380
+  ],
+  "protected_targets_inside": []
+ }
+]

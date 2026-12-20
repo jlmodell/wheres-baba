@@ -1,0 +1,624 @@
+{
+ "kit": "parks-sprite-kit",
+ "scenes": [
+  "magic-kingdom",
+  "hollywood-studios",
+  "animal-kingdom"
+ ],
+ "backgrounds": {
+  "bg/mk_blank_bg_4k.png": {
+   "width": 3840,
+   "height": 2160,
+   "park": "Magic Kingdom",
+   "notes": "Empty Magic Kingdom, no people or animals. Source render 1280x720, Lanczos-upscaled 3x with light unsharp mask."
+  },
+  "bg/mk_prepopulated_4k.png": {
+   "width": 3840,
+   "height": 2160,
+   "park": "Magic Kingdom",
+   "notes": "Magic Kingdom with themed crews pre-placed by Grok (see preplaced_boxes.json)."
+  },
+  "bg/hs_blank_bg_4k.png": {
+   "width": 3840,
+   "height": 2160,
+   "park": "Hollywood Studios",
+   "notes": "Empty Hollywood Studios, no people or animals. Source render 1280x720, Lanczos-upscaled 3x with light unsharp mask."
+  },
+  "bg/hs_prepopulated_4k.png": {
+   "width": 3840,
+   "height": 2160,
+   "park": "Hollywood Studios",
+   "notes": "Hollywood Studios with themed crews pre-placed by Grok (see preplaced_boxes.json)."
+  },
+  "bg/ak_blank_bg_4k.png": {
+   "width": 3840,
+   "height": 2160,
+   "park": "Animal Kingdom",
+   "notes": "Empty Animal Kingdom, no people or animals. Source render 1280x720, Lanczos-upscaled 3x with light unsharp mask."
+  },
+  "bg/ak_prepopulated_4k.png": {
+   "width": 3840,
+   "height": 2160,
+   "park": "Animal Kingdom",
+   "notes": "Animal Kingdom with themed crews pre-placed by Grok (see preplaced_boxes.json)."
+  }
+ },
+ "height_ratio_basis": "Adult human = 1.0. On the 4K canvases an adult is about 90-100 px tall on the far/top walkways, about 130-140 px mid-ground, about 180-190 px in the foreground; interpolate linearly with foot y. Multiply by height_ratio.",
+ "categories": {
+  "toy_story": 10,
+  "pandora": 9,
+  "star_wars": 22,
+  "droids": 12,
+  "villains": 10
+ },
+ "sprites": [
+  {
+   "path": "sprites/toy_story/toy_bo_peep_with_staff.png",
+   "category": "toy_story",
+   "width": 203,
+   "height": 285,
+   "name": "toy bo peep with staff",
+   "height_ratio": 1.0,
+   "notes": "Toy Story crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/toy_story/toy_bullseye_horse.png",
+   "category": "toy_story",
+   "width": 200,
+   "height": 258,
+   "name": "toy bullseye horse",
+   "height_ratio": 0.85,
+   "notes": "Toy Story crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/toy_story/toy_buzz_lightyear_walking_3q.png",
+   "category": "toy_story",
+   "width": 156,
+   "height": 254,
+   "name": "toy buzz lightyear walking 3q",
+   "height_ratio": 1.0,
+   "notes": "Toy Story crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/toy_story/toy_hamm_piggy_bank.png",
+   "category": "toy_story",
+   "width": 183,
+   "height": 166,
+   "name": "toy hamm piggy bank",
+   "height_ratio": 0.45,
+   "notes": "Toy Story crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/toy_story/toy_jessie_standing_3q.png",
+   "category": "toy_story",
+   "width": 124,
+   "height": 266,
+   "name": "toy jessie standing 3q",
+   "height_ratio": 0.98,
+   "notes": "Toy Story crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/toy_story/toy_little_green_aliens_trio.png",
+   "category": "toy_story",
+   "width": 247,
+   "height": 205,
+   "name": "toy little green aliens trio",
+   "height_ratio": 0.42,
+   "notes": "Toy Story crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/toy_story/toy_mr_potato_head.png",
+   "category": "toy_story",
+   "width": 158,
+   "height": 210,
+   "name": "toy mr potato head",
+   "height_ratio": 0.55,
+   "notes": "Toy Story crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/toy_story/toy_rex_standing.png",
+   "category": "toy_story",
+   "width": 218,
+   "height": 237,
+   "name": "toy rex standing",
+   "height_ratio": 0.95,
+   "notes": "Toy Story crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/toy_story/toy_slinky_dog.png",
+   "category": "toy_story",
+   "width": 205,
+   "height": 214,
+   "name": "toy slinky dog",
+   "height_ratio": 0.45,
+   "notes": "Toy Story crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/toy_story/toy_woody_walking_3q.png",
+   "category": "toy_story",
+   "width": 142,
+   "height": 289,
+   "name": "toy woody walking 3q",
+   "height_ratio": 1.0,
+   "notes": "Toy Story crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/pandora/banshee_ikran_standing.png",
+   "category": "pandora",
+   "width": 214,
+   "height": 229,
+   "name": "banshee ikran standing",
+   "height_ratio": 0.95,
+   "notes": "Pandora / Na'vi crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/pandora/navi_archer_with_bow_3q.png",
+   "category": "pandora",
+   "width": 180,
+   "height": 331,
+   "name": "navi archer with bow 3q",
+   "height_ratio": 1.3,
+   "notes": "Pandora / Na'vi crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/pandora/navi_banshee_rider_gear_3q.png",
+   "category": "pandora",
+   "width": 143,
+   "height": 312,
+   "name": "navi banshee rider gear 3q",
+   "height_ratio": 1.3,
+   "notes": "Pandora / Na'vi crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/pandora/navi_kneeling_touching_flora.png",
+   "category": "pandora",
+   "width": 246,
+   "height": 228,
+   "name": "navi kneeling touching flora",
+   "height_ratio": 1.3,
+   "notes": "Pandora / Na'vi crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/pandora/navi_sitting_crosslegged.png",
+   "category": "pandora",
+   "width": 182,
+   "height": 240,
+   "name": "navi sitting crosslegged",
+   "height_ratio": 1.3,
+   "notes": "Pandora / Na'vi crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/pandora/navi_walking_away_back.png",
+   "category": "pandora",
+   "width": 132,
+   "height": 320,
+   "name": "navi walking away back",
+   "height_ratio": 1.3,
+   "notes": "Pandora / Na'vi crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/pandora/navi_warrior_spear_walking.png",
+   "category": "pandora",
+   "width": 245,
+   "height": 318,
+   "name": "navi warrior spear walking",
+   "height_ratio": 1.3,
+   "notes": "Pandora / Na'vi crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/pandora/rda_amp_mech_suit.png",
+   "category": "pandora",
+   "width": 181,
+   "height": 311,
+   "name": "rda amp mech suit",
+   "height_ratio": 1.55,
+   "notes": "Pandora / Na'vi crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/pandora/woodsprite_glowing.png",
+   "category": "pandora",
+   "width": 112,
+   "height": 183,
+   "name": "woodsprite glowing",
+   "height_ratio": 0.55,
+   "notes": "Pandora / Na'vi crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_ahsoka_tano_dual_sabers.png",
+   "category": "star_wars",
+   "width": 245,
+   "height": 319,
+   "name": "sw ahsoka tano dual sabers",
+   "height_ratio": 0.98,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_boba_fett_jetpack.png",
+   "category": "star_wars",
+   "width": 150,
+   "height": 329,
+   "name": "sw boba fett jetpack",
+   "height_ratio": 1.0,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_chewbacca_bandolier.png",
+   "category": "star_wars",
+   "width": 132,
+   "height": 327,
+   "name": "sw chewbacca bandolier",
+   "height_ratio": 1.2,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_darth_maul_double_saber.png",
+   "category": "star_wars",
+   "width": 224,
+   "height": 334,
+   "name": "sw darth maul double saber",
+   "height_ratio": 1.0,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_darth_vader_red_saber.png",
+   "category": "star_wars",
+   "width": 240,
+   "height": 322,
+   "name": "sw darth vader red saber",
+   "height_ratio": 1.08,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_emperor_palpatine.png",
+   "category": "star_wars",
+   "width": 149,
+   "height": 326,
+   "name": "sw emperor palpatine",
+   "height_ratio": 0.95,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_ewok_spear_1.png",
+   "category": "star_wars",
+   "width": 172,
+   "height": 277,
+   "name": "sw ewok spear 1",
+   "height_ratio": 0.55,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_ewok_spear_2.png",
+   "category": "star_wars",
+   "width": 169,
+   "height": 278,
+   "name": "sw ewok spear 2",
+   "height_ratio": 0.55,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_han_solo_3q_back_blaster.png",
+   "category": "star_wars",
+   "width": 126,
+   "height": 302,
+   "name": "sw han solo 3q back blaster",
+   "height_ratio": 1.0,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_jawa_hooded_1.png",
+   "category": "star_wars",
+   "width": 139,
+   "height": 255,
+   "name": "sw jawa hooded 1",
+   "height_ratio": 0.62,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_jawa_hooded_2.png",
+   "category": "star_wars",
+   "width": 140,
+   "height": 238,
+   "name": "sw jawa hooded 2",
+   "height_ratio": 0.62,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_kylo_ren_crossguard_saber.png",
+   "category": "star_wars",
+   "width": 233,
+   "height": 339,
+   "name": "sw kylo ren crossguard saber",
+   "height_ratio": 1.02,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_lando_calrissian_cape.png",
+   "category": "star_wars",
+   "width": 169,
+   "height": 336,
+   "name": "sw lando calrissian cape",
+   "height_ratio": 1.0,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_luke_skywalker_lightsaber.png",
+   "category": "star_wars",
+   "width": 190,
+   "height": 320,
+   "name": "sw luke skywalker lightsaber",
+   "height_ratio": 1.0,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_mandalorian_with_grogu_pod.png",
+   "category": "star_wars",
+   "width": 238,
+   "height": 327,
+   "name": "sw mandalorian with grogu pod",
+   "height_ratio": 1.0,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_obi_wan_kenobi_robes.png",
+   "category": "star_wars",
+   "width": 142,
+   "height": 332,
+   "name": "sw obi wan kenobi robes",
+   "height_ratio": 1.0,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_princess_leia_white_robe.png",
+   "category": "star_wars",
+   "width": 84,
+   "height": 279,
+   "name": "sw princess leia white robe",
+   "height_ratio": 0.95,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_rey_staff_3q_back.png",
+   "category": "star_wars",
+   "width": 147,
+   "height": 329,
+   "name": "sw rey staff 3q back",
+   "height_ratio": 0.97,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_stormtrooper_aiming_blaster.png",
+   "category": "star_wars",
+   "width": 145,
+   "height": 318,
+   "name": "sw stormtrooper aiming blaster",
+   "height_ratio": 1.0,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_stormtrooper_standing.png",
+   "category": "star_wars",
+   "width": 124,
+   "height": 311,
+   "name": "sw stormtrooper standing",
+   "height_ratio": 1.0,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_tusken_raider_gaffi_stick.png",
+   "category": "star_wars",
+   "width": 184,
+   "height": 340,
+   "name": "sw tusken raider gaffi stick",
+   "height_ratio": 1.02,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/star_wars/sw_yoda_with_cane.png",
+   "category": "star_wars",
+   "width": 126,
+   "height": 194,
+   "name": "sw yoda with cane",
+   "height_ratio": 0.48,
+   "notes": "Star Wars crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/droids/droid_b1_battle_droid.png",
+   "category": "droids",
+   "width": 93,
+   "height": 301,
+   "name": "droid b1 battle droid",
+   "height_ratio": 1.05,
+   "notes": "Star Wars droids; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/droids/droid_bb8.png",
+   "category": "droids",
+   "width": 121,
+   "height": 181,
+   "name": "droid bb8",
+   "height_ratio": 0.48,
+   "notes": "Star Wars droids; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/droids/droid_bd1.png",
+   "category": "droids",
+   "width": 104,
+   "height": 250,
+   "name": "droid bd1",
+   "height_ratio": 0.32,
+   "notes": "Star Wars droids; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/droids/droid_c3po.png",
+   "category": "droids",
+   "width": 138,
+   "height": 320,
+   "name": "droid c3po",
+   "height_ratio": 1.0,
+   "notes": "Star Wars droids; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/droids/droid_chopper_c1_10p.png",
+   "category": "droids",
+   "width": 163,
+   "height": 230,
+   "name": "droid chopper c1 10p",
+   "height_ratio": 0.62,
+   "notes": "Star Wars droids; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/droids/droid_gonk_gnk.png",
+   "category": "droids",
+   "width": 150,
+   "height": 229,
+   "name": "droid gonk gnk",
+   "height_ratio": 0.62,
+   "notes": "Star Wars droids; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/droids/droid_ig11_silver.png",
+   "category": "droids",
+   "width": 101,
+   "height": 327,
+   "name": "droid ig11 silver",
+   "height_ratio": 1.08,
+   "notes": "Star Wars droids; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/droids/droid_imperial_probe_droid.png",
+   "category": "droids",
+   "width": 191,
+   "height": 263,
+   "name": "droid imperial probe droid",
+   "height_ratio": 0.85,
+   "notes": "Star Wars droids; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/droids/droid_k2so.png",
+   "category": "droids",
+   "width": 124,
+   "height": 329,
+   "name": "droid k2so",
+   "height_ratio": 1.18,
+   "notes": "Star Wars droids; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/droids/droid_mouse_droid_mse6.png",
+   "category": "droids",
+   "width": 99,
+   "height": 156,
+   "name": "droid mouse droid mse6",
+   "height_ratio": 0.3,
+   "notes": "Star Wars droids; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/droids/droid_pit_droid.png",
+   "category": "droids",
+   "width": 102,
+   "height": 179,
+   "name": "droid pit droid",
+   "height_ratio": 0.7,
+   "notes": "Star Wars droids; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/droids/droid_r2d2.png",
+   "category": "droids",
+   "width": 160,
+   "height": 226,
+   "name": "droid r2d2",
+   "height_ratio": 0.62,
+   "notes": "Star Wars droids; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/villains/villain_captain_hook.png",
+   "category": "villains",
+   "width": 145,
+   "height": 325,
+   "name": "villain captain hook",
+   "height_ratio": 1.0,
+   "notes": "Disney Villains crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/villains/villain_cruella_de_vil.png",
+   "category": "villains",
+   "width": 166,
+   "height": 324,
+   "name": "villain cruella de vil",
+   "height_ratio": 1.0,
+   "notes": "Disney Villains crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/villains/villain_dr_facilier.png",
+   "category": "villains",
+   "width": 151,
+   "height": 344,
+   "name": "villain dr facilier",
+   "height_ratio": 1.02,
+   "notes": "Disney Villains crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/villains/villain_evil_queen_apple.png",
+   "category": "villains",
+   "width": 190,
+   "height": 322,
+   "name": "villain evil queen apple",
+   "height_ratio": 1.0,
+   "notes": "Disney Villains crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/villains/villain_gaston_flexing.png",
+   "category": "villains",
+   "width": 184,
+   "height": 334,
+   "name": "villain gaston flexing",
+   "height_ratio": 1.05,
+   "notes": "Disney Villains crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/villains/villain_hades_flaming_hair.png",
+   "category": "villains",
+   "width": 134,
+   "height": 335,
+   "name": "villain hades flaming hair",
+   "height_ratio": 1.05,
+   "notes": "Disney Villains crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/villains/villain_jafar_cobra_staff.png",
+   "category": "villains",
+   "width": 189,
+   "height": 332,
+   "name": "villain jafar cobra staff",
+   "height_ratio": 1.02,
+   "notes": "Disney Villains crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/villains/villain_maleficent_staff.png",
+   "category": "villains",
+   "width": 193,
+   "height": 318,
+   "name": "villain maleficent staff",
+   "height_ratio": 1.08,
+   "notes": "Disney Villains crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/villains/villain_scar_lion.png",
+   "category": "villains",
+   "width": 269,
+   "height": 234,
+   "name": "villain scar lion",
+   "height_ratio": 0.72,
+   "notes": "Disney Villains crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  },
+  {
+   "path": "sprites/villains/villain_ursula_tentacles.png",
+   "category": "villains",
+   "width": 198,
+   "height": 304,
+   "name": "villain ursula tentacles",
+   "height_ratio": 1.0,
+   "notes": "Disney Villains crew; transparent RGBA cutout, ~55\u00b0 high-angle ligne-claire."
+  }
+ ],
+ "preplaced_boxes": "preplaced_boxes.json"
+}

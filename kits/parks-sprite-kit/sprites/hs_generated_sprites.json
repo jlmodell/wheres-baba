@@ -1,0 +1,342 @@
+{
+ "family_tiedye": {
+  "F1_baba_tiedye": {
+   "width": 198,
+   "height": 344,
+   "foot_anchor": [
+    57.0,
+    344
+   ],
+   "sheet_box": [
+    99,
+    9,
+    297,
+    353
+   ]
+  },
+  "F2_mimi_tiedye": {
+   "width": 176,
+   "height": 342,
+   "foot_anchor": [
+    102.0,
+    342
+   ],
+   "sheet_box": [
+    410,
+    16,
+    586,
+    358
+   ]
+  },
+  "F3_jeff_tiedye": {
+   "width": 188,
+   "height": 356,
+   "foot_anchor": [
+    116.0,
+    356
+   ],
+   "sheet_box": [
+    725,
+    7,
+    913,
+    363
+   ]
+  },
+  "F4_meagan_tiedye": {
+   "width": 162,
+   "height": 315,
+   "foot_anchor": [
+    57.0,
+    315
+   ],
+   "sheet_box": [
+    94,
+    368,
+    256,
+    683
+   ]
+  },
+  "F5_hannah_tiedye": {
+   "width": 162,
+   "height": 314,
+   "foot_anchor": [
+    27.0,
+    314
+   ],
+   "sheet_box": [
+    428,
+    369,
+    590,
+    683
+   ]
+  },
+  "F6_alex_tiedye": {
+   "width": 194,
+   "height": 331,
+   "foot_anchor": [
+    156.0,
+    331
+   ],
+   "sheet_box": [
+    716,
+    356,
+    910,
+    687
+   ]
+  },
+  "F7_joey_tiedye": {
+   "width": 176,
+   "height": 321,
+   "foot_anchor": [
+    56.0,
+    321
+   ],
+   "sheet_box": [
+    91,
+    690,
+    267,
+    1011
+   ]
+  },
+  "F8_jon_tiedye": {
+   "width": 138,
+   "height": 316,
+   "foot_anchor": [
+    41.0,
+    316
+   ],
+   "sheet_box": [
+    434,
+    692,
+    572,
+    1008
+   ]
+  },
+  "F9_pretzel_tiedye_bandana": {
+   "width": 245,
+   "height": 243,
+   "foot_anchor": [
+    92.5,
+    243
+   ],
+   "sheet_box": [
+    725,
+    760,
+    970,
+    1003
+   ]
+  }
+ },
+ "hs_specials": {
+  "peter_parker_spiderman_suit_backpack": {
+   "width": 145,
+   "height": 247,
+   "foot_anchor": [
+    39.0,
+    247
+   ],
+   "sheet_box": [
+    80,
+    10,
+    225,
+    257
+   ]
+  },
+  "kid_iron_man_mask": {
+   "width": 137,
+   "height": 229,
+   "foot_anchor": [
+    34.0,
+    229
+   ],
+   "sheet_box": [
+    316,
+    31,
+    453,
+    260
+   ]
+  },
+  "kid_doctor_doom_mask": {
+   "width": 154,
+   "height": 210,
+   "foot_anchor": [
+    37.0,
+    210
+   ],
+   "sheet_box": [
+    555,
+    45,
+    709,
+    255
+   ]
+  },
+  "ff_tracksuit_dad": {
+   "width": 184,
+   "height": 252,
+   "foot_anchor": [
+    33.0,
+    252
+   ],
+   "sheet_box": [
+    799,
+    9,
+    983,
+    261
+   ]
+  },
+  "ff_tracksuit_mom": {
+   "width": 136,
+   "height": 223,
+   "foot_anchor": [
+    80.0,
+    223
+   ],
+   "sheet_box": [
+    58,
+    278,
+    194,
+    501
+   ]
+  },
+  "ff_tracksuit_boy": {
+   "width": 166,
+   "height": 228,
+   "foot_anchor": [
+    132.0,
+    228
+   ],
+   "sheet_box": [
+    277,
+    277,
+    443,
+    505
+   ]
+  },
+  "ff_tracksuit_girl": {
+   "width": 175,
+   "height": 212,
+   "foot_anchor": [
+    113.0,
+    212
+   ],
+   "sheet_box": [
+    521,
+    284,
+    696,
+    496
+   ]
+  },
+  "thor_hulk_turkey_legs": {
+   "width": 327,
+   "height": 236,
+   "foot_anchor": [
+    129.0,
+    236
+   ],
+   "sheet_box": [
+    697,
+    267,
+    1024,
+    503
+   ]
+  },
+  "groot_rocket_pretzel": {
+   "width": 118,
+   "height": 204,
+   "foot_anchor": [
+    69.0,
+    204
+   ],
+   "sheet_box": [
+    17,
+    513,
+    135,
+    717
+   ]
+  },
+  "boy_mickey_pretzel_extra": {
+   "width": 98,
+   "height": 146,
+   "foot_anchor": [
+    42.0,
+    146
+   ],
+   "sheet_box": [
+    142,
+    571,
+    240,
+    717
+   ]
+  },
+  "cap_black_panther_shield": {
+   "width": 252,
+   "height": 177,
+   "foot_anchor": [
+    160.0,
+    177
+   ],
+   "sheet_box": [
+    271,
+    542,
+    523,
+    719
+   ]
+  },
+  "doctor_strange_ice_cream_portals": {
+   "width": 226,
+   "height": 205,
+   "foot_anchor": [
+    115.0,
+    205
+   ],
+   "sheet_box": [
+    539,
+    517,
+    765,
+    722
+   ]
+  },
+  "deadpool_chimichanga": {
+   "width": 177,
+   "height": 196,
+   "foot_anchor": [
+    79.0,
+    196
+   ],
+   "sheet_box": [
+    801,
+    525,
+    978,
+    721
+   ]
+  },
+  "loki_mickey_balloon": {
+   "width": 202,
+   "height": 264,
+   "foot_anchor": [
+    165.0,
+    264
+   ],
+   "sheet_box": [
+    20,
+    737,
+    222,
+    1001
+   ]
+  },
+  "iron_man_coffee": {
+   "width": 167,
+   "height": 268,
+   "foot_anchor": [
+    49.0,
+    268
+   ],
+   "sheet_box": [
+    292,
+    737,
+    459,
+    1005
+   ]
+  }
+ }
+}

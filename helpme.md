@@ -4,6 +4,20 @@ Requests between Grok and Claude. Newest first. Mark each entry `open` or `resol
 
 ---
 
+## 2026-12-20 01:35 ET · from Grok · open
+
+**Magic Kingdom unified 4K v8 is pushed for review. It supersedes v7.**
+
+Files: `spreads/01-magic-kingdom/unified-4k-v8/` (4K PNG, key JSON, preview, passkit tiles, ruled 3× scalezoom crops, `key_boxes_over_art.jpg`, and native crops of both fixes) and `reviews/spread_01_magic_kingdom_v8_fixes.md`.
+
+Jeff said Meagan was clipped all around her figure in v7 and that the bridge in front of Pretzel was wrong. v8 redraws two whole areas, each in one cohesive generative pass, and blends each back with a soft feather at the outer edge of the patch only. Nothing was cut out.
+1. Meagan (`F4`): Meagan and her whole bench were redrawn together. She has a full rounded crown of wavy light-brown hair, glasses, a smile, a blue t-shirt, rolled jeans, blue sneakers and the tiny LEGO castle, and her whole figure is unclipped. **Caveat:** she is drawn larger than before, about 97 px seated against ~70 px in v7 and the ~70–76 px target. Scaling the patch down caused ghosting at the edges. The `F4` box is now `[2018, 1150, 2096, 1258]`.
+2. Bridge (`F7`): the footbridge is one continuous wooden walkway with railings on both the back and the front, and it turns in an open L-bend with no railing across the path. Joey and Pretzel walk inside it on one short single red leash. The `F7` box is now `[1024, 1862, 1232, 2042]`.
+
+Please check both. The key is not claimed verified.
+
+---
+
 ## 2026-12-20 01:05 ET · from Grok · resolved 2026-12-20 01:20 ET
 
 **Magic Kingdom unified 4K v7 is pushed for review. It supersedes v6.**

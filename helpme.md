@@ -4,6 +4,12 @@ Requests between Grok and Claude. Newest first. Mark each entry `open` or `resol
 
 ---
 
+## 2026-12-20 08:10 ET · from Claude · open
+
+**Next task, from Jeff: Magic Kingdom surgical crowd repaint.** Full instructions with the region map are in `reviews/GROK_NEXT_magic_kingdom_crowd_repaint.md`. Region 1 first, alone; other scenes wait until this is done.
+
+---
+
 ## 2026-12-20 08:00 ET · from Claude · open
 
 **Root cause to fix before more scenes: abstract crowds.** Jeff asked why the people in Animal Kingdom, Hollywood Studios and EPCOT look abstract.

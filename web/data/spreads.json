@@ -266,9 +266,9 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/animal-kingdom/full-kn9g2yo.webp",
-    "mid": "/spreads/animal-kingdom/mid-kn9g2yo.webp",
-    "thumb": "/spreads/animal-kingdom/thumb-kn9g2yo.webp",
+    "full": "/spreads/animal-kingdom/full-irfq2yo.webp",
+    "mid": "/spreads/animal-kingdom/mid-irfq2yo.webp",
+    "thumb": "/spreads/animal-kingdom/thumb-irfq2yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -302,10 +302,10 @@
         "name": "Jeff",
         "hint": "Africa / Harambe market",
         "box": [
-          851,
-          561,
-          899,
-          673
+          868,
+          572,
+          903,
+          684
         ],
         "art": "/cast/F3.webp"
       },
@@ -315,10 +315,10 @@
         "name": "Meagan",
         "hint": "Discovery Island plaza, bench south-east of the Tree of Life",
         "box": [
-          1687,
-          1051,
-          1725,
-          1117
+          1676,
+          1052,
+          1728,
+          1126
         ],
         "art": "/cast/F4.webp"
       },
@@ -341,10 +341,10 @@
         "name": "Alex",
         "hint": "Asia, path below Expedition Everest",
         "box": [
-          2301,
-          381,
-          2372,
-          459
+          2298,
+          404,
+          2358,
+          470
         ],
         "art": "/cast/F6.webp"
       },
@@ -367,10 +367,10 @@
         "name": "Jon",
         "hint": "Pandora / lower-left boardwalk by the river",
         "box": [
-          1007,
-          1731,
-          1063,
-          1833
+          1014,
+          1708,
+          1088,
+          1816
         ],
         "art": "/cast/F8.webp"
       },
@@ -445,10 +445,10 @@
         "name": "Pizza slice 1",
         "hint": "DinoLand U.S.A. fossil dig",
         "box": [
-          3079,
-          1641,
-          3117,
-          1682
+          3045,
+          1647,
+          3098,
+          1685
         ],
         "art": "/cast/B6.webp"
       },
@@ -533,15 +533,236 @@
     ]
   },
   {
+    "slug": "hollywood-studios",
+    "title": "Hollywood Studios",
+    "order": 3,
+    "status": "draft",
+    "width": 3840,
+    "height": 2160,
+    "full": "/spreads/hollywood-studios/full-4atj2yo.webp",
+    "mid": "/spreads/hollywood-studios/mid-4atj2yo.webp",
+    "thumb": "/spreads/hollywood-studios/thumb-4atj2yo.webp",
+    "targets": [
+      {
+        "id": "F1",
+        "category": "family",
+        "name": "Baba",
+        "hint": "lower center, stone plaza below Echo Lake",
+        "box": [
+          1756,
+          1776,
+          1840,
+          1944
+        ],
+        "art": "/cast/F1.webp"
+      },
+      {
+        "id": "F2",
+        "category": "family",
+        "name": "Mimi",
+        "hint": "upper right, path by the Hollywood Tower Hotel",
+        "box": [
+          3478,
+          420,
+          3532,
+          558
+        ],
+        "art": "/cast/F2.webp"
+      },
+      {
+        "id": "F3",
+        "category": "family",
+        "name": "Jeff",
+        "hint": "left of center, Galaxy's Edge rockwork area",
+        "box": [
+          1018,
+          681,
+          1066,
+          800
+        ],
+        "art": "/cast/F3.webp"
+      },
+      {
+        "id": "F4",
+        "category": "family",
+        "name": "Meagan",
+        "hint": "lower left, Toy Story Land edge, bench behind coaster track",
+        "box": [
+          796,
+          1742,
+          910,
+          1872
+        ],
+        "art": "/cast/F4.webp"
+      },
+      {
+        "id": "F5",
+        "category": "family",
+        "name": "Hannah",
+        "hint": "lower left, Toy Story Land plaza",
+        "box": [
+          588,
+          1764,
+          654,
+          1890
+        ],
+        "art": "/cast/F5.webp"
+      },
+      {
+        "id": "F6",
+        "category": "family",
+        "name": "Alex",
+        "hint": "lower center-right, stone plaza east of the footbridges, between two green-shirted adults seen from behind",
+        "box": [
+          2130,
+          1734,
+          2269,
+          1848
+        ],
+        "art": "/cast/F6.webp"
+      },
+      {
+        "id": "F7",
+        "category": "family",
+        "name": "Joey & Pretzel",
+        "hint": "mid right, wooden footbridge over Echo Lake",
+        "box": [
+          2372,
+          1312,
+          2492,
+          1432
+        ],
+        "art": "/cast/F7.webp"
+      },
+      {
+        "id": "F8",
+        "category": "family",
+        "name": "Jon",
+        "hint": "lower right, plaza near Monsters, Inc.",
+        "box": [
+          2498,
+          1794,
+          2566,
+          1940
+        ],
+        "art": "/cast/F8.webp"
+      },
+      {
+        "id": "B1",
+        "category": "bonus",
+        "name": "Pretzel's pink donut",
+        "hint": "mid left, Galaxy's Edge market crowd",
+        "box": [
+          777,
+          835,
+          823,
+          881
+        ],
+        "art": "/cast/B1.webp"
+      },
+      {
+        "id": "B2",
+        "category": "bonus",
+        "name": "Alex's magic wand",
+        "hint": "mid right, paving below the door coaster track, Monsters Inc. side",
+        "box": [
+          3315,
+          1158,
+          3366,
+          1187
+        ],
+        "art": "/cast/B2.webp"
+      },
+      {
+        "id": "B3",
+        "category": "bonus",
+        "name": "Dance shoes & compact",
+        "hint": "bottom right, sidewalk in front of Monsters, Inc.",
+        "box": [
+          2952,
+          2017,
+          2998,
+          2053
+        ],
+        "art": "/cast/B3.webp"
+      },
+      {
+        "id": "B4",
+        "category": "bonus",
+        "name": "Mimi's mini vacuum",
+        "hint": "bottom left, Toy Story Land crowd near bottom edge",
+        "box": [
+          1147,
+          2069,
+          1177,
+          2107
+        ],
+        "art": "/cast/B4.webp"
+      },
+      {
+        "id": "B5",
+        "category": "bonus",
+        "name": "Baba's AirPods",
+        "hint": "bottom center, paving below Echo Lake",
+        "box": [
+          1686,
+          2052,
+          1714,
+          2083
+        ],
+        "art": "/cast/B5.webp"
+      },
+      {
+        "id": "B6a",
+        "category": "bonus",
+        "name": "Pizza slice 1",
+        "hint": "lower center-right, paving above Jon",
+        "box": [
+          2547,
+          1661,
+          2583,
+          1703
+        ],
+        "art": "/cast/B6.webp"
+      },
+      {
+        "id": "B6b",
+        "category": "bonus",
+        "name": "Pizza slice 2",
+        "hint": "mid left, Toy Story Land blocks",
+        "box": [
+          591,
+          1139,
+          627,
+          1183
+        ],
+        "art": "/cast/B6.webp"
+      },
+      {
+        "id": "B6c",
+        "category": "bonus",
+        "name": "Pizza slice 3",
+        "hint": "mid right edge, Toy Story blocks below the door coaster",
+        "box": [
+          3676,
+          1139,
+          3712,
+          1182
+        ],
+        "art": "/cast/B6.webp"
+      }
+    ]
+  },
+  {
     "slug": "epcot",
     "title": "EPCOT",
     "order": 4,
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/epcot/full-kq8u2yo.webp",
-    "mid": "/spreads/epcot/mid-kq8u2yo.webp",
-    "thumb": "/spreads/epcot/thumb-kq8u2yo.webp",
+    "full": "/spreads/epcot/full-gya02yo.webp",
+    "mid": "/spreads/epcot/mid-gya02yo.webp",
+    "thumb": "/spreads/epcot/thumb-gya02yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -549,10 +770,10 @@
         "name": "Baba",
         "hint": "lower center, paving below the clock tower / UK area",
         "box": [
-          1688,
-          1626,
-          1740,
-          1736
+          1686,
+          1622,
+          1742,
+          1738
         ],
         "art": "/cast/F1.webp"
       },
@@ -586,12 +807,12 @@
         "id": "F4",
         "category": "family",
         "name": "Meagan",
-        "hint": "bottom center-left, bench by the building and bushes",
+        "hint": "bottom center-left, bench by the building and bushes (redrawn larger at local scale in v3)",
         "box": [
-          1528,
-          1897,
-          1586,
-          1964
+          1496,
+          1888,
+          1562,
+          1992
         ],
         "art": "/cast/F4.webp"
       },
@@ -614,10 +835,10 @@
         "name": "Alex",
         "hint": "mid left, paving below the pagoda",
         "box": [
-          540,
-          1218,
-          610,
-          1336
+          536,
+          1234,
+          606,
+          1350
         ],
         "art": "/cast/F6.webp"
       },
@@ -640,10 +861,10 @@
         "name": "Jon",
         "hint": "lower right, near the totem pole",
         "box": [
-          3226,
-          1809,
-          3270,
-          1893
+          3222,
+          1756,
+          3274,
+          1894
         ],
         "art": "/cast/F8.webp"
       },
@@ -703,7 +924,7 @@
         "id": "B5",
         "category": "bonus",
         "name": "Baba's AirPods",
-        "hint": "bottom right, paving near the bottom edge",
+        "hint": "bottom right corner, open paving near the bottom edge, well away from B2 (upper left)",
         "box": [
           3272,
           2048,
@@ -742,12 +963,12 @@
         "id": "B6c",
         "category": "bonus",
         "name": "Pizza slice 3",
-        "hint": "lower center, paving above Baba",
+        "hint": "mid right, paving below the France pavilion / Eiffel Tower area, far from every family member",
         "box": [
-          1677,
-          1545,
-          1717,
-          1579
+          3004,
+          1122,
+          3052,
+          1156
         ],
         "art": "/cast/B6.webp"
       }

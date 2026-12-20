@@ -51,8 +51,8 @@
       "title": "Animal Kingdom",
       "order": 2,
       "status": "draft",
-      "image": "spreads/02-animal-kingdom/unified-4k-v3/spread_02_ak_unified_4k_v3.png",
-      "key": "spreads/02-animal-kingdom/unified-4k-v3/spread_02_ak_unified_v3_key.json",
+      "image": "spreads/02-animal-kingdom/unified-4k-v5/spread_02_ak_unified_4k_v5.png",
+      "key": "spreads/02-animal-kingdom/unified-4k-v5/spread_02_ak_unified_v5_key.json",
       "names": {
         "F1": "Baba",
         "F2": "Mimi",
@@ -81,8 +81,34 @@
       "title": "EPCOT",
       "order": 4,
       "status": "draft",
-      "image": "spreads/04-epcot/unified-4k-v2/spread_04_epcot_unified_4k_v2.png",
-      "key": "spreads/04-epcot/unified-4k-v2/spread_04_epcot_unified_v2_key.json",
+      "image": "spreads/04-epcot/unified-4k-v3/spread_04_epcot_unified_4k_v3.png",
+      "key": "spreads/04-epcot/unified-4k-v3/spread_04_epcot_unified_v3_key.json",
+      "names": {
+        "F1": "Baba",
+        "F2": "Mimi",
+        "F3": "Jeff",
+        "F4": "Meagan",
+        "F5": "Hannah",
+        "F6": "Alex",
+        "F7": "Joey & Pretzel",
+        "F8": "Jon",
+        "B1": "Pretzel's pink donut",
+        "B2": "Alex's magic wand",
+        "B3": "Dance shoes & compact",
+        "B4": "Mimi's mini vacuum",
+        "B5": "Baba's AirPods",
+        "B6a": "Pizza slice 1",
+        "B6b": "Pizza slice 2",
+        "B6c": "Pizza slice 3"
+      }
+    },
+    {
+      "slug": "hollywood-studios",
+      "title": "Hollywood Studios",
+      "order": 3,
+      "status": "draft",
+      "image": "spreads/03-hollywood-studios/unified-4k-v3/spread_03_hs_unified_4k_v3.png",
+      "key": "spreads/03-hollywood-studios/unified-4k-v3/spread_03_hs_unified_v3_key.json",
       "names": {
         "F1": "Baba",
         "F2": "Mimi",
@@ -104,7 +130,6 @@
     }
   ],
   "comingSoon": [
-    "Hollywood Studios",
     "Publix",
     "Aldi",
     "Oviedo on the Lake Park",

@@ -1,0 +1,469 @@
+{
+  "spread": "01-magic-kingdom",
+  "version": "unified-4k-v5",
+  "dimensions": {
+    "width": 3840,
+    "height": 2160
+  },
+  "target_count": 19,
+  "image": "spread_01_mk_unified_4k_v5.png",
+  "targets": [
+    {
+      "id": "F1",
+      "category": "family",
+      "name": "Baba (eating soft pretzel by pretzel cart)",
+      "box": [
+        2270,
+        1874,
+        2340,
+        2018
+      ],
+      "zone": "Main Street USA (lower-center)",
+      "center": [
+        2305,
+        1946
+      ],
+      "size": [
+        70,
+        144
+      ],
+      "norm_center": [
+        0.6003,
+        0.9009
+      ]
+    },
+    {
+      "id": "F2",
+      "category": "family",
+      "name": "Mimi / Lori (reading folded itinerary map)",
+      "box": [
+        1546,
+        1162,
+        1612,
+        1298
+      ],
+      "zone": "Hub west rim",
+      "center": [
+        1579,
+        1230
+      ],
+      "size": [
+        66,
+        136
+      ],
+      "norm_center": [
+        0.4112,
+        0.5694
+      ]
+    },
+    {
+      "id": "F3",
+      "category": "family",
+      "name": "Jeff (Bills shirt, facing viewer, photographing Gaston juggling eggs)",
+      "box": [
+        2740,
+        962,
+        2804,
+        1072
+      ],
+      "zone": "Gaston's Tavern courtyard",
+      "center": [
+        2772,
+        1017
+      ],
+      "size": [
+        64,
+        110
+      ],
+      "norm_center": [
+        0.7219,
+        0.4708
+      ]
+    },
+    {
+      "id": "F4",
+      "category": "family",
+      "name": "Meagan (seated on east Hub bench building tiny LEGO castle, seated scale ~74 px)",
+      "box": [
+        2022,
+        1154,
+        2092,
+        1238
+      ],
+      "zone": "Hub east bench",
+      "center": [
+        2057,
+        1196
+      ],
+      "size": [
+        70,
+        84
+      ],
+      "norm_center": [
+        0.5357,
+        0.5537
+      ]
+    },
+    {
+      "id": "F5",
+      "category": "family",
+      "name": "Hannah (dancing beside the two drumming custodians)",
+      "box": [
+        3378,
+        1842,
+        3464,
+        2012
+      ],
+      "zone": "Lower Main Street plaza",
+      "center": [
+        3421,
+        1927
+      ],
+      "size": [
+        86,
+        170
+      ],
+      "norm_center": [
+        0.8909,
+        0.8921
+      ]
+    },
+    {
+      "id": "F6",
+      "category": "family",
+      "name": "Alex (Mickey ears, pointing wand toward Villains Land, child scale)",
+      "box": [
+        1152,
+        766,
+        1262,
+        894
+      ],
+      "zone": "Villains Land / Fantasyland path",
+      "center": [
+        1207,
+        830
+      ],
+      "size": [
+        110,
+        128
+      ],
+      "norm_center": [
+        0.3143,
+        0.3843
+      ]
+    },
+    {
+      "id": "F7",
+      "category": "family",
+      "name": "Joey & Pretzel (crossing wooden bridge, single red leash, no costume)",
+      "box": [
+        1024,
+        1862,
+        1224,
+        2048
+      ],
+      "zone": "Adventureland wooden footbridge",
+      "center": [
+        1124,
+        1955
+      ],
+      "size": [
+        200,
+        186
+      ],
+      "norm_center": [
+        0.2927,
+        0.9051
+      ]
+    },
+    {
+      "id": "F8",
+      "category": "family",
+      "name": "Jon (no sunglasses, 3/4 view carrying 2 Dole Whips)",
+      "box": [
+        272,
+        1836,
+        344,
+        1974
+      ],
+      "zone": "Adventureland Dole Whip stand",
+      "center": [
+        308,
+        1905
+      ],
+      "size": [
+        72,
+        138
+      ],
+      "norm_center": [
+        0.0802,
+        0.8819
+      ]
+    },
+    {
+      "id": "B1",
+      "category": "bonus",
+      "name": "Bitten pink donut on Hub fountain",
+      "box": [
+        1898,
+        1082,
+        1976,
+        1138
+      ],
+      "zone": "Hub central fountain",
+      "center": [
+        1937,
+        1110
+      ],
+      "size": [
+        78,
+        56
+      ],
+      "norm_center": [
+        0.5044,
+        0.5139
+      ]
+    },
+    {
+      "id": "B2",
+      "category": "bonus",
+      "name": "Alex's magic wand lying flat on castle bridge parapet (no glow)",
+      "box": [
+        2002,
+        752,
+        2076,
+        792
+      ],
+      "zone": "Castle moat bridge parapet",
+      "center": [
+        2039,
+        772
+      ],
+      "size": [
+        74,
+        40
+      ],
+      "norm_center": [
+        0.531,
+        0.3574
+      ]
+    },
+    {
+      "id": "B3",
+      "category": "bonus",
+      "name": "Black dance shoes & pink compact on Main Street curb",
+      "box": [
+        3584,
+        1762,
+        3638,
+        1804
+      ],
+      "zone": "Main Street east curb",
+      "center": [
+        3611,
+        1783
+      ],
+      "size": [
+        54,
+        42
+      ],
+      "norm_center": [
+        0.9404,
+        0.8255
+      ]
+    },
+    {
+      "id": "B4",
+      "category": "bonus",
+      "name": "Mimi's handheld mini table vacuum on tavern outdoor table",
+      "box": [
+        2904,
+        962,
+        2964,
+        1004
+      ],
+      "zone": "Gaston's Tavern outdoor table",
+      "center": [
+        2934,
+        983
+      ],
+      "size": [
+        60,
+        42
+      ],
+      "norm_center": [
+        0.7641,
+        0.4551
+      ]
+    },
+    {
+      "id": "B5",
+      "category": "bonus",
+      "name": "Baba's small inked white AirPods case on wooden dock plank",
+      "box": [
+        706,
+        1656,
+        754,
+        1708
+      ],
+      "zone": "Frontierland wooden dock",
+      "center": [
+        730,
+        1682
+      ],
+      "size": [
+        48,
+        52
+      ],
+      "norm_center": [
+        0.1901,
+        0.7787
+      ]
+    },
+    {
+      "id": "B6a",
+      "category": "bonus",
+      "name": "Pepperoni pizza slice #1 (by Emporium awning)",
+      "box": [
+        1918,
+        1636,
+        1976,
+        1674
+      ],
+      "zone": "Main Street / Emporium sidewalk",
+      "center": [
+        1947,
+        1655
+      ],
+      "size": [
+        58,
+        38
+      ],
+      "norm_center": [
+        0.507,
+        0.7662
+      ]
+    },
+    {
+      "id": "B6b",
+      "category": "bonus",
+      "name": "Pepperoni pizza slice #2 (on Frontierland river rock)",
+      "box": [
+        874,
+        1768,
+        926,
+        1816
+      ],
+      "zone": "Frontierland rocky bank",
+      "center": [
+        900,
+        1792
+      ],
+      "size": [
+        52,
+        48
+      ],
+      "norm_center": [
+        0.2344,
+        0.8296
+      ]
+    },
+    {
+      "id": "B6c",
+      "category": "bonus",
+      "name": "Pepperoni pizza slice #3 (on Tomorrowland PeopleMover walkway)",
+      "box": [
+        3518,
+        608,
+        3576,
+        656
+      ],
+      "zone": "Tomorrowland elevated walkway",
+      "center": [
+        3547,
+        632
+      ],
+      "size": [
+        58,
+        48
+      ],
+      "norm_center": [
+        0.9237,
+        0.2926
+      ]
+    },
+    {
+      "id": "E1",
+      "category": "easter_egg",
+      "name": "Frozen Walt in glass cryo-jar beside retro computer (no glow)",
+      "box": [
+        3304,
+        904,
+        3446,
+        1062
+      ],
+      "zone": "Tomorrowland rooftop glass kiosk",
+      "center": [
+        3375,
+        983
+      ],
+      "size": [
+        142,
+        158
+      ],
+      "norm_center": [
+        0.8789,
+        0.4551
+      ]
+    },
+    {
+      "id": "E2",
+      "category": "easter_egg",
+      "name": "Dapper Dans quartet (exactly 4 singers at crowd scale)",
+      "box": [
+        3068,
+        1336,
+        3246,
+        1480
+      ],
+      "zone": "Main Street by balloon bunch",
+      "center": [
+        3157,
+        1408
+      ],
+      "size": [
+        178,
+        144
+      ],
+      "norm_center": [
+        0.8221,
+        0.6519
+      ]
+    },
+    {
+      "id": "E3",
+      "category": "easter_egg",
+      "name": "Two white-uniformed Disney custodial janitors drumming on upside-down cans",
+      "box": [
+        3208,
+        1796,
+        3368,
+        1972
+      ],
+      "zone": "Lower Main Street plaza",
+      "center": [
+        3288,
+        1884
+      ],
+      "size": [
+        160,
+        176
+      ],
+      "norm_center": [
+        0.8562,
+        0.8722
+      ],
+      "note": "v5: two drumming custodians shrunk ~17% to crowd scale; Hannah unchanged"
+    }
+  ]
+}

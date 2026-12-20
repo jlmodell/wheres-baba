@@ -9,9 +9,12 @@ A blank EPCOT background plus transparent character cutouts, so the crowd can be
 | bg/epcot_blank_bg_4k.png | 3840x2160 empty EPCOT: World Showcase lagoon, Spaceship Earth, monorail, pavilions. No people or animals. |
 | sprites/family/ | 9 family cutouts (F1-F8 plus Pretzel), from the approved character sheet |
 | sprites/bonus/ | 6 bonus-item cutouts (B1-B6; the pizza slice is placed 3 times) |
-| sprites/crowd/ | 17 everyday park guests (includes a wheelchair user, a stroller, a seated elder, kids, couples) |
-| sprites/whimsical/ | 18 original whimsical characters (chef, mime, robot, performers, pavilion characters...) |
-| sprites/crossover/ | 37 out-of-place Easter eggs, reusable in **both Magic Kingdom and EPCOT** |
+| sprites/crowd/ | 29 everyday park guests (includes a wheelchair user, a stroller, a seated elder, kids, couples), including 12 dynamic rotated-pose guests (dyn_*) |
+| sprites/whimsical/ | 30 original whimsical characters (chef, mime, robot, performers, pavilion characters...), including 12 dynamic rotated-pose characters (dyn_*) |
+| sprites/crossover/ | 38 out-of-place Easter eggs, reusable in **both Magic Kingdom and EPCOT**, including walt_frozen_head.png |
+| sprites/heads/ | 25 mix-and-match heads (neck-up) to swap onto crowd bodies |
+| sprites/wardrobe/ | 28 standalone garments: dresses, tops, capes, pants, capris, shorts, shoes |
+| sprites/props/ | 11 props: 4 scooters, 4 inflatable floats for the lagoon, 3 hoverboard sprites (one is a teal + orange pair) |
 | manifest.json | Every sprite: path, category, pixel size, suggested height ratio, notes |
 | source_sheets/ | The generated white-background sheets the sprites were cut from |
 | tools/extract.py | White-background removal (border flood fill, keeps enclosed whites such as shirts and eyes) |
@@ -20,7 +23,7 @@ A blank EPCOT background plus transparent character cutouts, so the crowd can be
 
 ## Crossover sprites (Magic Kingdom and EPCOT)
 
-37 Easter eggs in sprites/crossover/:
+38 Easter eggs in sprites/crossover/ (including walt_frozen_head.png, a smiling mustachioed head in a frosty glass jar):
 - Out-of-place characters: two field medics, three winged gargoyles, knight with ice cream, brass-helmet diver, detective, tourist penguin, Roman centurion with a churro.
 - Superhero-style figures: red-and-gold armored hero with iced coffee, star-shield hero with map, winged-helmet hero with pretzel, green strongman with tiny ice cream, masked acrobat, archer, 80s aerobics instructor, pirate captain, caveman with phone, conductor.
 - Duck crew: top-hatted wealthy duck with cane, three duck nephews (red, blue, green caps), aviator duck, purple-caped masked duck, red-haired duck girl, spark-plug-helmet rat villain.
@@ -28,6 +31,15 @@ A blank EPCOT background plus transparent character cutouts, so the crowd can be
 - Book cameos Jeff asked for: cameo_waldo, cameo_wenda, cameo_odlaw, cameo_wizard_whitebeard, cameo_woof. Place Waldo far from Baba. Woof is an intentional cameo and is not Pretzel.
 
 Use a handful per scene, not all of them; they are meant to be surprising finds.
+
+## Dynamic poses, heads, wardrobe and props
+
+- **Dynamic poses.** Files starting with dyn_ in sprites/crowd/ (12) and sprites/whimsical/ (12) are turned away from the camera: side profiles, 3/4 back, back views, running, sitting, yoga, climbing, tumbling. Mix them with the standing front-facing guests so the crowd doesn't all stare at the viewer. manifest.json has pose, facing and pose_tags for each. Seated, kneeling and tumbling sprites have a lower height_ratio because the sprite height is the seated height.
+- **Heads.** sprites/heads/ holds 25 neck-up heads with varied ages, skin tones, hair and headwear, including 3 back-of-head views and several profiles. Each manifest entry has neck_anchor [x, y], the bottom centre of the cut neck in sprite pixels, and angle. Scale a head to about 1/6 to 1/7 of the body height, line up neck_anchor with the body's neck, and match the angle to the body's facing. Heads are drawn large (about 400 px), so shrink them.
+- **Wardrobe.** sprites/wardrobe/ holds standalone garments with no body. They are for recolouring or overlay experiments and need manual alignment; they are not drop-in swaps.
+- **Props.** sprites/props/ holds scooters (mobility ECV, Vespa, kick scooter, electric scooter), inflatable floats for the World Showcase Lagoon (frosted donut, striped tube, flamingo, rubber duck), and hoverboards. height_ratio is the suggested sprite height relative to an adult. The ring centres and the gaps in the scooters are transparent. Several props carry a pale grey drawn ground shadow.
+- **White-pocket cleanup.** Enclosed pure-white background pockets (between arms and bodies, legs, sticks, canes, ring centres) were removed from every sprite. Intended whites such as shirts, eyes, teeth, socks, highlights and astronaut suits were kept. tools/hole_cleanup.py has the removal step.
+- **TMNT scale.** All four turtle ninjas use height_ratio 0.90 and are drawn at matching body scale.
 
 ## How to composite
 

@@ -52,10 +52,19 @@ F. Background, when there is time: a version rendered at native detail (not upsc
 **EPCOT sprite kit is ready for you to place: kits/epcot-sprite-kit/.**
 
 - bg/epcot_blank_bg_4k.png: 3840x2160 empty EPCOT, no people or animals (rendered at 1280x720, stray figures cloned out, upscaled 3x).
-- 87 transparent PNG sprites: family 9, bonus items 6, crowd 17, whimsical 18, crossover 37.
+- 87 transparent PNG sprites at first handoff: family 9, bonus items 6, crowd 17, whimsical 18, crossover 37 (see the update below).
 - sprites/crossover/ holds 37 out-of-place Easter eggs that can be reused in **both Magic Kingdom and EPCOT**: medics, gargoyles, knight, diver, detective, penguin, centurion, superhero-style figures, aerobics instructor, pirate, caveman, conductor, duck crew, turtle ninjas, and the book cameos Jeff asked for (Waldo, Wenda, Odlaw, Whitebeard, Woof). Place Waldo far from Baba. Woof is a cameo and is not Pretzel.
 - manifest.json lists every sprite with size and height ratio; README.md has the compositing steps (depth scaling by foot y, contact shadows, back-to-front order, key JSON from pasted boxes).
 - Known issues: Pretzel's cutout still has the hot-dog costume; family cutouts are standing poses from the character sheet; background is upscaled from 1280x720.
+
+**Update (same push): more sprites and fixes in kits/epcot-sprite-kit/.**
+- 24 dynamic rotated-pose sprites added: 12 guests in sprites/crowd/ and 12 whimsical characters in sprites/whimsical/ (files start with dyn_). Side, 3/4-back and back views, running, sitting, yoga, climbing, tumbling; none face the camera. manifest.json has pose, facing and pose_tags.
+- sprites/heads/: 25 mix-and-match neck-up heads (varied ages, skin tones, hair, hats, profiles and 3 back views) to swap onto crowd bodies. Each has a neck_anchor and angle in manifest.json.
+- sprites/crossover/walt_frozen_head.png: Easter egg, a smiling mustachioed head in a frosty glass jar (crossover is now 38).
+- sprites/wardrobe/: 28 standalone garments (dresses, tops, capes, pants, capris, shorts, shoes).
+- sprites/props/: 11 props: 4 scooters, 4 inflatable floats for the lagoon, 3 hoverboard sprites (one is a teal + orange pair). Ring centres and scooter gaps are transparent.
+- Fixes: enclosed white background pockets removed across all sprites (intended whites kept); all four turtle ninjas set to height_ratio 0.90 at matching scale.
+- The kit now has 176 sprites. Counts are in manifest.json categories.
 
 ---
 

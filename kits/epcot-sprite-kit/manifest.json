@@ -1,878 +1,1916 @@
 {
- "kit": "epcot-sprite-kit",
- "scene": "04-epcot",
- "background": {
-  "path": "bg/epcot_blank_bg_4k.png",
-  "width": 3840,
-  "height": 2160,
-  "notes": "Empty EPCOT (World Showcase lagoon, Spaceship Earth, monorail, pavilions). No people or animals. Source render 1280x720, cleaned of stray figures, Lanczos-upscaled 3x with light unsharp mask."
- },
- "height_ratio_basis": "Jeff = 1.0. Suggested on-canvas adult (Jeff) height: about 200 px at the bottom foreground, about 110 px at the far lagoon edge; interpolate linearly with foot y.",
- "categories": {
-  "family": 9,
-  "bonus": 6,
-  "crowd": 17,
-  "whimsical": 18,
-  "crossover": 37
- },
- "crossover_note": "The crossover sprites are out-of-place Easter eggs reusable in BOTH Magic Kingdom and EPCOT. Includes intentional Waldo/Wenda/Odlaw/wizard/Woof cameos requested by Jeff.",
- "sprites": [
-  {
-   "path": "sprites/bonus/airpods.png",
-   "category": "bonus",
-   "width": 180,
-   "height": 211,
-   "name": "B5 Baba's white AirPods case",
-   "height_ratio": null,
-   "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
-  },
-  {
-   "path": "sprites/bonus/donut.png",
-   "category": "bonus",
-   "width": 243,
-   "height": 259,
-   "name": "B1 Pretzel's bitten pink donut toy",
-   "height_ratio": null,
-   "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
-  },
-  {
-   "path": "sprites/bonus/pizza.png",
-   "category": "bonus",
-   "width": 199,
-   "height": 284,
-   "name": "B6 Pepperoni pizza slice (place 3 copies: B6a, B6b, B6c)",
-   "height_ratio": null,
-   "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
-  },
-  {
-   "path": "sprites/bonus/shoes_mirror.png",
-   "category": "bonus",
-   "width": 295,
-   "height": 192,
-   "name": "B3 Hannah's black dance shoes + pink compact mirror",
-   "height_ratio": null,
-   "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
-  },
-  {
-   "path": "sprites/bonus/vacuum.png",
-   "category": "bonus",
-   "width": 178,
-   "height": 199,
-   "name": "B4 Mimi's mini table vacuum",
-   "height_ratio": null,
-   "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
-  },
-  {
-   "path": "sprites/bonus/wand.png",
-   "category": "bonus",
-   "width": 87,
-   "height": 320,
-   "name": "B2 Alex's white star-tipped wand",
-   "height_ratio": null,
-   "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
-  },
-  {
-   "path": "sprites/crossover/aerobics_instructor_80s_boombox.png",
-   "category": "crossover",
-   "width": 168,
-   "height": 340,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/archer_purple_bow_quiver.png",
-   "category": "crossover",
-   "width": 164,
-   "height": 338,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/cameo_odlaw.png",
-   "category": "crossover",
-   "width": 152,
-   "height": 361,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0,
-   "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
-  },
-  {
-   "path": "sprites/crossover/cameo_waldo.png",
-   "category": "crossover",
-   "width": 188,
-   "height": 373,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0,
-   "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
-  },
-  {
-   "path": "sprites/crossover/cameo_wenda.png",
-   "category": "crossover",
-   "width": 132,
-   "height": 361,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0,
-   "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
-  },
-  {
-   "path": "sprites/crossover/cameo_wizard_whitebeard.png",
-   "category": "crossover",
-   "width": 199,
-   "height": 370,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.05,
-   "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
-  },
-  {
-   "path": "sprites/crossover/cameo_woof_dog.png",
-   "category": "crossover",
-   "width": 160,
-   "height": 206,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0,
-   "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
-  },
-  {
-   "path": "sprites/crossover/caveman_smartphone_selfie.png",
-   "category": "crossover",
-   "width": 164,
-   "height": 338,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/conductor_tuxedo_baton.png",
-   "category": "crossover",
-   "width": 158,
-   "height": 349,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/deep_sea_diver_brass_helmet.png",
-   "category": "crossover",
-   "width": 161,
-   "height": 306,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/detective_magnifying_glass.png",
-   "category": "crossover",
-   "width": 139,
-   "height": 321,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/duck_girl_red_hair_green_sweater.png",
-   "category": "crossover",
-   "width": 210,
-   "height": 347,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/duck_nephew_blue_cap.png",
-   "category": "crossover",
-   "width": 151,
-   "height": 287,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 0.6,
-   "height_class": "child-sized"
-  },
-  {
-   "path": "sprites/crossover/duck_nephew_green_cap.png",
-   "category": "crossover",
-   "width": 151,
-   "height": 287,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 0.6,
-   "height_class": "child-sized"
-  },
-  {
-   "path": "sprites/crossover/duck_nephew_red_cap.png",
-   "category": "crossover",
-   "width": 154,
-   "height": 287,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 0.6,
-   "height_class": "child-sized"
-  },
-  {
-   "path": "sprites/crossover/duck_pilot_aviator_scarf.png",
-   "category": "crossover",
-   "width": 311,
-   "height": 345,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/duck_superhero_purple_cape_hat.png",
-   "category": "crossover",
-   "width": 238,
-   "height": 354,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/duck_wealthy_tophat_cane.png",
-   "category": "crossover",
-   "width": 211,
-   "height": 327,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/gargoyle_green_teal.png",
-   "category": "crossover",
-   "width": 202,
-   "height": 301,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/gargoyle_purple_leader.png",
-   "category": "crossover",
-   "width": 205,
-   "height": 312,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/gargoyle_red_spiky_hair.png",
-   "category": "crossover",
-   "width": 205,
-   "height": 321,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/green_hero_tiny_ice_cream.png",
-   "category": "crossover",
-   "width": 185,
-   "height": 353,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/hero_red_gold_armor_iced_coffee.png",
-   "category": "crossover",
-   "width": 146,
-   "height": 345,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/hero_star_shield_map.png",
-   "category": "crossover",
-   "width": 201,
-   "height": 348,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/knight_ice_cream.png",
-   "category": "crossover",
-   "width": 143,
-   "height": 324,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/masked_acrobat_hero_pointing.png",
-   "category": "crossover",
-   "width": 183,
-   "height": 338,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/medic_puzzled_map.png",
-   "category": "crossover",
-   "width": 152,
-   "height": 333,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/medic_stethoscope_kit.png",
-   "category": "crossover",
-   "width": 131,
-   "height": 335,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/ninja_turtle_blue_katana.png",
-   "category": "crossover",
-   "width": 316,
-   "height": 282,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 0.85
-  },
-  {
-   "path": "sprites/crossover/ninja_turtle_orange_pizza.png",
-   "category": "crossover",
-   "width": 196,
-   "height": 289,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 0.85
-  },
-  {
-   "path": "sprites/crossover/ninja_turtle_purple_bo_staff.png",
-   "category": "crossover",
-   "width": 227,
-   "height": 298,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 0.85
-  },
-  {
-   "path": "sprites/crossover/ninja_turtle_red_sai.png",
-   "category": "crossover",
-   "width": 258,
-   "height": 271,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 0.85
-  },
-  {
-   "path": "sprites/crossover/pirate_captain_treasure_map.png",
-   "category": "crossover",
-   "width": 173,
-   "height": 345,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/rat_villain_sparkplug_helmet.png",
-   "category": "crossover",
-   "width": 246,
-   "height": 368,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/roman_centurion_churro.png",
-   "category": "crossover",
-   "width": 335,
-   "height": 805,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/thunder_god_winged_helmet_pretzel.png",
-   "category": "crossover",
-   "width": 182,
-   "height": 354,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crossover/tourist_penguin_hawaiian_shirt.png",
-   "category": "crossover",
-   "width": 172,
-   "height": 310,
-   "reusable_in": [
-    "magic-kingdom",
-    "epcot"
-   ],
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crowd/adult_m_backpack_camera.png",
-   "category": "crowd",
-   "width": 93,
-   "height": 234,
-   "height_class": "adult",
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crowd/adult_m_bald_green_polo.png",
-   "category": "crowd",
-   "width": 92,
-   "height": 241,
-   "height_class": "adult",
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crowd/boy_red_balloon.png",
-   "category": "crowd",
-   "width": 96,
-   "height": 237,
-   "height_class": "child",
-   "height_ratio": 0.75
-  },
-  {
-   "path": "sprites/crowd/boy_red_cap_pretzel.png",
-   "category": "crowd",
-   "width": 81,
-   "height": 211,
-   "height_class": "child",
-   "height_ratio": 0.75
-  },
-  {
-   "path": "sprites/crowd/couple_holding_hands.png",
-   "category": "crowd",
-   "width": 145,
-   "height": 245,
-   "height_class": "adult",
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crowd/dad_toddler_on_shoulders.png",
-   "category": "crowd",
-   "width": 124,
-   "height": 239,
-   "height_class": "adult",
-   "height_ratio": 1.25
-  },
-  {
-   "path": "sprites/crowd/elderly_man_cane_bucket_hat.png",
-   "category": "crowd",
-   "width": 87,
-   "height": 225,
-   "height_class": "adult",
-   "height_ratio": 0.95
-  },
-  {
-   "path": "sprites/crowd/elderly_woman_seated_stool_fan.png",
-   "category": "crowd",
-   "width": 141,
-   "height": 204,
-   "height_class": "child",
-   "height_ratio": 0.72
-  },
-  {
-   "path": "sprites/crowd/girl_pink_cotton_candy.png",
-   "category": "crowd",
-   "width": 108,
-   "height": 186,
-   "height_class": "child",
-   "height_ratio": 0.72
-  },
-  {
-   "path": "sprites/crowd/grandma_sunhat_map.png",
-   "category": "crowd",
-   "width": 99,
-   "height": 225,
-   "height_class": "adult",
-   "height_ratio": 0.95
-  },
-  {
-   "path": "sprites/crowd/mother_purple_dress_with_child.png",
-   "category": "crowd",
-   "width": 124,
-   "height": 224,
-   "height_class": "adult",
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crowd/mother_pushing_stroller.png",
-   "category": "crowd",
-   "width": 164,
-   "height": 241,
-   "height_class": "adult",
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crowd/park_staff_khaki_pointing.png",
-   "category": "crowd",
-   "width": 136,
-   "height": 236,
-   "height_class": "adult",
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crowd/tall_man_hawaiian_map.png",
-   "category": "crowd",
-   "width": 123,
-   "height": 236,
-   "height_class": "adult",
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crowd/teen_girl_selfie.png",
-   "category": "crowd",
-   "width": 98,
-   "height": 225,
-   "height_class": "adult",
-   "height_ratio": 1.0
-  },
-  {
-   "path": "sprites/crowd/woman_hijab_shopping_bag.png",
-   "category": "crowd",
-   "width": 99,
-   "height": 219,
-   "height_class": "adult",
-   "height_ratio": 0.95
-  },
-  {
-   "path": "sprites/crowd/young_man_wheelchair.png",
-   "category": "crowd",
-   "width": 138,
-   "height": 216,
-   "height_class": "adult",
-   "height_ratio": 0.9
-  },
-  {
-   "path": "sprites/family/alex.png",
-   "category": "family",
-   "width": 349,
-   "height": 1055,
-   "id": "F6",
-   "name": "Alex",
-   "height_ratio": 0.765,
-   "notes": "Blue Mickey-ear hat, white castle tee, denim shorts."
-  },
-  {
-   "path": "sprites/family/baba.png",
-   "category": "family",
-   "width": 417,
-   "height": 1081,
-   "id": "F1",
-   "name": "Baba",
-   "height_ratio": 0.96,
-   "notes": "Gray hair and beard, black starburst tee, blue cargo shorts, rust sneakers. Standing pose from the approved character sheet."
-  },
-  {
-   "path": "sprites/family/hannah.png",
-   "category": "family",
-   "width": 298,
-   "height": 991,
-   "id": "F5",
-   "name": "Hannah",
-   "height_ratio": 0.82,
-   "notes": "Long wavy hair, pink tee, denim shorts."
-  },
-  {
-   "path": "sprites/family/jeff.png",
-   "category": "family",
-   "width": 344,
-   "height": 1026,
-   "id": "F3",
-   "name": "Jeff",
-   "height_ratio": 1.0,
-   "notes": "Bald, beard, blue Buffalo Bills shirt, black shorts."
-  },
-  {
-   "path": "sprites/family/joey.png",
-   "category": "family",
-   "width": 518,
-   "height": 1054,
-   "id": "F7",
-   "name": "Joey",
-   "height_ratio": 0.985,
-   "notes": "Beard, glasses, blue cap, blue plaid shirt."
-  },
-  {
-   "path": "sprites/family/jon.png",
-   "category": "family",
-   "width": 343,
-   "height": 1053,
-   "id": "F8",
-   "name": "Jon",
-   "height_ratio": 0.985,
-   "notes": "Beard, olive tee, jeans, no sunglasses."
-  },
-  {
-   "path": "sprites/family/meagan.png",
-   "category": "family",
-   "width": 403,
-   "height": 1038,
-   "id": "F4",
-   "name": "Meagan",
-   "height_ratio": 0.85,
-   "notes": "Glasses, light-blue tee, jeans, sneakers. Standing pose (the LEGO-building seated pose is not in this cutout)."
-  },
-  {
-   "path": "sprites/family/mimi.png",
-   "category": "family",
-   "width": 317,
-   "height": 1014,
-   "id": "F2",
-   "name": "Mimi (Lori)",
-   "height_ratio": 0.93,
-   "notes": "Short brown hair, gray cardigan, white pants, black flats."
-  },
-  {
-   "path": "sprites/family/pretzel.png",
-   "category": "family",
-   "width": 674,
-   "height": 745,
-   "id": "F7b",
-   "name": "Pretzel",
-   "height_ratio": 0.42,
-   "notes": "Curly goldendoodle. NOTE: this cutout still shows the hot-dog costume; Jeff asked for Pretzel without it. Use only if acceptable, or re-cut."
-  },
-  {
-   "path": "sprites/whimsical/accordion_player_lederhosen.png",
-   "category": "whimsical",
-   "width": 129,
-   "height": 223,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/astronaut_helmet_under_arm.png",
-   "category": "whimsical",
-   "width": 131,
-   "height": 248,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/balloon_vendor.png",
-   "category": "whimsical",
-   "width": 171,
-   "height": 258,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/canadian_mountie.png",
-   "category": "whimsical",
-   "width": 96,
-   "height": 241,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/chef_pastry_tray.png",
-   "category": "whimsical",
-   "width": 131,
-   "height": 228,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/chinese_plate_acrobat.png",
-   "category": "whimsical",
-   "width": 245,
-   "height": 228,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/french_painter_easel.png",
-   "category": "whimsical",
-   "width": 142,
-   "height": 225,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/gold_living_statue.png",
-   "category": "whimsical",
-   "width": 300,
-   "height": 800,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/gondolier_boater_oar.png",
-   "category": "whimsical",
-   "width": 161,
-   "height": 243,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/jester_red_blue.png",
-   "category": "whimsical",
-   "width": 108,
-   "height": 227,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/mariachi_guitar_sombrero.png",
-   "category": "whimsical",
-   "width": 156,
-   "height": 238,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/mime.png",
-   "category": "whimsical",
-   "width": 98,
-   "height": 223,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/moroccan_storyteller_lantern.png",
-   "category": "whimsical",
-   "width": 121,
-   "height": 236,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/professor_labcoat_gadget.png",
-   "category": "whimsical",
-   "width": 139,
-   "height": 227,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/robot_tour_guide.png",
-   "category": "whimsical",
-   "width": 114,
-   "height": 221,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/taiko_drummer.png",
-   "category": "whimsical",
-   "width": 165,
-   "height": 238,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/victorian_lamplighter.png",
-   "category": "whimsical",
-   "width": 120,
-   "height": 229,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  },
-  {
-   "path": "sprites/whimsical/viking_reenactor.png",
-   "category": "whimsical",
-   "width": 124,
-   "height": 231,
-   "height_class": "adult",
-   "height_ratio": 1.0,
-   "notes": "Original whimsical character."
-  }
- ]
+  "kit": "epcot-sprite-kit",
+  "scene": "04-epcot",
+  "background": {
+    "path": "bg/epcot_blank_bg_4k.png",
+    "width": 3840,
+    "height": 2160,
+    "notes": "Empty EPCOT (World Showcase lagoon, Spaceship Earth, monorail, pavilions). No people or animals. Source render 1280x720, cleaned of stray figures, Lanczos-upscaled 3x with light unsharp mask."
+  },
+  "height_ratio_basis": "Jeff = 1.0. Suggested on-canvas adult (Jeff) height: about 200 px at the bottom foreground, about 110 px at the far lagoon edge; interpolate linearly with foot y.",
+  "categories": {
+    "bonus": 6,
+    "crossover": 38,
+    "crowd": 29,
+    "family": 9,
+    "whimsical": 30,
+    "heads": 25,
+    "wardrobe": 28,
+    "props": 11
+  },
+  "crossover_note": "The crossover sprites are out-of-place Easter eggs reusable in BOTH Magic Kingdom and EPCOT. Includes intentional Waldo/Wenda/Odlaw/wizard/Woof cameos requested by Jeff.",
+  "sprites": [
+    {
+      "path": "sprites/bonus/airpods.png",
+      "category": "bonus",
+      "width": 180,
+      "height": 211,
+      "name": "B5 Baba's white AirPods case",
+      "height_ratio": null,
+      "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
+    },
+    {
+      "path": "sprites/bonus/donut.png",
+      "category": "bonus",
+      "width": 243,
+      "height": 259,
+      "name": "B1 Pretzel's bitten pink donut toy",
+      "height_ratio": null,
+      "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
+    },
+    {
+      "path": "sprites/bonus/pizza.png",
+      "category": "bonus",
+      "width": 199,
+      "height": 284,
+      "name": "B6 Pepperoni pizza slice (place 3 copies: B6a, B6b, B6c)",
+      "height_ratio": null,
+      "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
+    },
+    {
+      "path": "sprites/bonus/shoes_mirror.png",
+      "category": "bonus",
+      "width": 295,
+      "height": 192,
+      "name": "B3 Hannah's black dance shoes + pink compact mirror",
+      "height_ratio": null,
+      "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
+    },
+    {
+      "path": "sprites/bonus/vacuum.png",
+      "category": "bonus",
+      "width": 178,
+      "height": 199,
+      "name": "B4 Mimi's mini table vacuum",
+      "height_ratio": null,
+      "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
+    },
+    {
+      "path": "sprites/bonus/wand.png",
+      "category": "bonus",
+      "width": 87,
+      "height": 320,
+      "name": "B2 Alex's white star-tipped wand",
+      "height_ratio": null,
+      "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
+    },
+    {
+      "path": "sprites/crossover/aerobics_instructor_80s_boombox.png",
+      "category": "crossover",
+      "width": 168,
+      "height": 340,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/archer_purple_bow_quiver.png",
+      "category": "crossover",
+      "width": 164,
+      "height": 338,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/cameo_odlaw.png",
+      "category": "crossover",
+      "width": 152,
+      "height": 361,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0,
+      "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
+    },
+    {
+      "path": "sprites/crossover/cameo_waldo.png",
+      "category": "crossover",
+      "width": 188,
+      "height": 373,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0,
+      "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
+    },
+    {
+      "path": "sprites/crossover/cameo_wenda.png",
+      "category": "crossover",
+      "width": 132,
+      "height": 361,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0,
+      "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
+    },
+    {
+      "path": "sprites/crossover/cameo_wizard_whitebeard.png",
+      "category": "crossover",
+      "width": 199,
+      "height": 370,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.05,
+      "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
+    },
+    {
+      "path": "sprites/crossover/cameo_woof_dog.png",
+      "category": "crossover",
+      "width": 160,
+      "height": 206,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0,
+      "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
+    },
+    {
+      "path": "sprites/crossover/caveman_smartphone_selfie.png",
+      "category": "crossover",
+      "width": 164,
+      "height": 338,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/conductor_tuxedo_baton.png",
+      "category": "crossover",
+      "width": 158,
+      "height": 349,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/deep_sea_diver_brass_helmet.png",
+      "category": "crossover",
+      "width": 161,
+      "height": 306,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/detective_magnifying_glass.png",
+      "category": "crossover",
+      "width": 139,
+      "height": 321,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/duck_girl_red_hair_green_sweater.png",
+      "category": "crossover",
+      "width": 210,
+      "height": 347,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/duck_nephew_blue_cap.png",
+      "category": "crossover",
+      "width": 151,
+      "height": 287,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 0.6,
+      "height_class": "child-sized"
+    },
+    {
+      "path": "sprites/crossover/duck_nephew_green_cap.png",
+      "category": "crossover",
+      "width": 151,
+      "height": 287,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 0.6,
+      "height_class": "child-sized"
+    },
+    {
+      "path": "sprites/crossover/duck_nephew_red_cap.png",
+      "category": "crossover",
+      "width": 154,
+      "height": 287,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 0.6,
+      "height_class": "child-sized"
+    },
+    {
+      "path": "sprites/crossover/duck_pilot_aviator_scarf.png",
+      "category": "crossover",
+      "width": 311,
+      "height": 345,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/duck_superhero_purple_cape_hat.png",
+      "category": "crossover",
+      "width": 238,
+      "height": 354,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/duck_wealthy_tophat_cane.png",
+      "category": "crossover",
+      "width": 211,
+      "height": 327,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/gargoyle_green_teal.png",
+      "category": "crossover",
+      "width": 202,
+      "height": 301,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/gargoyle_purple_leader.png",
+      "category": "crossover",
+      "width": 205,
+      "height": 312,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/gargoyle_red_spiky_hair.png",
+      "category": "crossover",
+      "width": 205,
+      "height": 321,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/green_hero_tiny_ice_cream.png",
+      "category": "crossover",
+      "width": 185,
+      "height": 353,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/hero_red_gold_armor_iced_coffee.png",
+      "category": "crossover",
+      "width": 146,
+      "height": 345,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/hero_star_shield_map.png",
+      "category": "crossover",
+      "width": 201,
+      "height": 348,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/knight_ice_cream.png",
+      "category": "crossover",
+      "width": 143,
+      "height": 324,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/masked_acrobat_hero_pointing.png",
+      "category": "crossover",
+      "width": 183,
+      "height": 338,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/medic_puzzled_map.png",
+      "category": "crossover",
+      "width": 152,
+      "height": 333,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/medic_stethoscope_kit.png",
+      "category": "crossover",
+      "width": 131,
+      "height": 335,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/ninja_turtle_blue_katana.png",
+      "category": "crossover",
+      "width": 316,
+      "height": 282,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 0.9,
+      "notes": "TMNT group: all four turtles use height_ratio 0.90 and are drawn at matching body scale (checked: body height is ~96% of sprite height for each), so scale them all by the same rule."
+    },
+    {
+      "path": "sprites/crossover/ninja_turtle_orange_pizza.png",
+      "category": "crossover",
+      "width": 196,
+      "height": 289,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 0.9,
+      "notes": "TMNT group: all four turtles use height_ratio 0.90 and are drawn at matching body scale (checked: body height is ~96% of sprite height for each), so scale them all by the same rule."
+    },
+    {
+      "path": "sprites/crossover/ninja_turtle_purple_bo_staff.png",
+      "category": "crossover",
+      "width": 227,
+      "height": 298,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 0.9,
+      "notes": "TMNT group: all four turtles use height_ratio 0.90 and are drawn at matching body scale (checked: body height is ~96% of sprite height for each), so scale them all by the same rule."
+    },
+    {
+      "path": "sprites/crossover/ninja_turtle_red_sai.png",
+      "category": "crossover",
+      "width": 258,
+      "height": 271,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 0.9,
+      "notes": "TMNT group: all four turtles use height_ratio 0.90 and are drawn at matching body scale (checked: body height is ~96% of sprite height for each), so scale them all by the same rule."
+    },
+    {
+      "path": "sprites/crossover/pirate_captain_treasure_map.png",
+      "category": "crossover",
+      "width": 173,
+      "height": 345,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/rat_villain_sparkplug_helmet.png",
+      "category": "crossover",
+      "width": 246,
+      "height": 368,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/roman_centurion_churro.png",
+      "category": "crossover",
+      "width": 335,
+      "height": 805,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/thunder_god_winged_helmet_pretzel.png",
+      "category": "crossover",
+      "width": 182,
+      "height": 354,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crossover/tourist_penguin_hawaiian_shirt.png",
+      "category": "crossover",
+      "width": 172,
+      "height": 310,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crowd/adult_m_backpack_camera.png",
+      "category": "crowd",
+      "width": 93,
+      "height": 234,
+      "height_class": "adult",
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crowd/adult_m_bald_green_polo.png",
+      "category": "crowd",
+      "width": 92,
+      "height": 241,
+      "height_class": "adult",
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crowd/boy_red_balloon.png",
+      "category": "crowd",
+      "width": 96,
+      "height": 237,
+      "height_class": "child",
+      "height_ratio": 0.75
+    },
+    {
+      "path": "sprites/crowd/boy_red_cap_pretzel.png",
+      "category": "crowd",
+      "width": 81,
+      "height": 211,
+      "height_class": "child",
+      "height_ratio": 0.75
+    },
+    {
+      "path": "sprites/crowd/couple_holding_hands.png",
+      "category": "crowd",
+      "width": 145,
+      "height": 245,
+      "height_class": "adult",
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crowd/dad_toddler_on_shoulders.png",
+      "category": "crowd",
+      "width": 124,
+      "height": 239,
+      "height_class": "adult",
+      "height_ratio": 1.25
+    },
+    {
+      "path": "sprites/crowd/elderly_man_cane_bucket_hat.png",
+      "category": "crowd",
+      "width": 87,
+      "height": 225,
+      "height_class": "adult",
+      "height_ratio": 0.95
+    },
+    {
+      "path": "sprites/crowd/elderly_woman_seated_stool_fan.png",
+      "category": "crowd",
+      "width": 141,
+      "height": 204,
+      "height_class": "child",
+      "height_ratio": 0.72
+    },
+    {
+      "path": "sprites/crowd/girl_pink_cotton_candy.png",
+      "category": "crowd",
+      "width": 108,
+      "height": 186,
+      "height_class": "child",
+      "height_ratio": 0.72
+    },
+    {
+      "path": "sprites/crowd/grandma_sunhat_map.png",
+      "category": "crowd",
+      "width": 99,
+      "height": 225,
+      "height_class": "adult",
+      "height_ratio": 0.95
+    },
+    {
+      "path": "sprites/crowd/mother_purple_dress_with_child.png",
+      "category": "crowd",
+      "width": 124,
+      "height": 224,
+      "height_class": "adult",
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crowd/mother_pushing_stroller.png",
+      "category": "crowd",
+      "width": 164,
+      "height": 241,
+      "height_class": "adult",
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crowd/park_staff_khaki_pointing.png",
+      "category": "crowd",
+      "width": 136,
+      "height": 236,
+      "height_class": "adult",
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crowd/tall_man_hawaiian_map.png",
+      "category": "crowd",
+      "width": 123,
+      "height": 236,
+      "height_class": "adult",
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crowd/teen_girl_selfie.png",
+      "category": "crowd",
+      "width": 98,
+      "height": 225,
+      "height_class": "adult",
+      "height_ratio": 1.0
+    },
+    {
+      "path": "sprites/crowd/woman_hijab_shopping_bag.png",
+      "category": "crowd",
+      "width": 99,
+      "height": 219,
+      "height_class": "adult",
+      "height_ratio": 0.95
+    },
+    {
+      "path": "sprites/crowd/young_man_wheelchair.png",
+      "category": "crowd",
+      "width": 138,
+      "height": 216,
+      "height_class": "adult",
+      "height_ratio": 0.9
+    },
+    {
+      "path": "sprites/family/alex.png",
+      "category": "family",
+      "width": 349,
+      "height": 1055,
+      "id": "F6",
+      "name": "Alex",
+      "height_ratio": 0.765,
+      "notes": "Blue Mickey-ear hat, white castle tee, denim shorts."
+    },
+    {
+      "path": "sprites/family/baba.png",
+      "category": "family",
+      "width": 417,
+      "height": 1081,
+      "id": "F1",
+      "name": "Baba",
+      "height_ratio": 0.96,
+      "notes": "Gray hair and beard, black starburst tee, blue cargo shorts, rust sneakers. Standing pose from the approved character sheet."
+    },
+    {
+      "path": "sprites/family/hannah.png",
+      "category": "family",
+      "width": 298,
+      "height": 991,
+      "id": "F5",
+      "name": "Hannah",
+      "height_ratio": 0.82,
+      "notes": "Long wavy hair, pink tee, denim shorts."
+    },
+    {
+      "path": "sprites/family/jeff.png",
+      "category": "family",
+      "width": 344,
+      "height": 1026,
+      "id": "F3",
+      "name": "Jeff",
+      "height_ratio": 1.0,
+      "notes": "Bald, beard, blue Buffalo Bills shirt, black shorts."
+    },
+    {
+      "path": "sprites/family/joey.png",
+      "category": "family",
+      "width": 518,
+      "height": 1054,
+      "id": "F7",
+      "name": "Joey",
+      "height_ratio": 0.985,
+      "notes": "Beard, glasses, blue cap, blue plaid shirt."
+    },
+    {
+      "path": "sprites/family/jon.png",
+      "category": "family",
+      "width": 343,
+      "height": 1053,
+      "id": "F8",
+      "name": "Jon",
+      "height_ratio": 0.985,
+      "notes": "Beard, olive tee, jeans, no sunglasses."
+    },
+    {
+      "path": "sprites/family/meagan.png",
+      "category": "family",
+      "width": 403,
+      "height": 1038,
+      "id": "F4",
+      "name": "Meagan",
+      "height_ratio": 0.85,
+      "notes": "Glasses, light-blue tee, jeans, sneakers. Standing pose (the LEGO-building seated pose is not in this cutout)."
+    },
+    {
+      "path": "sprites/family/mimi.png",
+      "category": "family",
+      "width": 317,
+      "height": 1014,
+      "id": "F2",
+      "name": "Mimi (Lori)",
+      "height_ratio": 0.93,
+      "notes": "Short brown hair, gray cardigan, white pants, black flats."
+    },
+    {
+      "path": "sprites/family/pretzel.png",
+      "category": "family",
+      "width": 674,
+      "height": 745,
+      "id": "F7b",
+      "name": "Pretzel",
+      "height_ratio": 0.42,
+      "notes": "Curly goldendoodle. NOTE: this cutout still shows the hot-dog costume; Jeff asked for Pretzel without it. Use only if acceptable, or re-cut."
+    },
+    {
+      "path": "sprites/whimsical/accordion_player_lederhosen.png",
+      "category": "whimsical",
+      "width": 129,
+      "height": 223,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/astronaut_helmet_under_arm.png",
+      "category": "whimsical",
+      "width": 131,
+      "height": 248,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/balloon_vendor.png",
+      "category": "whimsical",
+      "width": 171,
+      "height": 258,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/canadian_mountie.png",
+      "category": "whimsical",
+      "width": 96,
+      "height": 241,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/chef_pastry_tray.png",
+      "category": "whimsical",
+      "width": 131,
+      "height": 228,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/chinese_plate_acrobat.png",
+      "category": "whimsical",
+      "width": 245,
+      "height": 228,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/french_painter_easel.png",
+      "category": "whimsical",
+      "width": 142,
+      "height": 225,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/gold_living_statue.png",
+      "category": "whimsical",
+      "width": 300,
+      "height": 800,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/gondolier_boater_oar.png",
+      "category": "whimsical",
+      "width": 161,
+      "height": 243,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/jester_red_blue.png",
+      "category": "whimsical",
+      "width": 108,
+      "height": 227,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/mariachi_guitar_sombrero.png",
+      "category": "whimsical",
+      "width": 156,
+      "height": 238,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/mime.png",
+      "category": "whimsical",
+      "width": 98,
+      "height": 223,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/moroccan_storyteller_lantern.png",
+      "category": "whimsical",
+      "width": 121,
+      "height": 236,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/professor_labcoat_gadget.png",
+      "category": "whimsical",
+      "width": 139,
+      "height": 227,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/robot_tour_guide.png",
+      "category": "whimsical",
+      "width": 114,
+      "height": 221,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/taiko_drummer.png",
+      "category": "whimsical",
+      "width": 165,
+      "height": 238,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/victorian_lamplighter.png",
+      "category": "whimsical",
+      "width": 120,
+      "height": 229,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/whimsical/viking_reenactor.png",
+      "category": "whimsical",
+      "width": 124,
+      "height": 231,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "notes": "Original whimsical character."
+    },
+    {
+      "path": "sprites/crowd/dyn_backpack_man_walking_away_3q_back.png",
+      "category": "crowd",
+      "width": 170,
+      "height": 327,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "pose": "walking away with backpack",
+      "facing": "3/4-back",
+      "pose_tags": [
+        "3/4-back"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/crowd/dyn_boy_climbing_steps_3q_side.png",
+      "category": "crowd",
+      "width": 179,
+      "height": 322,
+      "height_class": "child",
+      "height_ratio": 0.75,
+      "pose": "climbing steps",
+      "facing": "3/4-side",
+      "pose_tags": [
+        "3/4-side",
+        "climbing"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+    },
+    {
+      "path": "sprites/crowd/dyn_elderly_woman_back_pointing_up.png",
+      "category": "crowd",
+      "width": 152,
+      "height": 299,
+      "height_class": "adult",
+      "height_ratio": 0.95,
+      "pose": "standing, pointing up at a pavilion",
+      "facing": "back",
+      "pose_tags": [
+        "back"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/crowd/dyn_girl_running_left_chasing_hat.png",
+      "category": "crowd",
+      "width": 293,
+      "height": 246,
+      "height_class": "child",
+      "height_ratio": 0.75,
+      "pose": "running, chasing runaway hat",
+      "facing": "side-left",
+      "pose_tags": [
+        "running",
+        "side-left"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+    },
+    {
+      "path": "sprites/crowd/dyn_kid_tumbling_side.png",
+      "category": "crowd",
+      "width": 178,
+      "height": 151,
+      "height_class": "child",
+      "height_ratio": 0.6,
+      "pose": "rolling / tumbling on ground",
+      "facing": "side",
+      "pose_tags": [
+        "rolling",
+        "side"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+    },
+    {
+      "path": "sprites/crowd/dyn_man_kneeling_tying_shoe_3q_back.png",
+      "category": "crowd",
+      "width": 186,
+      "height": 237,
+      "height_class": "adult",
+      "height_ratio": 0.7,
+      "pose": "kneeling, tying sneaker",
+      "facing": "3/4-back",
+      "pose_tags": [
+        "3/4-back",
+        "kneeling"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+    },
+    {
+      "path": "sprites/crowd/dyn_man_seated_sideways_eating_sandwich.png",
+      "category": "crowd",
+      "width": 193,
+      "height": 282,
+      "height_class": "adult",
+      "height_ratio": 0.8,
+      "pose": "sitting sideways, eating sandwich (bench-ready)",
+      "facing": "side",
+      "pose_tags": [
+        "eating",
+        "seated",
+        "side"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+    },
+    {
+      "path": "sprites/crowd/dyn_teen_boy_walking_left_eating_icecream.png",
+      "category": "crowd",
+      "width": 172,
+      "height": 318,
+      "height_class": "adult",
+      "height_ratio": 0.95,
+      "pose": "walking, eating ice cream",
+      "facing": "3/4-left",
+      "pose_tags": [
+        "3/4-left",
+        "eating"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/crowd/dyn_woman_crosslegged_drinking_iced.png",
+      "category": "crowd",
+      "width": 175,
+      "height": 239,
+      "height_class": "adult",
+      "height_ratio": 0.7,
+      "pose": "sitting cross-legged, drinking iced drink",
+      "facing": "3/4",
+      "pose_tags": [
+        "3/4",
+        "drinking",
+        "seated"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+    },
+    {
+      "path": "sprites/crowd/dyn_woman_jogging_right_waving.png",
+      "category": "crowd",
+      "width": 241,
+      "height": 308,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "pose": "jogging, waving to a friend",
+      "facing": "3/4-right",
+      "pose_tags": [
+        "3/4-right"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/crowd/dyn_woman_tree_yoga_side.png",
+      "category": "crowd",
+      "width": 135,
+      "height": 337,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "pose": "yoga tree pose",
+      "facing": "side",
+      "pose_tags": [
+        "side",
+        "yoga"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/crowd/dyn_woman_walking_right_drinking_bottle.png",
+      "category": "crowd",
+      "width": 210,
+      "height": 345,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "pose": "walking, drinking from bottle",
+      "facing": "side-right",
+      "pose_tags": [
+        "drinking",
+        "side-right"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/whimsical/dyn_astronaut_running_right_side.png",
+      "category": "whimsical",
+      "width": 226,
+      "height": 292,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "pose": "running in moon boots",
+      "facing": "side-right",
+      "pose_tags": [
+        "running",
+        "side-right"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/whimsical/dyn_chef_running_left_pastry_tray.png",
+      "category": "whimsical",
+      "width": 246,
+      "height": 313,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "pose": "running, balancing pastry tray",
+      "facing": "side-left",
+      "pose_tags": [
+        "running",
+        "side-left"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/whimsical/dyn_detective_crouched_magnifying_side.png",
+      "category": "whimsical",
+      "width": 215,
+      "height": 248,
+      "height_class": "adult",
+      "height_ratio": 0.7,
+      "pose": "crouched, inspecting ground with magnifying glass",
+      "facing": "side",
+      "pose_tags": [
+        "crouched",
+        "side"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+    },
+    {
+      "path": "sprites/whimsical/dyn_jester_tumbling_side.png",
+      "category": "whimsical",
+      "width": 258,
+      "height": 203,
+      "height_class": "adult",
+      "height_ratio": 0.6,
+      "pose": "somersaulting on ground",
+      "facing": "side",
+      "pose_tags": [
+        "side"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+    },
+    {
+      "path": "sprites/whimsical/dyn_kimono_woman_parasol_back_3q.png",
+      "category": "whimsical",
+      "width": 186,
+      "height": 316,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "pose": "walking away with paper parasol",
+      "facing": "back-3/4",
+      "pose_tags": [
+        "back-3/4"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/whimsical/dyn_knight_yoga_warrior_side.png",
+      "category": "whimsical",
+      "width": 315,
+      "height": 300,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "pose": "yoga warrior pose",
+      "facing": "side",
+      "pose_tags": [
+        "side",
+        "yoga"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/whimsical/dyn_lederhosen_man_walking_left_pretzel.png",
+      "category": "whimsical",
+      "width": 213,
+      "height": 344,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "pose": "walking, eating giant pretzel",
+      "facing": "side-left",
+      "pose_tags": [
+        "eating",
+        "side-left"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/whimsical/dyn_mariachi_3q_back_guitar.png",
+      "category": "whimsical",
+      "width": 202,
+      "height": 351,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "pose": "strolling, strumming guitar",
+      "facing": "3/4-back",
+      "pose_tags": [
+        "3/4-back",
+        "rolling"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/whimsical/dyn_mime_3q_back_invisible_wall.png",
+      "category": "whimsical",
+      "width": 267,
+      "height": 294,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "pose": "pushing invisible wall",
+      "facing": "3/4-back",
+      "pose_tags": [
+        "3/4-back"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/whimsical/dyn_pirate_seated_sideways_drinking_mug.png",
+      "category": "whimsical",
+      "width": 245,
+      "height": 340,
+      "height_class": "adult",
+      "height_ratio": 0.85,
+      "pose": "sitting sideways on barrel, drinking from mug",
+      "facing": "side",
+      "pose_tags": [
+        "drinking",
+        "seated",
+        "side"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+    },
+    {
+      "path": "sprites/whimsical/dyn_viking_climbing_side.png",
+      "category": "whimsical",
+      "width": 225,
+      "height": 343,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "pose": "clambering up",
+      "facing": "side",
+      "pose_tags": [
+        "side"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera."
+    },
+    {
+      "path": "sprites/whimsical/dyn_wizard_crosslegged_drinking_tea.png",
+      "category": "whimsical",
+      "width": 216,
+      "height": 270,
+      "height_class": "adult",
+      "height_ratio": 0.75,
+      "pose": "sitting cross-legged, drinking tea",
+      "facing": "3/4",
+      "pose_tags": [
+        "3/4",
+        "drinking",
+        "seated"
+      ],
+      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
+    },
+    {
+      "path": "sprites/crossover/walt_frozen_head.png",
+      "category": "crossover",
+      "width": 352,
+      "height": 506,
+      "reusable_in": [
+        "magic-kingdom",
+        "epcot"
+      ],
+      "height_ratio": null,
+      "notes": "Easter egg requested by Jeff: friendly mustachioed 1950s animation pioneer smiling inside a frosty icy-blue glass jar. Small object, roughly 0.25-0.4 of an adult height. Can sit on a shelf, in a window, or hidden in a pavilion."
+    },
+    {
+      "path": "sprites/heads/head_back_baseball_cap.png",
+      "category": "heads",
+      "width": 356,
+      "height": 458,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        197,
+        448
+      ],
+      "neck_bottom_width": 164,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_back_curly_afro.png",
+      "category": "heads",
+      "width": 384,
+      "height": 416,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        192,
+        407
+      ],
+      "neck_bottom_width": 151,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_back_ponytail.png",
+      "category": "heads",
+      "width": 342,
+      "height": 436,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        271,
+        426
+      ],
+      "neck_bottom_width": 55,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_bald_bearded_man_squinting.png",
+      "category": "heads",
+      "width": 264,
+      "height": 400,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        116,
+        391
+      ],
+      "neck_bottom_width": 110,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_boy_baseball_cap_profile.png",
+      "category": "heads",
+      "width": 348,
+      "height": 424,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        187,
+        414
+      ],
+      "neck_bottom_width": 84,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_boy_mouse_ear_headband_grin.png",
+      "category": "heads",
+      "width": 374,
+      "height": 488,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        187,
+        479
+      ],
+      "neck_bottom_width": 130,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_girl_braids_smile.png",
+      "category": "heads",
+      "width": 286,
+      "height": 472,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        197,
+        463
+      ],
+      "neck_bottom_width": 204,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_girl_two_braids_surprised.png",
+      "category": "heads",
+      "width": 322,
+      "height": 428,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        143,
+        418
+      ],
+      "neck_bottom_width": 197,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_kid_curly_afro_smile_3q.png",
+      "category": "heads",
+      "width": 354,
+      "height": 442,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        167,
+        433
+      ],
+      "neck_bottom_width": 108,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_man_mohawk_profile_left.png",
+      "category": "heads",
+      "width": 298,
+      "height": 438,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        134,
+        429
+      ],
+      "neck_bottom_width": 82,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_man_shaved_head_glasses.png",
+      "category": "heads",
+      "width": 324,
+      "height": 472,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        141,
+        463
+      ],
+      "neck_bottom_width": 142,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_man_sunglasses_profile_left.png",
+      "category": "heads",
+      "width": 316,
+      "height": 456,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        152,
+        447
+      ],
+      "neck_bottom_width": 110,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_senior_gray_mustache_glasses.png",
+      "category": "heads",
+      "width": 268,
+      "height": 422,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        121,
+        413
+      ],
+      "neck_bottom_width": 111,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_senior_woman_gray_curls_laughing.png",
+      "category": "heads",
+      "width": 348,
+      "height": 444,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        174,
+        435
+      ],
+      "neck_bottom_width": 136,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_senior_woman_sunhat_squinting.png",
+      "category": "heads",
+      "width": 438,
+      "height": 462,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        216,
+        453
+      ],
+      "neck_bottom_width": 152,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_teen_bucket_hat.png",
+      "category": "heads",
+      "width": 356,
+      "height": 456,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        165,
+        447
+      ],
+      "neck_bottom_width": 138,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_teen_girl_ponytail_laughing.png",
+      "category": "heads",
+      "width": 358,
+      "height": 394,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        223,
+        384
+      ],
+      "neck_bottom_width": 111,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_teen_messy_hair_laughing.png",
+      "category": "heads",
+      "width": 376,
+      "height": 486,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        178,
+        477
+      ],
+      "neck_bottom_width": 137,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_toddler_chewing.png",
+      "category": "heads",
+      "width": 298,
+      "height": 400,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        144,
+        391
+      ],
+      "neck_bottom_width": 183,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_woman_bob_chewing_profile_right.png",
+      "category": "heads",
+      "width": 344,
+      "height": 380,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        158,
+        371
+      ],
+      "neck_bottom_width": 107,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_woman_headscarf.png",
+      "category": "heads",
+      "width": 372,
+      "height": 460,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        164,
+        451
+      ],
+      "neck_bottom_width": 184,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_woman_long_wavy_hair_profile_right.png",
+      "category": "heads",
+      "width": 398,
+      "height": 446,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        162,
+        437
+      ],
+      "neck_bottom_width": 313,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_woman_messy_bun_surprised.png",
+      "category": "heads",
+      "width": 298,
+      "height": 444,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        148,
+        434
+      ],
+      "neck_bottom_width": 117,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_woman_straw_sunhat.png",
+      "category": "heads",
+      "width": 444,
+      "height": 422,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        219,
+        413
+      ],
+      "neck_bottom_width": 116,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/heads/head_woman_visor_sunglasses.png",
+      "category": "heads",
+      "width": 398,
+      "height": 418,
+      "angle": "3/4 or front",
+      "neck_anchor": [
+        183,
+        409
+      ],
+      "neck_bottom_width": 238,
+      "notes": "Standalone head, neck-up. neck_anchor is the pixel (x,y) at the bottom centre of the cut neck; align it to the neck of a body sprite. Scale so the head is about 1/6-1/7 of the body sprite height. Match the head angle to the body facing (use back-of-head heads for back-view bodies, profile heads for side-view bodies)."
+    },
+    {
+      "path": "sprites/wardrobe/cape_royal_red_velvet.png",
+      "category": "wardrobe",
+      "width": 402,
+      "height": 512,
+      "kind": "cape",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/cape_superhero_purple.png",
+      "category": "wardrobe",
+      "width": 396,
+      "height": 510,
+      "kind": "cape",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/cape_wizard_starry_blue.png",
+      "category": "wardrobe",
+      "width": 414,
+      "height": 552,
+      "kind": "cape",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/capris_olive.png",
+      "category": "wardrobe",
+      "width": 282,
+      "height": 570,
+      "kind": "bottom",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/capris_patterned.png",
+      "category": "wardrobe",
+      "width": 302,
+      "height": 582,
+      "kind": "bottom",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/capris_white.png",
+      "category": "wardrobe",
+      "width": 258,
+      "height": 574,
+      "kind": "bottom",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/dress_floral_sundress.png",
+      "category": "wardrobe",
+      "width": 330,
+      "height": 498,
+      "kind": "dress",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/dress_polka_dot.png",
+      "category": "wardrobe",
+      "width": 312,
+      "height": 488,
+      "kind": "dress",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/dress_solid_teal.png",
+      "category": "wardrobe",
+      "width": 308,
+      "height": 480,
+      "kind": "dress",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/dress_yellow_pleated.png",
+      "category": "wardrobe",
+      "width": 302,
+      "height": 486,
+      "kind": "dress",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/jacket_denim.png",
+      "category": "wardrobe",
+      "width": 382,
+      "height": 436,
+      "kind": "top",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/overalls_denim.png",
+      "category": "wardrobe",
+      "width": 254,
+      "height": 646,
+      "kind": "bottom",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/pants_blue_jeans.png",
+      "category": "wardrobe",
+      "width": 284,
+      "height": 596,
+      "kind": "bottom",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/pants_gray_joggers.png",
+      "category": "wardrobe",
+      "width": 258,
+      "height": 588,
+      "kind": "bottom",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/pants_khaki_chinos.png",
+      "category": "wardrobe",
+      "width": 272,
+      "height": 598,
+      "kind": "bottom",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/shirt_flannel_red_black.png",
+      "category": "wardrobe",
+      "width": 372,
+      "height": 456,
+      "kind": "top",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/shirt_graphic_tee_sun.png",
+      "category": "wardrobe",
+      "width": 362,
+      "height": 412,
+      "kind": "top",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/shirt_hawaiian.png",
+      "category": "wardrobe",
+      "width": 388,
+      "height": 454,
+      "kind": "top",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/shirt_polo_blue.png",
+      "category": "wardrobe",
+      "width": 368,
+      "height": 436,
+      "kind": "top",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/shoes_flip_flops.png",
+      "category": "wardrobe",
+      "width": 246,
+      "height": 300,
+      "kind": "shoes",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/shoes_hiking_boots.png",
+      "category": "wardrobe",
+      "width": 322,
+      "height": 312,
+      "kind": "shoes",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/shoes_red_flats.png",
+      "category": "wardrobe",
+      "width": 206,
+      "height": 268,
+      "kind": "shoes",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/shoes_white_sneakers.png",
+      "category": "wardrobe",
+      "width": 296,
+      "height": 316,
+      "kind": "shoes",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/shorts_athletic_black.png",
+      "category": "wardrobe",
+      "width": 336,
+      "height": 334,
+      "kind": "bottom",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/shorts_board_tropical.png",
+      "category": "wardrobe",
+      "width": 346,
+      "height": 336,
+      "kind": "bottom",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/shorts_denim.png",
+      "category": "wardrobe",
+      "width": 338,
+      "height": 356,
+      "kind": "bottom",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/shorts_khaki_cargo.png",
+      "category": "wardrobe",
+      "width": 340,
+      "height": 366,
+      "kind": "bottom",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/wardrobe/sweater_striped_blue_yellow.png",
+      "category": "wardrobe",
+      "width": 360,
+      "height": 406,
+      "kind": "top",
+      "notes": "Standalone garment, no body. For recolouring/overlay experiments on crowd sprites; overlay needs manual alignment and is not a drop-in swap."
+    },
+    {
+      "path": "sprites/props/float_frosted_donut_bitten.png",
+      "category": "props",
+      "width": 424,
+      "height": 372,
+      "name": "giant frosted-donut inflatable float with a bite out of it",
+      "kind": "float",
+      "height_ratio": 0.5,
+      "notes": "Standalone prop. height_ratio is the suggested height of the sprite relative to an adult standing height. Place on the World Showcase Lagoon water."
+    },
+    {
+      "path": "sprites/props/float_pink_flamingo.png",
+      "category": "props",
+      "width": 400,
+      "height": 412,
+      "name": "pink flamingo pool floatie",
+      "kind": "float",
+      "height_ratio": 0.5,
+      "notes": "Standalone prop. height_ratio is the suggested height of the sprite relative to an adult standing height. Place on the World Showcase Lagoon water."
+    },
+    {
+      "path": "sprites/props/float_striped_inner_tube.png",
+      "category": "props",
+      "width": 382,
+      "height": 314,
+      "name": "bright striped swim inner-tube ring",
+      "kind": "float",
+      "height_ratio": 0.45,
+      "notes": "Standalone prop. height_ratio is the suggested height of the sprite relative to an adult standing height. Place on the World Showcase Lagoon water."
+    },
+    {
+      "path": "sprites/props/float_yellow_rubber_duck_ring.png",
+      "category": "props",
+      "width": 372,
+      "height": 360,
+      "name": "yellow rubber-ducky swim ring",
+      "kind": "float",
+      "height_ratio": 0.45,
+      "notes": "Standalone prop. height_ratio is the suggested height of the sprite relative to an adult standing height. Place on the World Showcase Lagoon water."
+    },
+    {
+      "path": "sprites/props/hoverboard_80s_neon_pink.png",
+      "category": "props",
+      "width": 472,
+      "height": 330,
+      "name": "80s neon-pink sci-fi floating hoverboard",
+      "kind": "hoverboard",
+      "height_ratio": 0.15,
+      "notes": "Standalone prop. height_ratio is the suggested height of the sprite relative to an adult standing height."
+    },
+    {
+      "path": "sprites/props/hoverboard_silver_futuristic.png",
+      "category": "props",
+      "width": 496,
+      "height": 340,
+      "name": "sleek silver futuristic hoverboard",
+      "kind": "hoverboard",
+      "height_ratio": 0.15,
+      "notes": "Standalone prop. height_ratio is the suggested height of the sprite relative to an adult standing height."
+    },
+    {
+      "path": "sprites/props/hoverboard_two_wheel_teal_orange_pair.png",
+      "category": "props",
+      "width": 608,
+      "height": 258,
+      "name": "pair of modern self-balancing two-wheel hoverboards, teal and orange (one sprite with both boards)",
+      "kind": "hoverboard",
+      "height_ratio": 0.15,
+      "notes": "Standalone prop. height_ratio is the suggested height of the sprite relative to an adult standing height. Contains two boards side by side; can be split at the gap if needed."
+    },
+    {
+      "path": "sprites/props/scooter_electric_standing.png",
+      "category": "props",
+      "width": 324,
+      "height": 486,
+      "name": "electric standing scooter",
+      "kind": "vehicle",
+      "height_ratio": 0.65,
+      "notes": "Standalone prop. height_ratio is the suggested height of the sprite relative to an adult standing height."
+    },
+    {
+      "path": "sprites/props/scooter_foldup_kick.png",
+      "category": "props",
+      "width": 314,
+      "height": 450,
+      "name": "fold-up kick scooter",
+      "kind": "vehicle",
+      "height_ratio": 0.55,
+      "notes": "Standalone prop. height_ratio is the suggested height of the sprite relative to an adult standing height."
+    },
+    {
+      "path": "sprites/props/scooter_mobility_ecv_red_blue.png",
+      "category": "props",
+      "width": 426,
+      "height": 494,
+      "name": "mobility scooter (ECV), red/blue, empty",
+      "kind": "vehicle",
+      "height_ratio": 0.55,
+      "notes": "Standalone prop. height_ratio is the suggested height of the sprite relative to an adult standing height. Empty, ready to ride; place on a promenade."
+    },
+    {
+      "path": "sprites/props/scooter_vintage_vespa.png",
+      "category": "props",
+      "width": 450,
+      "height": 434,
+      "name": "vintage Vespa-style Italian scooter",
+      "kind": "vehicle",
+      "height_ratio": 0.6,
+      "notes": "Standalone prop. height_ratio is the suggested height of the sprite relative to an adult standing height."
+    }
+  ],
+  "heads_note": "sprites/heads/: 25 mix-and-match heads (neck-up) for swapping onto crowd bodies. neck_anchor gives the bottom-centre of the neck in sprite pixels.",
+  "props_note": "sprites/props/: 11 props (4 scooters, 4 inflatable floats for the lagoon, 3 hoverboard sprites incl. a teal+orange pair). Inner holes of the floats/donut and gaps in the scooters are transparent.",
+  "cleanup_note": "Enclosed pure-white background pockets (between limbs, props, sticks, ring centres) were removed across all sprites; intentional whites (shirts, eyes, teeth, socks, highlights, astronaut suits) were kept."
 }

@@ -55,7 +55,19 @@ for (const s of cfg.spreads) {
       art: cast[t.id] ?? cast[base] ?? null,
     };
   });
+  // Optional print-ready poster, offered as a download on the site.
+  let poster = null;
+  if (s.poster) {
+    const pdir = path.join(web, "public", "posters");
+    await fs.mkdir(pdir, { recursive: true });
+    const pst = await fs.stat(path.join(repo, s.poster));
+    const pname = `Wheres-Baba-${s.slug}-poster-36x24-${Math.round(pst.size % 1e6).toString(36)}.jpg`;
+    for (const f of await fs.readdir(pdir)) if (f.startsWith(`Wheres-Baba-${s.slug}-poster`)) await fs.rm(path.join(pdir, f));
+    await fs.copyFile(path.join(repo, s.poster), path.join(pdir, pname));
+    poster = { href: `/posters/${pname}`, mb: Math.round(pst.size / 1e5) / 10 };
+  }
   out.push({
+    poster,
     slug: s.slug,
     title: s.title,
     order: s.order ?? 99,

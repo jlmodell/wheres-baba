@@ -1,5 +1,9 @@
 [
   {
+    "poster": {
+      "href": "/posters/Wheres-Baba-magic-kingdom-poster-36x24-h3ly.jpg",
+      "mb": 9.8
+    },
     "slug": "magic-kingdom",
     "title": "Magic Kingdom",
     "order": 1,
@@ -260,6 +264,7 @@
     ]
   },
   {
+    "poster": null,
     "slug": "animal-kingdom",
     "title": "Animal Kingdom",
     "order": 2,
@@ -533,6 +538,7 @@
     ]
   },
   {
+    "poster": null,
     "slug": "hollywood-studios",
     "title": "Hollywood Studios",
     "order": 3,
@@ -754,6 +760,7 @@
     ]
   },
   {
+    "poster": null,
     "slug": "epcot",
     "title": "EPCOT",
     "order": 4,

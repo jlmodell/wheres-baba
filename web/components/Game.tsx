@@ -646,6 +646,11 @@ export default function Game({ spread }: { spread: Spread }) {
                 {answers ? "Hide the answers" : "Show all the answers"}
               </button>
               <button type="button" onClick={reset} className="rounded-2xl bg-ash py-3.5 text-base font-bold text-ember active:bg-ash/70">Start this scene over</button>
+              {spread.poster && (
+                <a href={spread.poster.href} download className="rounded-2xl bg-ash py-3.5 text-center text-base font-bold active:bg-ash/70">
+                  Download poster (36 × 24 in)
+                </a>
+              )}
               <button type="button" onClick={() => setMenu(false)} className="rounded-2xl bg-flame py-3.5 text-base font-bold text-ink active:opacity-80">Back to the scene</button>
             </div>
           </div>

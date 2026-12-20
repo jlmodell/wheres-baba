@@ -19,8 +19,8 @@ export default function HomeCards({ spreads, comingSoon }: { spreads: Spread[]; 
         const total = s.targets.length;
         const done = n >= total && total > 0;
         return (
+          <div key={s.slug} className="flex flex-col gap-2">
           <Link
-            key={s.slug}
             href={`/play/${s.slug}`}
             className="group block overflow-hidden rounded-2xl border border-ash bg-coal active:scale-[0.99] transition-transform"
           >
@@ -48,6 +48,17 @@ export default function HomeCards({ spreads, comingSoon }: { spreads: Spread[]; 
               <div className="h-full bg-flame" style={{ width: `${total ? (100 * n) / total : 0}%` }} />
             </div>
           </Link>
+          {s.poster && (
+            <a
+              href={s.poster.href}
+              download
+              className="flex h-12 items-center justify-center gap-2 rounded-2xl border border-ash bg-coal px-4 text-[15px] font-semibold text-cream active:bg-ash"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              Download poster (36 × 24 in, {s.poster.mb} MB)
+            </a>
+          )}
+          </div>
         );
       })}
       {comingSoon.map((name) => (

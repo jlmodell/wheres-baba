@@ -20,6 +20,7 @@ export type Spread = {
   mid: string;
   thumb: string;
   targets: Target[];
+  poster?: { href: string; mb: number } | null;
 };
 
 export const storageKey = (s: Pick<Spread, "slug" | "full">) => `wheres-baba:${s.slug}:${s.full}`;

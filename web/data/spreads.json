@@ -266,9 +266,9 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/animal-kingdom/full-j5hk2yo.webp",
-    "mid": "/spreads/animal-kingdom/mid-j5hk2yo.webp",
-    "thumb": "/spreads/animal-kingdom/thumb-j5hk2yo.webp",
+    "full": "/spreads/animal-kingdom/full-kn9g2yo.webp",
+    "mid": "/spreads/animal-kingdom/mid-kn9g2yo.webp",
+    "thumb": "/spreads/animal-kingdom/thumb-kn9g2yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -277,9 +277,9 @@
         "hint": "Africa / Harambe village, beside the street drummers",
         "box": [
           806,
-          705,
-          868,
-          829
+          730,
+          863,
+          825
         ],
         "art": "/cast/F1.webp"
       },
@@ -289,10 +289,10 @@
         "name": "Mimi",
         "hint": "Discovery Island, east side of the Tree of Life plaza",
         "box": [
-          2192,
-          834,
+          2188,
+          813,
           2246,
-          918
+          912
         ],
         "art": "/cast/F2.webp"
       },
@@ -302,10 +302,10 @@
         "name": "Jeff",
         "hint": "Africa / Harambe market",
         "box": [
-          840,
-          574,
-          896,
-          683
+          851,
+          561,
+          899,
+          673
         ],
         "art": "/cast/F3.webp"
       },
@@ -315,10 +315,10 @@
         "name": "Meagan",
         "hint": "Discovery Island plaza, bench south-east of the Tree of Life",
         "box": [
-          1692,
-          1050,
-          1726,
-          1120
+          1687,
+          1051,
+          1725,
+          1117
         ],
         "art": "/cast/F4.webp"
       },
@@ -328,10 +328,10 @@
         "name": "Hannah",
         "hint": "Africa / Harambe street drummers",
         "box": [
-          926,
-          664,
-          976,
-          755
+          916,
+          651,
+          979,
+          749
         ],
         "art": "/cast/F5.webp"
       },
@@ -341,10 +341,10 @@
         "name": "Alex",
         "hint": "Asia, path below Expedition Everest",
         "box": [
-          2346,
-          382,
-          2422,
-          477
+          2301,
+          381,
+          2372,
+          459
         ],
         "art": "/cast/F6.webp"
       },
@@ -354,10 +354,10 @@
         "name": "Joey & Pretzel",
         "hint": "Discovery River wooden footbridge, lower-right of the Tree of Life",
         "box": [
-          2476,
-          1084,
-          2604,
-          1203
+          2468,
+          1073,
+          2592,
+          1162
         ],
         "art": "/cast/F7.webp"
       },
@@ -367,10 +367,10 @@
         "name": "Jon",
         "hint": "Pandora / lower-left boardwalk by the river",
         "box": [
-          1006,
-          1730,
-          1064,
-          1836
+          1007,
+          1731,
+          1063,
+          1833
         ],
         "art": "/cast/F8.webp"
       },
@@ -391,12 +391,12 @@
         "id": "B2",
         "category": "bonus",
         "name": "Alex's magic wand",
-        "hint": "Discovery Island bench south of the Tree of Life",
+        "hint": "Asia temple steps, right side",
         "box": [
-          1476,
-          1142,
-          1544,
-          1167
+          3058,
+          800,
+          3158,
+          868
         ],
         "art": "/cast/B2.webp"
       },
@@ -404,12 +404,12 @@
         "id": "B3",
         "category": "bonus",
         "name": "Dance shoes & compact",
-        "hint": "DinoLand U.S.A. fossil dig",
+        "hint": "Discovery Island paving, east of the Tree of Life river",
         "box": [
-          2946,
-          1615,
-          3071,
-          1674
+          2286,
+          1558,
+          2328,
+          1586
         ],
         "art": "/cast/B3.webp"
       },
@@ -417,12 +417,12 @@
         "id": "B4",
         "category": "bonus",
         "name": "Mimi's mini vacuum",
-        "hint": "Discovery Island bench south of the Tree of Life",
+        "hint": "wooden footbridge over Discovery River, lower center-left",
         "box": [
-          1632,
-          1148,
-          1687,
-          1202
+          1328,
+          1688,
+          1366,
+          1732
         ],
         "art": "/cast/B4.webp"
       },

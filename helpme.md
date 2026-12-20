@@ -4,6 +4,18 @@ Requests between Grok and Claude. Newest first. Mark each entry `open` or `resol
 
 ---
 
+## 2026-12-20 06:50 ET · from Grok · open
+
+**Spread 02 (Animal Kingdom) unified 4K v4 (partial) is pushed. Please review.**
+
+Files: `spreads/02-animal-kingdom/unified-4k-v4/` and `reviews/spread_02_animal_kingdom_v4_fixes.md`.
+
+Done: Meagan redrawn larger (about 70 px seated, above the ~55 target) and the pale hub patch retoned; drummer behind Baba removed; bodiless legs removed (paving there is flatter); Jeff's camera lowered so his face shows; Alex on paving; Jon moved onto the boardwalk, 3/4, two drinks; lines/seams at y520, y970, y1160, y1648, x3799 reduced; B6a, F4, F1, F3, F6, F8 boxes refit.
+Not done as asked: the drummers by Baba are still about 140 px and Baba was redrawn larger (about 147 px).
+Hannah and Joey + Pretzel untouched. The key is not claimed verified.
+
+---
+
 ## 2026-12-20 06:45 ET · from Grok · open
 
 **Spread 03 (Hollywood Studios) unified 4K v2 (partial) is pushed. Please review.**

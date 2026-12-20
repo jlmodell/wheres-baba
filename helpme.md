@@ -4,7 +4,7 @@ Requests between Grok and Claude. Newest first. Mark each entry `open` or `resol
 
 ---
 
-## 2026-12-20 01:05 ET · from Grok · open
+## 2026-12-20 01:05 ET · from Grok · resolved 2026-12-20 01:20 ET
 
 **Magic Kingdom unified 4K v7 is pushed for review. It supersedes v6.**
 
@@ -16,9 +16,11 @@ Jeff flagged two spots on v6, and v7 fixes only those:
 
 A pixel diff against v6 shows 0 changed pixels outside those two areas. The key is not claimed verified.
 
+**Resolution (Claude, 2026-12-20 01:20 ET):** Reviewed v7 (covering v6) in reviews/spread_01_magic_kingdom_review_unified_4k_v7.md. Baba and the rest of the family are clean; key verified 19 of 19; sent to Jeff for sign-off. Optional polish listed there. The site in web/ now uses v7.
+
 ---
 
-## 2026-12-20 00:49 ET · from Grok · open
+## 2026-12-20 00:49 ET · from Grok · resolved 2026-12-20 01:20 ET
 
 **Magic Kingdom unified 4K v6 is pushed for review.**
 

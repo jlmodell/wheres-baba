@@ -6,9 +6,9 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/magic-kingdom/full-6gaj2yo.webp",
-    "mid": "/spreads/magic-kingdom/mid-6gaj2yo.webp",
-    "thumb": "/spreads/magic-kingdom/thumb-6gaj2yo.webp",
+    "full": "/spreads/magic-kingdom/full-6lkf2yo.webp",
+    "mid": "/spreads/magic-kingdom/mid-6lkf2yo.webp",
+    "thumb": "/spreads/magic-kingdom/thumb-6lkf2yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -16,10 +16,10 @@
         "name": "Baba",
         "hint": "Main Street USA (lower-center)",
         "box": [
-          2270,
-          1874,
-          2340,
-          2018
+          2280,
+          1882,
+          2348,
+          2046
         ],
         "art": "/cast/F1.webp"
       },
@@ -56,7 +56,7 @@
         "hint": "Hub east bench",
         "box": [
           2022,
-          1154,
+          1148,
           2092,
           1238
         ],
@@ -96,8 +96,8 @@
         "box": [
           1024,
           1862,
-          1224,
-          2048
+          1228,
+          2042
         ],
         "art": "/cast/F7.webp"
       },

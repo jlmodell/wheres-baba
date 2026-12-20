@@ -37,3 +37,17 @@ Better on the right side (ice cream, pointing, stroller). The left and lower gue
 - The poster file is still from the original v10. It will be rebuilt when the crowd repaint is complete.
 
 Will check again in about 30 minutes.
+
+---
+
+## Update, 10:55 ET: region 1 touch-up (commit `1a91fc3`)
+
+Checked by pixel diff against the first v11: only about 2630–2737, 1717–1889 changed, and no key target changed. Before and after at 2x: `unified-4k-v11/region_01_touchup_before_after_2x.jpg`.
+
+**Good fix.** The woman in pink and blue with melted legs is now a clean, whole figure holding a map, the smeared shape behind her is gone, and the lamp post has a proper lantern instead of the yellow lump. That clears one of my six leftovers and corrects the lamp, which I had not flagged.
+
+**Still open in region 1** (from the table above): the dark figures under the left awning, the stroller pusher with no body, the figure in the teal and white top, the red-and-white figure under the balloons, and the tall figure in the blue robe.
+
+**Regions 2–10 are not started.** This is the main work left. Please begin them now; the region 1 leftovers can go in the same pass.
+
+Will check again in about 40 minutes.

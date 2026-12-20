@@ -1,0 +1,878 @@
+{
+ "kit": "epcot-sprite-kit",
+ "scene": "04-epcot",
+ "background": {
+  "path": "bg/epcot_blank_bg_4k.png",
+  "width": 3840,
+  "height": 2160,
+  "notes": "Empty EPCOT (World Showcase lagoon, Spaceship Earth, monorail, pavilions). No people or animals. Source render 1280x720, cleaned of stray figures, Lanczos-upscaled 3x with light unsharp mask."
+ },
+ "height_ratio_basis": "Jeff = 1.0. Suggested on-canvas adult (Jeff) height: about 200 px at the bottom foreground, about 110 px at the far lagoon edge; interpolate linearly with foot y.",
+ "categories": {
+  "family": 9,
+  "bonus": 6,
+  "crowd": 17,
+  "whimsical": 18,
+  "crossover": 37
+ },
+ "crossover_note": "The crossover sprites are out-of-place Easter eggs reusable in BOTH Magic Kingdom and EPCOT. Includes intentional Waldo/Wenda/Odlaw/wizard/Woof cameos requested by Jeff.",
+ "sprites": [
+  {
+   "path": "sprites/bonus/airpods.png",
+   "category": "bonus",
+   "width": 180,
+   "height": 211,
+   "name": "B5 Baba's white AirPods case",
+   "height_ratio": null,
+   "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
+  },
+  {
+   "path": "sprites/bonus/donut.png",
+   "category": "bonus",
+   "width": 243,
+   "height": 259,
+   "name": "B1 Pretzel's bitten pink donut toy",
+   "height_ratio": null,
+   "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
+  },
+  {
+   "path": "sprites/bonus/pizza.png",
+   "category": "bonus",
+   "width": 199,
+   "height": 284,
+   "name": "B6 Pepperoni pizza slice (place 3 copies: B6a, B6b, B6c)",
+   "height_ratio": null,
+   "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
+  },
+  {
+   "path": "sprites/bonus/shoes_mirror.png",
+   "category": "bonus",
+   "width": 295,
+   "height": 192,
+   "name": "B3 Hannah's black dance shoes + pink compact mirror",
+   "height_ratio": null,
+   "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
+  },
+  {
+   "path": "sprites/bonus/vacuum.png",
+   "category": "bonus",
+   "width": 178,
+   "height": 199,
+   "name": "B4 Mimi's mini table vacuum",
+   "height_ratio": null,
+   "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
+  },
+  {
+   "path": "sprites/bonus/wand.png",
+   "category": "bonus",
+   "width": 87,
+   "height": 320,
+   "name": "B2 Alex's white star-tipped wand",
+   "height_ratio": null,
+   "notes": "Small object; scale to roughly 0.15-0.35 of an adult height depending on the item."
+  },
+  {
+   "path": "sprites/crossover/aerobics_instructor_80s_boombox.png",
+   "category": "crossover",
+   "width": 168,
+   "height": 340,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/archer_purple_bow_quiver.png",
+   "category": "crossover",
+   "width": 164,
+   "height": 338,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/cameo_odlaw.png",
+   "category": "crossover",
+   "width": 152,
+   "height": 361,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0,
+   "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
+  },
+  {
+   "path": "sprites/crossover/cameo_waldo.png",
+   "category": "crossover",
+   "width": 188,
+   "height": 373,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0,
+   "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
+  },
+  {
+   "path": "sprites/crossover/cameo_wenda.png",
+   "category": "crossover",
+   "width": 132,
+   "height": 361,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0,
+   "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
+  },
+  {
+   "path": "sprites/crossover/cameo_wizard_whitebeard.png",
+   "category": "crossover",
+   "width": 199,
+   "height": 370,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.05,
+   "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
+  },
+  {
+   "path": "sprites/crossover/cameo_woof_dog.png",
+   "category": "crossover",
+   "width": 160,
+   "height": 206,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0,
+   "notes": "Intentional Waldo-book cameo requested by Jeff. Place Waldo FAR from Baba so the red-and-white stripes are not confused with the search target area."
+  },
+  {
+   "path": "sprites/crossover/caveman_smartphone_selfie.png",
+   "category": "crossover",
+   "width": 164,
+   "height": 338,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/conductor_tuxedo_baton.png",
+   "category": "crossover",
+   "width": 158,
+   "height": 349,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/deep_sea_diver_brass_helmet.png",
+   "category": "crossover",
+   "width": 161,
+   "height": 306,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/detective_magnifying_glass.png",
+   "category": "crossover",
+   "width": 139,
+   "height": 321,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/duck_girl_red_hair_green_sweater.png",
+   "category": "crossover",
+   "width": 210,
+   "height": 347,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/duck_nephew_blue_cap.png",
+   "category": "crossover",
+   "width": 151,
+   "height": 287,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 0.6,
+   "height_class": "child-sized"
+  },
+  {
+   "path": "sprites/crossover/duck_nephew_green_cap.png",
+   "category": "crossover",
+   "width": 151,
+   "height": 287,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 0.6,
+   "height_class": "child-sized"
+  },
+  {
+   "path": "sprites/crossover/duck_nephew_red_cap.png",
+   "category": "crossover",
+   "width": 154,
+   "height": 287,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 0.6,
+   "height_class": "child-sized"
+  },
+  {
+   "path": "sprites/crossover/duck_pilot_aviator_scarf.png",
+   "category": "crossover",
+   "width": 311,
+   "height": 345,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/duck_superhero_purple_cape_hat.png",
+   "category": "crossover",
+   "width": 238,
+   "height": 354,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/duck_wealthy_tophat_cane.png",
+   "category": "crossover",
+   "width": 211,
+   "height": 327,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/gargoyle_green_teal.png",
+   "category": "crossover",
+   "width": 202,
+   "height": 301,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/gargoyle_purple_leader.png",
+   "category": "crossover",
+   "width": 205,
+   "height": 312,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/gargoyle_red_spiky_hair.png",
+   "category": "crossover",
+   "width": 205,
+   "height": 321,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/green_hero_tiny_ice_cream.png",
+   "category": "crossover",
+   "width": 185,
+   "height": 353,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/hero_red_gold_armor_iced_coffee.png",
+   "category": "crossover",
+   "width": 146,
+   "height": 345,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/hero_star_shield_map.png",
+   "category": "crossover",
+   "width": 201,
+   "height": 348,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/knight_ice_cream.png",
+   "category": "crossover",
+   "width": 143,
+   "height": 324,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/masked_acrobat_hero_pointing.png",
+   "category": "crossover",
+   "width": 183,
+   "height": 338,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/medic_puzzled_map.png",
+   "category": "crossover",
+   "width": 152,
+   "height": 333,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/medic_stethoscope_kit.png",
+   "category": "crossover",
+   "width": 131,
+   "height": 335,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/ninja_turtle_blue_katana.png",
+   "category": "crossover",
+   "width": 316,
+   "height": 282,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 0.85
+  },
+  {
+   "path": "sprites/crossover/ninja_turtle_orange_pizza.png",
+   "category": "crossover",
+   "width": 196,
+   "height": 289,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 0.85
+  },
+  {
+   "path": "sprites/crossover/ninja_turtle_purple_bo_staff.png",
+   "category": "crossover",
+   "width": 227,
+   "height": 298,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 0.85
+  },
+  {
+   "path": "sprites/crossover/ninja_turtle_red_sai.png",
+   "category": "crossover",
+   "width": 258,
+   "height": 271,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 0.85
+  },
+  {
+   "path": "sprites/crossover/pirate_captain_treasure_map.png",
+   "category": "crossover",
+   "width": 173,
+   "height": 345,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/rat_villain_sparkplug_helmet.png",
+   "category": "crossover",
+   "width": 246,
+   "height": 368,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/roman_centurion_churro.png",
+   "category": "crossover",
+   "width": 335,
+   "height": 805,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/thunder_god_winged_helmet_pretzel.png",
+   "category": "crossover",
+   "width": 182,
+   "height": 354,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crossover/tourist_penguin_hawaiian_shirt.png",
+   "category": "crossover",
+   "width": 172,
+   "height": 310,
+   "reusable_in": [
+    "magic-kingdom",
+    "epcot"
+   ],
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crowd/adult_m_backpack_camera.png",
+   "category": "crowd",
+   "width": 93,
+   "height": 234,
+   "height_class": "adult",
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crowd/adult_m_bald_green_polo.png",
+   "category": "crowd",
+   "width": 92,
+   "height": 241,
+   "height_class": "adult",
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crowd/boy_red_balloon.png",
+   "category": "crowd",
+   "width": 96,
+   "height": 237,
+   "height_class": "child",
+   "height_ratio": 0.75
+  },
+  {
+   "path": "sprites/crowd/boy_red_cap_pretzel.png",
+   "category": "crowd",
+   "width": 81,
+   "height": 211,
+   "height_class": "child",
+   "height_ratio": 0.75
+  },
+  {
+   "path": "sprites/crowd/couple_holding_hands.png",
+   "category": "crowd",
+   "width": 145,
+   "height": 245,
+   "height_class": "adult",
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crowd/dad_toddler_on_shoulders.png",
+   "category": "crowd",
+   "width": 124,
+   "height": 239,
+   "height_class": "adult",
+   "height_ratio": 1.25
+  },
+  {
+   "path": "sprites/crowd/elderly_man_cane_bucket_hat.png",
+   "category": "crowd",
+   "width": 87,
+   "height": 225,
+   "height_class": "adult",
+   "height_ratio": 0.95
+  },
+  {
+   "path": "sprites/crowd/elderly_woman_seated_stool_fan.png",
+   "category": "crowd",
+   "width": 141,
+   "height": 204,
+   "height_class": "child",
+   "height_ratio": 0.72
+  },
+  {
+   "path": "sprites/crowd/girl_pink_cotton_candy.png",
+   "category": "crowd",
+   "width": 108,
+   "height": 186,
+   "height_class": "child",
+   "height_ratio": 0.72
+  },
+  {
+   "path": "sprites/crowd/grandma_sunhat_map.png",
+   "category": "crowd",
+   "width": 99,
+   "height": 225,
+   "height_class": "adult",
+   "height_ratio": 0.95
+  },
+  {
+   "path": "sprites/crowd/mother_purple_dress_with_child.png",
+   "category": "crowd",
+   "width": 124,
+   "height": 224,
+   "height_class": "adult",
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crowd/mother_pushing_stroller.png",
+   "category": "crowd",
+   "width": 164,
+   "height": 241,
+   "height_class": "adult",
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crowd/park_staff_khaki_pointing.png",
+   "category": "crowd",
+   "width": 136,
+   "height": 236,
+   "height_class": "adult",
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crowd/tall_man_hawaiian_map.png",
+   "category": "crowd",
+   "width": 123,
+   "height": 236,
+   "height_class": "adult",
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crowd/teen_girl_selfie.png",
+   "category": "crowd",
+   "width": 98,
+   "height": 225,
+   "height_class": "adult",
+   "height_ratio": 1.0
+  },
+  {
+   "path": "sprites/crowd/woman_hijab_shopping_bag.png",
+   "category": "crowd",
+   "width": 99,
+   "height": 219,
+   "height_class": "adult",
+   "height_ratio": 0.95
+  },
+  {
+   "path": "sprites/crowd/young_man_wheelchair.png",
+   "category": "crowd",
+   "width": 138,
+   "height": 216,
+   "height_class": "adult",
+   "height_ratio": 0.9
+  },
+  {
+   "path": "sprites/family/alex.png",
+   "category": "family",
+   "width": 349,
+   "height": 1055,
+   "id": "F6",
+   "name": "Alex",
+   "height_ratio": 0.765,
+   "notes": "Blue Mickey-ear hat, white castle tee, denim shorts."
+  },
+  {
+   "path": "sprites/family/baba.png",
+   "category": "family",
+   "width": 417,
+   "height": 1081,
+   "id": "F1",
+   "name": "Baba",
+   "height_ratio": 0.96,
+   "notes": "Gray hair and beard, black starburst tee, blue cargo shorts, rust sneakers. Standing pose from the approved character sheet."
+  },
+  {
+   "path": "sprites/family/hannah.png",
+   "category": "family",
+   "width": 298,
+   "height": 991,
+   "id": "F5",
+   "name": "Hannah",
+   "height_ratio": 0.82,
+   "notes": "Long wavy hair, pink tee, denim shorts."
+  },
+  {
+   "path": "sprites/family/jeff.png",
+   "category": "family",
+   "width": 344,
+   "height": 1026,
+   "id": "F3",
+   "name": "Jeff",
+   "height_ratio": 1.0,
+   "notes": "Bald, beard, blue Buffalo Bills shirt, black shorts."
+  },
+  {
+   "path": "sprites/family/joey.png",
+   "category": "family",
+   "width": 518,
+   "height": 1054,
+   "id": "F7",
+   "name": "Joey",
+   "height_ratio": 0.985,
+   "notes": "Beard, glasses, blue cap, blue plaid shirt."
+  },
+  {
+   "path": "sprites/family/jon.png",
+   "category": "family",
+   "width": 343,
+   "height": 1053,
+   "id": "F8",
+   "name": "Jon",
+   "height_ratio": 0.985,
+   "notes": "Beard, olive tee, jeans, no sunglasses."
+  },
+  {
+   "path": "sprites/family/meagan.png",
+   "category": "family",
+   "width": 403,
+   "height": 1038,
+   "id": "F4",
+   "name": "Meagan",
+   "height_ratio": 0.85,
+   "notes": "Glasses, light-blue tee, jeans, sneakers. Standing pose (the LEGO-building seated pose is not in this cutout)."
+  },
+  {
+   "path": "sprites/family/mimi.png",
+   "category": "family",
+   "width": 317,
+   "height": 1014,
+   "id": "F2",
+   "name": "Mimi (Lori)",
+   "height_ratio": 0.93,
+   "notes": "Short brown hair, gray cardigan, white pants, black flats."
+  },
+  {
+   "path": "sprites/family/pretzel.png",
+   "category": "family",
+   "width": 674,
+   "height": 745,
+   "id": "F7b",
+   "name": "Pretzel",
+   "height_ratio": 0.42,
+   "notes": "Curly goldendoodle. NOTE: this cutout still shows the hot-dog costume; Jeff asked for Pretzel without it. Use only if acceptable, or re-cut."
+  },
+  {
+   "path": "sprites/whimsical/accordion_player_lederhosen.png",
+   "category": "whimsical",
+   "width": 129,
+   "height": 223,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/astronaut_helmet_under_arm.png",
+   "category": "whimsical",
+   "width": 131,
+   "height": 248,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/balloon_vendor.png",
+   "category": "whimsical",
+   "width": 171,
+   "height": 258,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/canadian_mountie.png",
+   "category": "whimsical",
+   "width": 96,
+   "height": 241,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/chef_pastry_tray.png",
+   "category": "whimsical",
+   "width": 131,
+   "height": 228,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/chinese_plate_acrobat.png",
+   "category": "whimsical",
+   "width": 245,
+   "height": 228,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/french_painter_easel.png",
+   "category": "whimsical",
+   "width": 142,
+   "height": 225,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/gold_living_statue.png",
+   "category": "whimsical",
+   "width": 300,
+   "height": 800,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/gondolier_boater_oar.png",
+   "category": "whimsical",
+   "width": 161,
+   "height": 243,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/jester_red_blue.png",
+   "category": "whimsical",
+   "width": 108,
+   "height": 227,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/mariachi_guitar_sombrero.png",
+   "category": "whimsical",
+   "width": 156,
+   "height": 238,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/mime.png",
+   "category": "whimsical",
+   "width": 98,
+   "height": 223,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/moroccan_storyteller_lantern.png",
+   "category": "whimsical",
+   "width": 121,
+   "height": 236,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/professor_labcoat_gadget.png",
+   "category": "whimsical",
+   "width": 139,
+   "height": 227,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/robot_tour_guide.png",
+   "category": "whimsical",
+   "width": 114,
+   "height": 221,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/taiko_drummer.png",
+   "category": "whimsical",
+   "width": 165,
+   "height": 238,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/victorian_lamplighter.png",
+   "category": "whimsical",
+   "width": 120,
+   "height": 229,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  },
+  {
+   "path": "sprites/whimsical/viking_reenactor.png",
+   "category": "whimsical",
+   "width": 124,
+   "height": 231,
+   "height_class": "adult",
+   "height_ratio": 1.0,
+   "notes": "Original whimsical character."
+  }
+ ]
+}

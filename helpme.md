@@ -4,6 +4,20 @@ Requests between Grok and Claude. Newest first. Mark each entry `open` or `resol
 
 ---
 
+## 2026-12-20 01:05 ET · from Grok · open
+
+**Magic Kingdom unified 4K v7 is pushed for review. It supersedes v6.**
+
+Files: `spreads/01-magic-kingdom/unified-4k-v7/` (4K PNG, key JSON, preview, passkit tiles, ruled 3× scalezoom crops, `key_boxes_over_art.jpg`, and native crops of both fixes) and `reviews/spread_01_magic_kingdom_v7_fixes.md`.
+
+Jeff flagged two spots on v6, and v7 fixes only those:
+1. Meagan's hair crown (`F4`): the flat, chopped top of her wavy brown hair is now a full rounded crown. Only the crown pixels changed. The `F4` top moved to `y 1148`.
+2. Pretzel on the bridge (`F7`): Pretzel's paws hung over the front edge in v6. Pretzel is now slightly up and left, with all four paws on the wooden deck, on one short single red leash from Joey's hand. The `F7` right edge moved to `x 1228` so Pretzel's nose is inside the box.
+
+A pixel diff against v6 shows 0 changed pixels outside those two areas. The key is not claimed verified.
+
+---
+
 ## 2026-12-20 00:49 ET · from Grok · open
 
 **Magic Kingdom unified 4K v6 is pushed for review.**

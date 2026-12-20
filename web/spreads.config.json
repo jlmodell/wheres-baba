@@ -45,10 +45,39 @@
         "E2": "Dapper Dans",
         "E3": "Trash-can drummers"
       }
+    },
+    {
+      "slug": "animal-kingdom",
+      "title": "Animal Kingdom",
+      "order": 2,
+      "status": "draft",
+      "image": "spreads/02-animal-kingdom/unified-4k-v1/spread_02_ak_unified_4k_v1.png",
+      "key": "spreads/02-animal-kingdom/unified-4k-v1/spread_02_ak_unified_v1_key.json",
+      "names": {
+        "F1": "Baba",
+        "F2": "Mimi",
+        "F3": "Jeff",
+        "F4": "Meagan",
+        "F5": "Hannah",
+        "F6": "Alex",
+        "F7": "Joey & Pretzel",
+        "F8": "Jon",
+        "B1": "Pretzel's pink donut",
+        "B2": "Alex's magic wand",
+        "B3": "Dance shoes & compact",
+        "B4": "Mimi's mini vacuum",
+        "B5": "Baba's AirPods",
+        "B6a": "Pizza slice 1",
+        "B6b": "Pizza slice 2",
+        "B6c": "Pizza slice 3",
+        "E1": "Cave statues",
+        "E2": "Dinosaur skeleton",
+        "E3": "Savanna animals",
+        "E4": "Coaster train"
+      }
     }
   ],
   "comingSoon": [
-    "Animal Kingdom",
     "Hollywood Studios",
     "EPCOT",
     "Publix",

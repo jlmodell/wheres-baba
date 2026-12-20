@@ -258,5 +258,278 @@
         "art": null
       }
     ]
+  },
+  {
+    "slug": "animal-kingdom",
+    "title": "Animal Kingdom",
+    "order": 2,
+    "status": "draft",
+    "width": 3840,
+    "height": 2160,
+    "full": "/spreads/animal-kingdom/full-j5hk2yo.webp",
+    "mid": "/spreads/animal-kingdom/mid-j5hk2yo.webp",
+    "thumb": "/spreads/animal-kingdom/thumb-j5hk2yo.webp",
+    "targets": [
+      {
+        "id": "F1",
+        "category": "family",
+        "name": "Baba",
+        "hint": "Africa / Harambe village, beside the street drummers",
+        "box": [
+          806,
+          705,
+          868,
+          829
+        ],
+        "art": "/cast/F1.webp"
+      },
+      {
+        "id": "F2",
+        "category": "family",
+        "name": "Mimi",
+        "hint": "Discovery Island, east side of the Tree of Life plaza",
+        "box": [
+          2192,
+          834,
+          2246,
+          918
+        ],
+        "art": "/cast/F2.webp"
+      },
+      {
+        "id": "F3",
+        "category": "family",
+        "name": "Jeff",
+        "hint": "Africa / Harambe market",
+        "box": [
+          840,
+          574,
+          896,
+          683
+        ],
+        "art": "/cast/F3.webp"
+      },
+      {
+        "id": "F4",
+        "category": "family",
+        "name": "Meagan",
+        "hint": "Discovery Island plaza, bench south-east of the Tree of Life",
+        "box": [
+          1692,
+          1050,
+          1726,
+          1120
+        ],
+        "art": "/cast/F4.webp"
+      },
+      {
+        "id": "F5",
+        "category": "family",
+        "name": "Hannah",
+        "hint": "Africa / Harambe street drummers",
+        "box": [
+          926,
+          664,
+          976,
+          755
+        ],
+        "art": "/cast/F5.webp"
+      },
+      {
+        "id": "F6",
+        "category": "family",
+        "name": "Alex",
+        "hint": "Asia, path below Expedition Everest",
+        "box": [
+          2346,
+          382,
+          2422,
+          477
+        ],
+        "art": "/cast/F6.webp"
+      },
+      {
+        "id": "F7",
+        "category": "family",
+        "name": "Joey & Pretzel",
+        "hint": "Discovery River wooden footbridge, lower-right of the Tree of Life",
+        "box": [
+          2476,
+          1084,
+          2604,
+          1203
+        ],
+        "art": "/cast/F7.webp"
+      },
+      {
+        "id": "F8",
+        "category": "family",
+        "name": "Jon",
+        "hint": "Pandora / lower-left boardwalk by the river",
+        "box": [
+          1006,
+          1730,
+          1064,
+          1836
+        ],
+        "art": "/cast/F8.webp"
+      },
+      {
+        "id": "B1",
+        "category": "bonus",
+        "name": "Pretzel's pink donut",
+        "hint": "Pandora bridge, far left",
+        "box": [
+          648,
+          1911,
+          702,
+          1964
+        ],
+        "art": "/cast/B1.webp"
+      },
+      {
+        "id": "B2",
+        "category": "bonus",
+        "name": "Alex's magic wand",
+        "hint": "Discovery Island bench south of the Tree of Life",
+        "box": [
+          1476,
+          1142,
+          1544,
+          1167
+        ],
+        "art": "/cast/B2.webp"
+      },
+      {
+        "id": "B3",
+        "category": "bonus",
+        "name": "Dance shoes & compact",
+        "hint": "DinoLand U.S.A. fossil dig",
+        "box": [
+          2946,
+          1615,
+          3071,
+          1674
+        ],
+        "art": "/cast/B3.webp"
+      },
+      {
+        "id": "B4",
+        "category": "bonus",
+        "name": "Mimi's mini vacuum",
+        "hint": "Discovery Island bench south of the Tree of Life",
+        "box": [
+          1632,
+          1148,
+          1687,
+          1202
+        ],
+        "art": "/cast/B4.webp"
+      },
+      {
+        "id": "B5",
+        "category": "bonus",
+        "name": "Baba's AirPods",
+        "hint": "Pandora boardwalk, lower left",
+        "box": [
+          818,
+          1951,
+          861,
+          1986
+        ],
+        "art": "/cast/B5.webp"
+      },
+      {
+        "id": "B6a",
+        "category": "bonus",
+        "name": "Pizza slice 1",
+        "hint": "DinoLand U.S.A. fossil dig",
+        "box": [
+          3079,
+          1641,
+          3117,
+          1682
+        ],
+        "art": "/cast/B6.webp"
+      },
+      {
+        "id": "B6b",
+        "category": "bonus",
+        "name": "Pizza slice 2",
+        "hint": "Africa / Kilimanjaro Safaris savanna",
+        "box": [
+          307,
+          482,
+          369,
+          521
+        ],
+        "art": "/cast/B6.webp"
+      },
+      {
+        "id": "B6c",
+        "category": "bonus",
+        "name": "Pizza slice 3",
+        "hint": "Lower plaza by Discovery River",
+        "box": [
+          2011,
+          2030,
+          2052,
+          2087
+        ],
+        "art": "/cast/B6.webp"
+      },
+      {
+        "id": "E1",
+        "category": "easter_egg",
+        "name": "Cave statues",
+        "hint": "Asia / Expedition Everest cave",
+        "box": [
+          3440,
+          230,
+          3720,
+          480
+        ],
+        "art": null
+      },
+      {
+        "id": "E2",
+        "category": "easter_egg",
+        "name": "Dinosaur skeleton",
+        "hint": "DinoLand U.S.A.",
+        "box": [
+          3000,
+          1330,
+          3760,
+          1620
+        ],
+        "art": null
+      },
+      {
+        "id": "E3",
+        "category": "easter_egg",
+        "name": "Savanna animals",
+        "hint": "Africa / Kilimanjaro Safaris",
+        "box": [
+          0,
+          40,
+          620,
+          330
+        ],
+        "art": null
+      },
+      {
+        "id": "E4",
+        "category": "easter_egg",
+        "name": "Coaster train",
+        "hint": "Asia / Expedition Everest",
+        "box": [
+          2400,
+          290,
+          2790,
+          470
+        ],
+        "art": null
+      }
+    ]
   }
 ]

@@ -767,20 +767,20 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/epcot/full-gya02yo.webp",
-    "mid": "/spreads/epcot/mid-gya02yo.webp",
-    "thumb": "/spreads/epcot/thumb-gya02yo.webp",
+    "full": "/spreads/epcot/full-ejd72yo.webp",
+    "mid": "/spreads/epcot/mid-ejd72yo.webp",
+    "thumb": "/spreads/epcot/thumb-ejd72yo.webp",
     "targets": [
       {
         "id": "F1",
         "category": "family",
         "name": "Baba",
-        "hint": "lower center, paving below the clock tower / UK area",
+        "hint": "lower center, paving",
         "box": [
-          1686,
-          1622,
-          1742,
-          1738
+          1852,
+          1842,
+          1940,
+          2048
         ],
         "art": "/cast/F1.webp"
       },
@@ -788,12 +788,12 @@
         "id": "F2",
         "category": "family",
         "name": "Mimi",
-        "hint": "lower center, beside the clock tower building",
+        "hint": "lower center",
         "box": [
-          1982,
-          1806,
-          2040,
-          1950
+          2102,
+          1848,
+          2192,
+          1994
         ],
         "art": "/cast/F2.webp"
       },
@@ -801,12 +801,12 @@
         "id": "F3",
         "category": "family",
         "name": "Jeff",
-        "hint": "mid right, promenade left of the France/UK area",
+        "hint": "mid right, promenade",
         "box": [
-          2714,
-          1016,
-          2761,
-          1118
+          2998,
+          1422,
+          3084,
+          1566
         ],
         "art": "/cast/F3.webp"
       },
@@ -814,12 +814,12 @@
         "id": "F4",
         "category": "family",
         "name": "Meagan",
-        "hint": "bottom center-left, bench by the building and bushes (redrawn larger at local scale in v3)",
+        "hint": "bottom left, bench",
         "box": [
-          1496,
-          1888,
-          1562,
-          1992
+          852,
+          1926,
+          1010,
+          2148
         ],
         "art": "/cast/F4.webp"
       },
@@ -827,12 +827,12 @@
         "id": "F5",
         "category": "family",
         "name": "Hannah",
-        "hint": "lower right, paving near the UK buildings",
+        "hint": "lower right, paving",
         "box": [
-          2654,
-          1814,
-          2730,
-          1968
+          3224,
+          1796,
+          3296,
+          1944
         ],
         "art": "/cast/F5.webp"
       },
@@ -840,12 +840,12 @@
         "id": "F6",
         "category": "family",
         "name": "Alex",
-        "hint": "mid left, paving below the pagoda",
+        "hint": "mid left, paving",
         "box": [
-          536,
-          1234,
-          606,
-          1350
+          596,
+          1214,
+          694,
+          1352
         ],
         "art": "/cast/F6.webp"
       },
@@ -853,12 +853,12 @@
         "id": "F7",
         "category": "family",
         "name": "Joey & Pretzel",
-        "hint": "center, wooden footbridge over the lagoon inlet",
+        "hint": "center, footbridge over the lagoon",
         "box": [
-          1448,
-          1094,
-          1628,
-          1232
+          1862,
+          782,
+          1962,
+          892
         ],
         "art": "/cast/F7.webp"
       },
@@ -866,12 +866,12 @@
         "id": "F8",
         "category": "family",
         "name": "Jon",
-        "hint": "lower right, near the totem pole",
+        "hint": "lower right",
         "box": [
-          3222,
-          1756,
-          3274,
-          1894
+          3078,
+          1898,
+          3166,
+          2068
         ],
         "art": "/cast/F8.webp"
       },
@@ -879,12 +879,12 @@
         "id": "B1",
         "category": "bonus",
         "name": "Pretzel's pink donut",
-        "hint": "upper center-right, bushes beside the walkway",
+        "hint": "upper center, tree foliage",
         "box": [
-          2274,
-          392,
-          2324,
-          444
+          1556,
+          196,
+          1712,
+          358
         ],
         "art": "/cast/B1.webp"
       },
@@ -892,12 +892,12 @@
         "id": "B2",
         "category": "bonus",
         "name": "Alex's magic wand",
-        "hint": "upper left, paving between the Norway stave church and the crowd",
+        "hint": "bottom left, paving near the bottom edge",
         "box": [
-          701,
-          1093,
-          744,
-          1120
+          690,
+          2094,
+          752,
+          2160
         ],
         "art": "/cast/B2.webp"
       },
@@ -905,12 +905,12 @@
         "id": "B3",
         "category": "bonus",
         "name": "Dance shoes & compact",
-        "hint": "bottom right, dry paving left of the UK/France area",
+        "hint": "bottom right, paving",
         "box": [
-          2849,
-          2015,
-          2896,
-          2049
+          2778,
+          2072,
+          2890,
+          2160
         ],
         "art": "/cast/B3.webp"
       },
@@ -918,12 +918,12 @@
         "id": "B4",
         "category": "bonus",
         "name": "Mimi's mini vacuum",
-        "hint": "lower left, dock by the pagoda water",
+        "hint": "bottom left, low wall / paving by the benches",
         "box": [
-          325,
-          1799,
-          373,
-          1823
+          478,
+          2014,
+          550,
+          2092
         ],
         "art": "/cast/B4.webp"
       },
@@ -931,12 +931,12 @@
         "id": "B5",
         "category": "bonus",
         "name": "Baba's AirPods",
-        "hint": "bottom right corner, open paving near the bottom edge, well away from B2 (upper left)",
+        "hint": "bottom right corner, bush foliage",
         "box": [
-          3272,
-          2048,
-          3299,
-          2077
+          3646,
+          1978,
+          3796,
+          2156
         ],
         "art": "/cast/B5.webp"
       },
@@ -944,12 +944,12 @@
         "id": "B6a",
         "category": "bonus",
         "name": "Pizza slice 1",
-        "hint": "upper center, paving below the monorail",
+        "hint": "bottom left, on the low stone wall",
         "box": [
-          2136,
-          620,
-          2166,
-          658
+          320,
+          1992,
+          430,
+          2092
         ],
         "art": "/cast/B6.webp"
       },
@@ -957,12 +957,12 @@
         "id": "B6b",
         "category": "bonus",
         "name": "Pizza slice 2",
-        "hint": "lower left, dock near the torii gate",
+        "hint": "bottom center-right, paving",
         "box": [
-          546,
-          1740,
-          576,
-          1778
+          2278,
+          1964,
+          2392,
+          2058
         ],
         "art": "/cast/B6.webp"
       },
@@ -970,12 +970,12 @@
         "id": "B6c",
         "category": "bonus",
         "name": "Pizza slice 3",
-        "hint": "mid right, paving below the France pavilion / Eiffel Tower area, far from every family member",
+        "hint": "bottom center-right, on the bushes",
         "box": [
-          3004,
-          1122,
-          3052,
-          1156
+          2596,
+          2022,
+          2764,
+          2140
         ],
         "art": "/cast/B6.webp"
       }

@@ -1,0 +1,398 @@
+{
+ "spread": "04-epcot",
+ "version": "unified-4k-v4",
+ "dimensions": {
+  "width": 3840,
+  "height": 2160
+ },
+ "target_count": 16,
+ "image": "spread_04_epcot_unified_4k_v4.png",
+ "verified": false,
+ "note": "v4: rebuilt from scratch on a single seamless base (base_e, upscaled to 3840x2160; no 9-quadrant stitching). Family F1-F8 and bonus items B1-B6c placed as soft feather-blended local patches. Boxes estimated by Grok from change regions; NOT verified. Pending review.",
+ "targets": [
+  {
+   "id": "F1",
+   "category": "family",
+   "name": "Baba (gray hair & neat gray beard, black starburst tee, blue cargo shorts, white socks, rust sneakers, biting twisted soft pretzel; side view)",
+   "box": [
+    1852,
+    1842,
+    1940,
+    2048
+   ],
+   "zone": "lower center, paving",
+   "center": [
+    1896,
+    1945
+   ],
+   "size": [
+    88,
+    206
+   ],
+   "norm_center": [
+    0.4938,
+    0.9005
+   ]
+  },
+  {
+   "id": "F2",
+   "category": "family",
+   "name": "Mimi / Lori (short brown hair/topper, gray zip cardigan, white pants, checking folded trip itinerary map; side view)",
+   "box": [
+    2102,
+    1848,
+    2192,
+    1994
+   ],
+   "zone": "lower center",
+   "center": [
+    2147,
+    1921
+   ],
+   "size": [
+    90,
+    146
+   ],
+   "norm_center": [
+    0.5591,
+    0.8894
+   ]
+  },
+  {
+   "id": "F3",
+   "category": "family",
+   "name": "Jeff (bald, neat beard, royal-blue Buffalo Bills shirt; 3/4 side view)",
+   "box": [
+    2998,
+    1422,
+    3084,
+    1566
+   ],
+   "zone": "mid right, promenade",
+   "center": [
+    3041,
+    1494
+   ],
+   "size": [
+    86,
+    144
+   ],
+   "norm_center": [
+    0.7919,
+    0.6917
+   ]
+  },
+  {
+   "id": "F4",
+   "category": "family",
+   "name": "Meagan (wavy brown hair, glasses, blue tee, rolled jeans, blue sneakers; seated on bench building a tiny LEGO set; side view)",
+   "box": [
+    852,
+    1926,
+    1010,
+    2148
+   ],
+   "zone": "bottom left, bench",
+   "center": [
+    931,
+    2037
+   ],
+   "size": [
+    158,
+    222
+   ],
+   "norm_center": [
+    0.2424,
+    0.9431
+   ]
+  },
+  {
+   "id": "F5",
+   "category": "family",
+   "name": "Hannah (big curly hair, pink tee, denim shorts, dancing; front-angled)",
+   "box": [
+    3224,
+    1796,
+    3296,
+    1944
+   ],
+   "zone": "lower right, paving",
+   "center": [
+    3260,
+    1870
+   ],
+   "size": [
+    72,
+    148
+   ],
+   "norm_center": [
+    0.849,
+    0.8657
+   ]
+  },
+  {
+   "id": "F6",
+   "category": "family",
+   "name": "Alex (blue Mickey-ear hat, white castle tee, pointing white star-tipped wand; child)",
+   "box": [
+    596,
+    1214,
+    694,
+    1352
+   ],
+   "zone": "mid left, paving",
+   "center": [
+    645,
+    1283
+   ],
+   "size": [
+    98,
+    138
+   ],
+   "norm_center": [
+    0.168,
+    0.594
+   ]
+  },
+  {
+   "id": "F7",
+   "category": "family",
+   "name": "Joey & Pretzel (Joey: blue cap, glasses, beard, blue plaid shirt; Pretzel: curly reddish-brown goldendoodle, single red leash) on wooden bridge with railings on both sides",
+   "box": [
+    1862,
+    782,
+    1962,
+    892
+   ],
+   "zone": "center, footbridge over the lagoon",
+   "center": [
+    1912,
+    837
+   ],
+   "size": [
+    100,
+    110
+   ],
+   "norm_center": [
+    0.4979,
+    0.3875
+   ]
+  },
+  {
+   "id": "F8",
+   "category": "family",
+   "name": "Jon (olive tee, jeans, no sunglasses; carrying two tropical drinks; 3/4 view)",
+   "box": [
+    3078,
+    1898,
+    3166,
+    2068
+   ],
+   "zone": "lower right",
+   "center": [
+    3122,
+    1983
+   ],
+   "size": [
+    88,
+    170
+   ],
+   "norm_center": [
+    0.813,
+    0.9181
+   ]
+  },
+  {
+   "id": "B1",
+   "category": "bonus_item",
+   "name": "Pretzel's bitten pink-frosted donut toy",
+   "box": [
+    1556,
+    196,
+    1712,
+    358
+   ],
+   "zone": "upper center, tree foliage",
+   "center": [
+    1634,
+    277
+   ],
+   "size": [
+    156,
+    162
+   ],
+   "norm_center": [
+    0.4255,
+    0.1282
+   ]
+  },
+  {
+   "id": "B2",
+   "category": "bonus_item",
+   "name": "Alex's white star-tipped magic wand (white shaft, banded handle, star tip, no glow)",
+   "box": [
+    690,
+    2094,
+    752,
+    2160
+   ],
+   "zone": "bottom left, paving near the bottom edge",
+   "center": [
+    721,
+    2127
+   ],
+   "size": [
+    62,
+    66
+   ],
+   "norm_center": [
+    0.1878,
+    0.9847
+   ]
+  },
+  {
+   "id": "B3",
+   "category": "bonus_item",
+   "name": "Hannah's black dance shoes + pink makeup compact",
+   "box": [
+    2778,
+    2072,
+    2890,
+    2160
+   ],
+   "zone": "bottom right, paving",
+   "center": [
+    2834,
+    2116
+   ],
+   "size": [
+    112,
+    88
+   ],
+   "norm_center": [
+    0.738,
+    0.9796
+   ]
+  },
+  {
+   "id": "B4",
+   "category": "bonus_item",
+   "name": "Mimi's mini table vacuum on the stone dock",
+   "box": [
+    478,
+    2014,
+    550,
+    2092
+   ],
+   "zone": "bottom left, low wall / paving by the benches",
+   "center": [
+    514,
+    2053
+   ],
+   "size": [
+    72,
+    78
+   ],
+   "norm_center": [
+    0.1339,
+    0.9505
+   ]
+  },
+  {
+   "id": "B5",
+   "category": "bonus_item",
+   "name": "Baba's white AirPods case",
+   "box": [
+    3646,
+    1978,
+    3796,
+    2156
+   ],
+   "zone": "bottom right corner, bush foliage",
+   "center": [
+    3721,
+    2067
+   ],
+   "size": [
+    150,
+    178
+   ],
+   "norm_center": [
+    0.969,
+    0.9569
+   ]
+  },
+  {
+   "id": "B6a",
+   "category": "bonus_item",
+   "name": "Pepperoni pizza slice #1",
+   "box": [
+    320,
+    1992,
+    430,
+    2092
+   ],
+   "zone": "bottom left, on the low stone wall",
+   "center": [
+    375,
+    2042
+   ],
+   "size": [
+    110,
+    100
+   ],
+   "norm_center": [
+    0.0977,
+    0.9454
+   ]
+  },
+  {
+   "id": "B6b",
+   "category": "bonus_item",
+   "name": "Pepperoni pizza slice #2 on the wooden dock",
+   "box": [
+    2278,
+    1964,
+    2392,
+    2058
+   ],
+   "zone": "bottom center-right, paving",
+   "center": [
+    2335,
+    2011
+   ],
+   "size": [
+    114,
+    94
+   ],
+   "norm_center": [
+    0.6081,
+    0.931
+   ]
+  },
+  {
+   "id": "B6c",
+   "category": "bonus_item",
+   "name": "Pepperoni pizza slice #3",
+   "box": [
+    2596,
+    2022,
+    2764,
+    2140
+   ],
+   "zone": "bottom center-right, on the bushes",
+   "center": [
+    2680,
+    2081
+   ],
+   "size": [
+    168,
+    118
+   ],
+   "norm_center": [
+    0.6979,
+    0.9634
+   ]
+  }
+ ]
+}

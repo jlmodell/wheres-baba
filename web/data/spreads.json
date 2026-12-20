@@ -7,23 +7,23 @@
     "slug": "magic-kingdom",
     "title": "Magic Kingdom",
     "order": 1,
-    "status": "draft",
+    "status": "final",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/magic-kingdom/full-b1g52yo.webp",
-    "mid": "/spreads/magic-kingdom/mid-b1g52yo.webp",
-    "thumb": "/spreads/magic-kingdom/thumb-b1g52yo.webp",
+    "full": "/spreads/magic-kingdom/full-k7hl2yo.webp",
+    "mid": "/spreads/magic-kingdom/mid-k7hl2yo.webp",
+    "thumb": "/spreads/magic-kingdom/thumb-k7hl2yo.webp",
     "targets": [
       {
         "id": "F1",
         "category": "family",
         "name": "Baba",
-        "hint": "Main Street USA (lower-center)",
+        "hint": null,
         "box": [
-          2280,
-          1882,
-          2348,
-          2046
+          1020,
+          1665,
+          1080,
+          1836
         ],
         "art": "/cast/F1.webp"
       },
@@ -31,12 +31,12 @@
         "id": "F2",
         "category": "family",
         "name": "Mimi",
-        "hint": "Hub west rim",
+        "hint": null,
         "box": [
-          1546,
-          1162,
-          1612,
-          1298
+          914,
+          822,
+          950,
+          938
         ],
         "art": "/cast/F2.webp"
       },
@@ -44,12 +44,12 @@
         "id": "F3",
         "category": "family",
         "name": "Jeff",
-        "hint": "Gaston's Tavern courtyard",
+        "hint": null,
         "box": [
-          2740,
-          962,
-          2804,
-          1072
+          2076,
+          1173,
+          2125,
+          1320
         ],
         "art": "/cast/F3.webp"
       },
@@ -57,12 +57,12 @@
         "id": "F4",
         "category": "family",
         "name": "Meagan",
-        "hint": "Hub east bench",
+        "hint": null,
         "box": [
-          2033,
-          1184,
-          2082,
-          1257
+          2695,
+          796,
+          2735,
+          900
         ],
         "art": "/cast/F4.webp"
       },
@@ -70,12 +70,12 @@
         "id": "F5",
         "category": "family",
         "name": "Hannah",
-        "hint": "Lower Main Street plaza",
+        "hint": null,
         "box": [
-          3378,
-          1842,
-          3464,
-          2012
+          1938,
+          423,
+          1962,
+          504
         ],
         "art": "/cast/F5.webp"
       },
@@ -83,12 +83,12 @@
         "id": "F6",
         "category": "family",
         "name": "Alex",
-        "hint": "Villains Land / Fantasyland path",
+        "hint": null,
         "box": [
-          1152,
-          766,
-          1262,
-          894
+          3135,
+          1766,
+          3181,
+          1906
         ],
         "art": "/cast/F6.webp"
       },
@@ -96,12 +96,12 @@
         "id": "F7",
         "category": "family",
         "name": "Joey & Pretzel",
-        "hint": "Adventureland wooden footbridge",
+        "hint": null,
         "box": [
-          1024,
-          1862,
-          1232,
-          2042
+          1367,
+          1660,
+          1568,
+          1844
         ],
         "art": "/cast/F7.webp"
       },
@@ -109,12 +109,12 @@
         "id": "F8",
         "category": "family",
         "name": "Jon",
-        "hint": "Adventureland Dole Whip stand",
+        "hint": null,
         "box": [
-          272,
-          1836,
-          344,
-          1974
+          1678,
+          1387,
+          1730,
+          1546
         ],
         "art": "/cast/F8.webp"
       },
@@ -122,12 +122,12 @@
         "id": "B1",
         "category": "bonus",
         "name": "Pretzel's pink donut",
-        "hint": "Hub central fountain",
+        "hint": null,
         "box": [
-          1898,
-          1082,
-          1976,
-          1138
+          768,
+          1687,
+          804,
+          1725
         ],
         "art": "/cast/B1.webp"
       },
@@ -135,12 +135,12 @@
         "id": "B2",
         "category": "bonus",
         "name": "Alex's magic wand",
-        "hint": "Castle moat bridge parapet",
+        "hint": null,
         "box": [
-          2002,
-          752,
-          2076,
-          792
+          3638,
+          1924,
+          3653,
+          1980
         ],
         "art": "/cast/B2.webp"
       },
@@ -148,12 +148,12 @@
         "id": "B3",
         "category": "bonus",
         "name": "Dance shoes & compact",
-        "hint": "Main Street east curb",
+        "hint": null,
         "box": [
-          3584,
-          1762,
-          3638,
-          1804
+          1394,
+          599,
+          1427,
+          620
         ],
         "art": "/cast/B3.webp"
       },
@@ -161,12 +161,12 @@
         "id": "B4",
         "category": "bonus",
         "name": "Mimi's mini vacuum",
-        "hint": "Gaston's Tavern outdoor table",
+        "hint": null,
         "box": [
-          2904,
-          962,
-          2964,
-          1004
+          2540,
+          654,
+          2561,
+          678
         ],
         "art": "/cast/B4.webp"
       },
@@ -174,12 +174,12 @@
         "id": "B5",
         "category": "bonus",
         "name": "Baba's AirPods",
-        "hint": "Frontierland wooden dock",
+        "hint": null,
         "box": [
-          706,
-          1656,
-          754,
-          1708
+          2249,
+          1404,
+          2271,
+          1430
         ],
         "art": "/cast/B5.webp"
       },
@@ -187,12 +187,12 @@
         "id": "B6a",
         "category": "bonus",
         "name": "Pizza slice 1",
-        "hint": "Main Street / Emporium sidewalk",
+        "hint": null,
         "box": [
-          1918,
-          1636,
-          1976,
-          1674
+          1113,
+          1127,
+          1136,
+          1160
         ],
         "art": "/cast/B6.webp"
       },
@@ -200,12 +200,12 @@
         "id": "B6b",
         "category": "bonus",
         "name": "Pizza slice 2",
-        "hint": "Frontierland rocky bank",
+        "hint": null,
         "box": [
-          874,
-          1768,
-          926,
-          1816
+          2945,
+          871,
+          2965,
+          900
         ],
         "art": "/cast/B6.webp"
       },
@@ -213,53 +213,14 @@
         "id": "B6c",
         "category": "bonus",
         "name": "Pizza slice 3",
-        "hint": "Tomorrowland elevated walkway",
+        "hint": null,
         "box": [
-          3518,
-          608,
-          3576,
-          656
+          2691,
+          1793,
+          2721,
+          1836
         ],
         "art": "/cast/B6.webp"
-      },
-      {
-        "id": "E1",
-        "category": "easter_egg",
-        "name": "Head in a jar",
-        "hint": "Tomorrowland rooftop glass kiosk",
-        "box": [
-          3304,
-          904,
-          3446,
-          1062
-        ],
-        "art": null
-      },
-      {
-        "id": "E2",
-        "category": "easter_egg",
-        "name": "Dapper Dans",
-        "hint": "Main Street by balloon bunch",
-        "box": [
-          3068,
-          1336,
-          3246,
-          1480
-        ],
-        "art": null
-      },
-      {
-        "id": "E3",
-        "category": "easter_egg",
-        "name": "Trash-can drummers",
-        "hint": "Lower Main Street plaza",
-        "box": [
-          3208,
-          1796,
-          3368,
-          1972
-        ],
-        "art": null
       }
     ]
   },

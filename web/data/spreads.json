@@ -6,9 +6,9 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/magic-kingdom/full-6lkf2yo.webp",
-    "mid": "/spreads/magic-kingdom/mid-6lkf2yo.webp",
-    "thumb": "/spreads/magic-kingdom/thumb-6lkf2yo.webp",
+    "full": "/spreads/magic-kingdom/full-66vu2yo.webp",
+    "mid": "/spreads/magic-kingdom/mid-66vu2yo.webp",
+    "thumb": "/spreads/magic-kingdom/thumb-66vu2yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -55,10 +55,10 @@
         "name": "Meagan",
         "hint": "Hub east bench",
         "box": [
-          2022,
-          1148,
-          2092,
-          1238
+          2018,
+          1150,
+          2096,
+          1258
         ],
         "art": "/cast/F4.webp"
       },
@@ -96,7 +96,7 @@
         "box": [
           1024,
           1862,
-          1228,
+          1232,
           2042
         ],
         "art": "/cast/F7.webp"

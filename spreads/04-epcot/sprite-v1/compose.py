@@ -106,7 +106,7 @@ for n,(x,y),r in [('float_pink_flamingo',(2250,1180),0.55),('float_yellow_rubber
     else: x,y=snap(x,y)
     put(n,load(KIT+f'sprites/props/{n}.png'),x,y,r,kind='item' if 'float' in n else 'special'); occupied.append((x,y,60))
 # ---------- crowd ----------
-crowd=[(os.path.basename(f)[:-4],load(f)) for f in sorted(glob.glob(KIT+'sprites/crowd/*.png'))]
+crowd=[(os.path.basename(f)[:-4],load(f)) for f in sorted(glob.glob(KIT+'sprites/crowd/*.png')) if 'seated_sideways' not in f]  # seat-less sitter held back until seat sprites arrive
 crowd=crowd+[c for c in crowd if c[0].startswith('dyn_') and not any(k in c[0] for k in ('tumbling','yoga','climbing','jogging'))]
 def cput(name,im,x,y):
     shift=rng.choice([0,0,18,35,60,85,110,140,160]); skin=rng.choice([0,0,0,1,2,3])

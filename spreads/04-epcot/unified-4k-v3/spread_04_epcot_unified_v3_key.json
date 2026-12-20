@@ -1,0 +1,398 @@
+{
+ "spread": "04-epcot",
+ "version": "unified-4k-v3",
+ "dimensions": {
+  "width": 3840,
+  "height": 2160
+ },
+ "target_count": 16,
+ "image": "spread_04_epcot_unified_4k_v3.png",
+ "verified": false,
+ "note": "v3: all 16 keyed targets (8 family entries covering the 9 family members, plus 8 bonus items). No Easter eggs are defined for EPCOT. Boxes placed by Grok from ruled native crops; NOT verified. Pending Claude review.",
+ "targets": [
+  {
+   "id": "F1",
+   "category": "family",
+   "name": "Baba (gray hair & neat gray beard, black starburst tee, blue cargo shorts, white socks, rust sneakers, biting twisted soft pretzel; side view)",
+   "box": [
+    1686,
+    1622,
+    1742,
+    1738
+   ],
+   "zone": "lower center, paving below the clock tower / UK area",
+   "center": [
+    1714,
+    1680
+   ],
+   "size": [
+    56,
+    116
+   ],
+   "norm_center": [
+    0.4464,
+    0.7778
+   ]
+  },
+  {
+   "id": "F2",
+   "category": "family",
+   "name": "Mimi / Lori (short brown hair/topper, gray zip cardigan, white pants, checking folded trip itinerary map; side view)",
+   "box": [
+    1982,
+    1806,
+    2040,
+    1950
+   ],
+   "zone": "lower center, beside the clock tower building",
+   "center": [
+    2011,
+    1878
+   ],
+   "size": [
+    58,
+    144
+   ],
+   "norm_center": [
+    0.5237,
+    0.8694
+   ]
+  },
+  {
+   "id": "F3",
+   "category": "family",
+   "name": "Jeff (bald, neat beard, royal-blue Buffalo Bills shirt; 3/4 side view)",
+   "box": [
+    2714,
+    1016,
+    2761,
+    1118
+   ],
+   "zone": "mid right, promenade left of the France/UK area",
+   "center": [
+    2737,
+    1067
+   ],
+   "size": [
+    47,
+    102
+   ],
+   "norm_center": [
+    0.7128,
+    0.494
+   ]
+  },
+  {
+   "id": "F4",
+   "category": "family",
+   "name": "Meagan (wavy brown hair, glasses, blue tee, rolled jeans, blue sneakers; seated on bench building a tiny LEGO set; side view)",
+   "box": [
+    1496,
+    1888,
+    1562,
+    1992
+   ],
+   "zone": "bottom center-left, bench by the building and bushes (redrawn larger at local scale in v3)",
+   "center": [
+    1529,
+    1940
+   ],
+   "size": [
+    66,
+    104
+   ],
+   "norm_center": [
+    0.3982,
+    0.8981
+   ]
+  },
+  {
+   "id": "F5",
+   "category": "family",
+   "name": "Hannah (big curly hair, pink tee, denim shorts, dancing; front-angled)",
+   "box": [
+    2654,
+    1814,
+    2730,
+    1968
+   ],
+   "zone": "lower right, paving near the UK buildings",
+   "center": [
+    2692,
+    1891
+   ],
+   "size": [
+    76,
+    154
+   ],
+   "norm_center": [
+    0.701,
+    0.8755
+   ]
+  },
+  {
+   "id": "F6",
+   "category": "family",
+   "name": "Alex (blue Mickey-ear hat, white castle tee, pointing white star-tipped wand; child)",
+   "box": [
+    536,
+    1234,
+    606,
+    1350
+   ],
+   "zone": "mid left, paving below the pagoda",
+   "center": [
+    571,
+    1292
+   ],
+   "size": [
+    70,
+    116
+   ],
+   "norm_center": [
+    0.1487,
+    0.5981
+   ]
+  },
+  {
+   "id": "F7",
+   "category": "family",
+   "name": "Joey & Pretzel (Joey: blue cap, glasses, beard, blue plaid shirt; Pretzel: curly reddish-brown goldendoodle, single red leash) on wooden bridge with railings on both sides",
+   "box": [
+    1448,
+    1094,
+    1628,
+    1232
+   ],
+   "zone": "center, wooden footbridge over the lagoon inlet",
+   "center": [
+    1538,
+    1163
+   ],
+   "size": [
+    180,
+    138
+   ],
+   "norm_center": [
+    0.4005,
+    0.5384
+   ]
+  },
+  {
+   "id": "F8",
+   "category": "family",
+   "name": "Jon (olive tee, jeans, no sunglasses; carrying two tropical drinks; 3/4 view)",
+   "box": [
+    3222,
+    1756,
+    3274,
+    1894
+   ],
+   "zone": "lower right, near the totem pole",
+   "center": [
+    3248,
+    1825
+   ],
+   "size": [
+    52,
+    138
+   ],
+   "norm_center": [
+    0.8458,
+    0.8449
+   ]
+  },
+  {
+   "id": "B1",
+   "category": "bonus_item",
+   "name": "Pretzel's bitten pink-frosted donut toy",
+   "box": [
+    2274,
+    392,
+    2324,
+    444
+   ],
+   "zone": "upper center-right, bushes beside the walkway",
+   "center": [
+    2299,
+    418
+   ],
+   "size": [
+    50,
+    52
+   ],
+   "norm_center": [
+    0.5987,
+    0.1935
+   ]
+  },
+  {
+   "id": "B2",
+   "category": "bonus_item",
+   "name": "Alex's white star-tipped magic wand (white shaft, banded handle, star tip, no glow)",
+   "box": [
+    701,
+    1093,
+    744,
+    1120
+   ],
+   "zone": "upper left, paving between the Norway stave church and the crowd",
+   "center": [
+    722,
+    1106
+   ],
+   "size": [
+    43,
+    27
+   ],
+   "norm_center": [
+    0.188,
+    0.512
+   ]
+  },
+  {
+   "id": "B3",
+   "category": "bonus_item",
+   "name": "Hannah's black dance shoes + pink makeup compact",
+   "box": [
+    2849,
+    2015,
+    2896,
+    2049
+   ],
+   "zone": "bottom right, dry paving left of the UK/France area",
+   "center": [
+    2872,
+    2032
+   ],
+   "size": [
+    47,
+    34
+   ],
+   "norm_center": [
+    0.7479,
+    0.9407
+   ]
+  },
+  {
+   "id": "B4",
+   "category": "bonus_item",
+   "name": "Mimi's mini table vacuum on the stone dock",
+   "box": [
+    325,
+    1799,
+    373,
+    1823
+   ],
+   "zone": "lower left, dock by the pagoda water",
+   "center": [
+    349,
+    1811
+   ],
+   "size": [
+    48,
+    24
+   ],
+   "norm_center": [
+    0.0909,
+    0.8384
+   ]
+  },
+  {
+   "id": "B5",
+   "category": "bonus_item",
+   "name": "Baba's white AirPods case",
+   "box": [
+    3272,
+    2048,
+    3299,
+    2077
+   ],
+   "zone": "bottom right corner, open paving near the bottom edge, well away from B2 (upper left)",
+   "center": [
+    3285,
+    2062
+   ],
+   "size": [
+    27,
+    29
+   ],
+   "norm_center": [
+    0.8555,
+    0.9546
+   ]
+  },
+  {
+   "id": "B6a",
+   "category": "bonus_item",
+   "name": "Pepperoni pizza slice #1",
+   "box": [
+    2136,
+    620,
+    2166,
+    658
+   ],
+   "zone": "upper center, paving below the monorail",
+   "center": [
+    2151,
+    639
+   ],
+   "size": [
+    30,
+    38
+   ],
+   "norm_center": [
+    0.5602,
+    0.2958
+   ]
+  },
+  {
+   "id": "B6b",
+   "category": "bonus_item",
+   "name": "Pepperoni pizza slice #2 on the wooden dock",
+   "box": [
+    546,
+    1740,
+    576,
+    1778
+   ],
+   "zone": "lower left, dock near the torii gate",
+   "center": [
+    561,
+    1759
+   ],
+   "size": [
+    30,
+    38
+   ],
+   "norm_center": [
+    0.1461,
+    0.8144
+   ]
+  },
+  {
+   "id": "B6c",
+   "category": "bonus_item",
+   "name": "Pepperoni pizza slice #3",
+   "box": [
+    3004,
+    1122,
+    3052,
+    1156
+   ],
+   "zone": "mid right, paving below the France pavilion / Eiffel Tower area, far from every family member",
+   "center": [
+    3028,
+    1139
+   ],
+   "size": [
+    48,
+    34
+   ],
+   "norm_center": [
+    0.7885,
+    0.5273
+   ]
+  }
+ ]
+}

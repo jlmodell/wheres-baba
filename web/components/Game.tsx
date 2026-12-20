@@ -168,6 +168,21 @@ export default function Game({ spread }: { spread: Spread }) {
     const img = new Image();
     img.onload = () => setHires(true);
     img.src = spread.full;
+    // If the page is older than the latest deploy, its image file no longer exists. Reload once to pick up the new scene.
+    const probe = new Image();
+    probe.onerror = () => {
+      try {
+        const k = `wb-reload-${spread.slug}`;
+        const last = Number(sessionStorage.getItem(k) || 0);
+        if (Date.now() - last > 30000) {
+          sessionStorage.setItem(k, String(Date.now()));
+          window.location.reload();
+        }
+      } catch {
+        window.location.reload();
+      }
+    };
+    probe.src = spread.mid;
   }, [spread, targets]);
 
   useEffect(() => {

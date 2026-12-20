@@ -6,7 +6,9 @@ A phone-first seek-and-find built on the spread images in this repo. Next.js (Ap
 
 1. In Vercel, **Add New → Project** and import `jlmodell/wheres-baba`.
 2. Set **Root Directory** to `web`. Framework preset: Next.js. No environment variables.
-3. Deploy. Every push to `main` redeploys.
+3. Deploy. After that, every push to `main` that changes `web/` redeploys.
+
+If the first deploy shows a 404, the Root Directory was not set when it built: set it, save, and redeploy (or push any change under `web/`).
 
 ## Run locally
 

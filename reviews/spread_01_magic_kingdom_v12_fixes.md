@@ -71,3 +71,15 @@ changed inside mask: 61% of masked area
   09_shop_right_of_emporium: 73% repainted
   10_hub_to_tavern_path: 54% repainted
 ```
+
+## Touch-up: Gaston / Jeff (F3) scene
+
+Jeff circled a smudged girl in a purple/pink shirt walking right in front of Gaston, just right of Jeff (F3, bald, royal-blue Bills shirt, taking a photo); her head merged into Gaston's hand/egg.
+
+- One image-edit pass on a tight 152x204 crop (x 2806-2958, y 930-1134). The girl was removed and replaced with cobblestone paving, and Gaston was redrawn standing cleanly with his full lower body: red tunic, dark pants, brown boots, holding his eggs, with a clear face.
+- Only a feathered mask around the girl and Gaston was pasted back (changed area x 2806-2864, y 970-1076, 5,716 px, about 6 px feather). Jeff (F3) has 0 changed pixels, and so do all the other 18 key targets. Gaston is not a key target (E1-E3 are elsewhere).
+- Preview regenerated at half size. Web images resynced to `*-b1fj2yo.webp`.
+
+![Jeff and Gaston after fix](unified-4k-v12/gaston_jeff_fix_native.png)
+
+Family-scene audit (F1-F8), visual only, nothing else edited: F8 Jon (Dole Whip stand) has a glaring oddity right beside him. Just left of Jon there is a small pale grey/white figure with no clear face, next to the girl in the red vest. F1, F2, F4, F5, F6 and F7 look clean around the family member. F3 is fixed as above.

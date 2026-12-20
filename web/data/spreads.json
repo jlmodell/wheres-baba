@@ -6,9 +6,9 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/magic-kingdom/full-833f2yo.webp",
-    "mid": "/spreads/magic-kingdom/mid-833f2yo.webp",
-    "thumb": "/spreads/magic-kingdom/thumb-833f2yo.webp",
+    "full": "/spreads/magic-kingdom/full-6gaj2yo.webp",
+    "mid": "/spreads/magic-kingdom/mid-6gaj2yo.webp",
+    "thumb": "/spreads/magic-kingdom/thumb-6gaj2yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -16,10 +16,10 @@
         "name": "Baba",
         "hint": "Main Street USA (lower-center)",
         "box": [
-          2208,
-          1812,
-          2292,
-          1934
+          2270,
+          1874,
+          2340,
+          2018
         ],
         "art": "/cast/F1.webp"
       },
@@ -42,10 +42,10 @@
         "name": "Jeff",
         "hint": "Gaston's Tavern courtyard",
         "box": [
-          2756,
+          2740,
           962,
-          2816,
-          1098
+          2804,
+          1072
         ],
         "art": "/cast/F3.webp"
       },

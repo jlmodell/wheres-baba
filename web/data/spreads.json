@@ -889,5 +889,227 @@
         "art": "/cast/B6.webp"
       }
     ]
+  },
+  {
+    "poster": null,
+    "slug": "oviedo-on-the-park",
+    "title": "Oviedo on the Park",
+    "order": 7,
+    "status": "final",
+    "width": 3840,
+    "height": 2160,
+    "full": "/spreads/oviedo-on-the-park/full-ktmn2yo.webp",
+    "mid": "/spreads/oviedo-on-the-park/mid-ktmn2yo.webp",
+    "thumb": "/spreads/oviedo-on-the-park/thumb-ktmn2yo.webp",
+    "targets": [
+      {
+        "id": "F1",
+        "category": "family",
+        "name": "Baba",
+        "hint": null,
+        "box": [
+          706,
+          1086,
+          758,
+          1222
+        ],
+        "art": "/cast/F1.webp"
+      },
+      {
+        "id": "F2",
+        "category": "family",
+        "name": "Mimi",
+        "hint": null,
+        "box": [
+          1876,
+          1485,
+          1924,
+          1640
+        ],
+        "art": "/cast/F2.webp"
+      },
+      {
+        "id": "F3",
+        "category": "family",
+        "name": "Jeff",
+        "hint": null,
+        "box": [
+          2848,
+          928,
+          2892,
+          1060
+        ],
+        "art": "/cast/F3.webp"
+      },
+      {
+        "id": "F4",
+        "category": "family",
+        "name": "Meagan",
+        "hint": null,
+        "box": [
+          1531,
+          1468,
+          1590,
+          1620
+        ],
+        "art": "/cast/F4.webp"
+      },
+      {
+        "id": "F5",
+        "category": "family",
+        "name": "Hannah",
+        "hint": null,
+        "box": [
+          2600,
+          1503,
+          2641,
+          1640
+        ],
+        "art": "/cast/F5.webp"
+      },
+      {
+        "id": "F6",
+        "category": "family",
+        "name": "Alex",
+        "hint": null,
+        "box": [
+          2973,
+          1505,
+          3015,
+          1632
+        ],
+        "art": "/cast/F6.webp"
+      },
+      {
+        "id": "F7",
+        "category": "family",
+        "name": "Joey",
+        "hint": null,
+        "box": [
+          1167,
+          1685,
+          1254,
+          1862
+        ],
+        "art": "/cast/F7.webp"
+      },
+      {
+        "id": "F8",
+        "category": "family",
+        "name": "Jon",
+        "hint": null,
+        "box": [
+          1509,
+          1578,
+          1564,
+          1748
+        ],
+        "art": "/cast/F8.webp"
+      },
+      {
+        "id": "B1",
+        "category": "bonus",
+        "name": "Pretzel's pink donut",
+        "hint": null,
+        "box": [
+          503,
+          1663,
+          538,
+          1700
+        ],
+        "art": "/cast/B1.webp"
+      },
+      {
+        "id": "B2",
+        "category": "bonus",
+        "name": "Alex's magic wand",
+        "hint": null,
+        "box": [
+          2342,
+          1637,
+          2355,
+          1688
+        ],
+        "art": "/cast/B2.webp"
+      },
+      {
+        "id": "B3",
+        "category": "bonus",
+        "name": "Dance shoes & compact",
+        "hint": null,
+        "box": [
+          3359,
+          1093,
+          3401,
+          1120
+        ],
+        "art": "/cast/B3.webp"
+      },
+      {
+        "id": "B4",
+        "category": "bonus",
+        "name": "Mimi's mini vacuum",
+        "hint": null,
+        "box": [
+          1063,
+          1023,
+          1089,
+          1052
+        ],
+        "art": "/cast/B4.webp"
+      },
+      {
+        "id": "B5",
+        "category": "bonus",
+        "name": "Baba's AirPods",
+        "hint": null,
+        "box": [
+          2109,
+          1533,
+          2132,
+          1560
+        ],
+        "art": "/cast/B5.webp"
+      },
+      {
+        "id": "B6a",
+        "category": "bonus",
+        "name": "Pizza slice 1",
+        "hint": null,
+        "box": [
+          1561,
+          816,
+          1580,
+          844
+        ],
+        "art": "/cast/B6.webp"
+      },
+      {
+        "id": "B6b",
+        "category": "bonus",
+        "name": "Pizza slice 2",
+        "hint": null,
+        "box": [
+          2932,
+          1636,
+          2960,
+          1676
+        ],
+        "art": "/cast/B6.webp"
+      },
+      {
+        "id": "B6c",
+        "category": "bonus",
+        "name": "Pizza slice 3",
+        "hint": null,
+        "box": [
+          1944,
+          1994,
+          1976,
+          2040
+        ],
+        "art": "/cast/B6.webp"
+      }
+    ]
   }
 ]

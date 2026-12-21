@@ -11,7 +11,7 @@
   "categories": {
     "bonus": 6,
     "crossover": 38,
-    "crowd": 29,
+    "crowd": 93,
     "family": 9,
     "whimsical": 30,
     "heads": 25,
@@ -2239,6 +2239,903 @@
       ],
       "mirrorable": true,
       "notes": "Standalone seat. seat_anchor [x, y] is where a sitter's hips/seat land, in sprite pixels. layer 'behind' = draw the seat before (behind) the sitter. Scale the seat and sitter by the same depth factor, then translate the sitter so its seat_anchor lands on the seat's seat_anchor. Silly seat. Drawn 3/4 side; mirror for the opposite direction."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_01_dad_carrying_sleeping_toddler_3q.png",
+      "category": "crowd",
+      "width": 126,
+      "height": 251,
+      "height_class": "adult",
+      "height_ratio": 1.05,
+      "foot_anchor": [
+        62,
+        248
+      ],
+      "pose": "dad carrying sleeping toddler 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_02_mom_sage_dress_pushing_stroller_side.png",
+      "category": "crowd",
+      "width": 207,
+      "height": 244,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        98,
+        241
+      ],
+      "pose": "mom sage dress pushing stroller side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_03_dad_denim_adjusting_kid_cap_crouch_side.png",
+      "category": "crowd",
+      "width": 180,
+      "height": 187,
+      "height_class": "adult",
+      "height_ratio": 0.78,
+      "foot_anchor": [
+        78,
+        184
+      ],
+      "pose": "dad denim adjusting kid cap crouch side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera. Crouching pose: height_ratio is the crouched height."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_04_dad_navy_tee_mickey_ice_cream_bars_walk_3q.png",
+      "category": "crowd",
+      "width": 121,
+      "height": 249,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        58,
+        246
+      ],
+      "pose": "dad navy tee mickey ice cream bars walk 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_05_mom_striped_shirt_diaper_backpack_back.png",
+      "category": "crowd",
+      "width": 101,
+      "height": 243,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        49,
+        240
+      ],
+      "pose": "mom striped shirt diaper backpack back",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_06_grandpa_plaid_suspenders_camera_side.png",
+      "category": "crowd",
+      "width": 123,
+      "height": 241,
+      "height_class": "adult",
+      "height_ratio": 0.97,
+      "foot_anchor": [
+        64,
+        238
+      ],
+      "pose": "grandpa plaid suspenders camera side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_07_grandma_cream_blouse_lemonade_3q.png",
+      "category": "crowd",
+      "width": 102,
+      "height": 240,
+      "height_class": "adult",
+      "height_ratio": 0.95,
+      "foot_anchor": [
+        49,
+        237
+      ],
+      "pose": "grandma cream blouse lemonade 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_08_dad_mustard_tee_double_stroller_3q_back.png",
+      "category": "crowd",
+      "width": 192,
+      "height": 246,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        110,
+        243
+      ],
+      "pose": "dad mustard tee double stroller 3q back",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_09_mom_rust_top_holding_toddler_hand_side.png",
+      "category": "crowd",
+      "width": 153,
+      "height": 236,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        78,
+        233
+      ],
+      "pose": "mom rust top holding toddler hand side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_10_uncle_teal_hawaiian_poncho_3q.png",
+      "category": "crowd",
+      "width": 125,
+      "height": 243,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        60,
+        240
+      ],
+      "pose": "uncle teal hawaiian poncho 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_11_aunt_blue_cardigan_shopping_bag_side.png",
+      "category": "crowd",
+      "width": 124,
+      "height": 237,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        61,
+        234
+      ],
+      "pose": "aunt blue cardigan shopping bag side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_12_dad_gray_polo_park_map_glasses_3q.png",
+      "category": "crowd",
+      "width": 121,
+      "height": 243,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        68,
+        240
+      ],
+      "pose": "dad gray polo park map glasses 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_13_mom_yellow_tee_sunscreen_kid_crouch_3q.png",
+      "category": "crowd",
+      "width": 175,
+      "height": 189,
+      "height_class": "adult",
+      "height_ratio": 0.75,
+      "foot_anchor": [
+        83,
+        186
+      ],
+      "pose": "mom yellow tee sunscreen kid crouch 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera. Crouching pose: height_ratio is the crouched height."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_14_couple_safari_shirts_walking_away_back.png",
+      "category": "crowd",
+      "width": 174,
+      "height": 247,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        84,
+        244
+      ],
+      "pose": "couple safari shirts walking away back",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_15_dad_brown_vest_popcorn_bucket_side.png",
+      "category": "crowd",
+      "width": 132,
+      "height": 243,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        65,
+        240
+      ],
+      "pose": "dad brown vest popcorn bucket side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_16_mom_navy_windbreaker_umbrella_3q.png",
+      "category": "crowd",
+      "width": 128,
+      "height": 250,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        64,
+        247
+      ],
+      "pose": "mom navy windbreaker umbrella 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_17_boy_green_striped_pinwheel_skip_side.png",
+      "category": "crowd",
+      "width": 152,
+      "height": 245,
+      "height_class": "child",
+      "height_ratio": 0.68,
+      "foot_anchor": [
+        58,
+        242
+      ],
+      "pose": "boy green striped pinwheel skip side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera. Sprite height includes the raised pinwheel."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_18_girl_red_overalls_sunhat_pointing_up_3q.png",
+      "category": "crowd",
+      "width": 127,
+      "height": 226,
+      "height_class": "child",
+      "height_ratio": 0.7,
+      "foot_anchor": [
+        48,
+        223
+      ],
+      "pose": "girl red overalls sunhat pointing up 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_19_boy_blue_jersey_turkey_leg_3q.png",
+      "category": "crowd",
+      "width": 127,
+      "height": 242,
+      "height_class": "child",
+      "height_ratio": 0.7,
+      "foot_anchor": [
+        53,
+        239
+      ],
+      "pose": "boy blue jersey turkey leg 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_20_girl_yellow_tee_denim_skirt_twirl_side.png",
+      "category": "crowd",
+      "width": 145,
+      "height": 230,
+      "height_class": "child",
+      "height_ratio": 0.68,
+      "foot_anchor": [
+        60,
+        227
+      ],
+      "pose": "girl yellow tee denim skirt twirl side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_21_boy_explorer_hat_binoculars_3q.png",
+      "category": "crowd",
+      "width": 113,
+      "height": 240,
+      "height_class": "child",
+      "height_ratio": 0.64,
+      "foot_anchor": [
+        58,
+        237
+      ],
+      "pose": "boy explorer hat binoculars 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_22_girl_teal_dress_lollipop_walk_side.png",
+      "category": "crowd",
+      "width": 141,
+      "height": 228,
+      "height_class": "child",
+      "height_ratio": 0.64,
+      "foot_anchor": [
+        62,
+        225
+      ],
+      "pose": "girl teal dress lollipop walk side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_23_teen_boy_red_hoodie_scooter_side.png",
+      "category": "crowd",
+      "width": 190,
+      "height": 239,
+      "height_class": "teen",
+      "height_ratio": 0.85,
+      "foot_anchor": [
+        118,
+        236
+      ],
+      "pose": "teen boy red hoodie scooter side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_24_teen_girl_cream_sweater_guidebook_walk_3q.png",
+      "category": "crowd",
+      "width": 129,
+      "height": 247,
+      "height_class": "teen",
+      "height_ratio": 0.85,
+      "foot_anchor": [
+        64,
+        244
+      ],
+      "pose": "teen girl cream sweater guidebook walk 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_25_boy_orange_polo_tying_shoe_crouch_side.png",
+      "category": "crowd",
+      "width": 131,
+      "height": 194,
+      "height_class": "child",
+      "height_ratio": 0.5,
+      "foot_anchor": [
+        64,
+        191
+      ],
+      "pose": "boy orange polo tying shoe crouch side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera. Crouching pose: height_ratio is the crouched height."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_26_girl_green_tee_pigtails_teddy_bear_3q_back.png",
+      "category": "crowd",
+      "width": 120,
+      "height": 213,
+      "height_class": "child",
+      "height_ratio": 0.68,
+      "foot_anchor": [
+        62,
+        210
+      ],
+      "pose": "girl green tee pigtails teddy bear 3q back",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_27_toddler_balloon_string_waddle_side.png",
+      "category": "crowd",
+      "width": 142,
+      "height": 225,
+      "height_class": "toddler",
+      "height_ratio": 0.52,
+      "foot_anchor": [
+        53,
+        222
+      ],
+      "pose": "toddler balloon string waddle side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera. Sprite height includes the balloon above."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_28_kid_mustard_raincoat_boots_splash_3q.png",
+      "category": "crowd",
+      "width": 176,
+      "height": 211,
+      "height_class": "child",
+      "height_ratio": 0.66,
+      "foot_anchor": [
+        54,
+        208
+      ],
+      "pose": "kid mustard raincoat boots splash 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_29_boy_charcoal_tee_sunglasses_walk_3q.png",
+      "category": "crowd",
+      "width": 131,
+      "height": 241,
+      "height_class": "child",
+      "height_ratio": 0.72,
+      "foot_anchor": [
+        65,
+        238
+      ],
+      "pose": "boy charcoal tee sunglasses walk 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_30_girl_coral_sundress_churro_side.png",
+      "category": "crowd",
+      "width": 132,
+      "height": 235,
+      "height_class": "child",
+      "height_ratio": 0.68,
+      "foot_anchor": [
+        60,
+        232
+      ],
+      "pose": "girl coral sundress churro side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_31_two_kids_racing_side.png",
+      "category": "crowd",
+      "width": 245,
+      "height": 237,
+      "height_class": "child",
+      "height_ratio": 0.7,
+      "foot_anchor": [
+        125,
+        234
+      ],
+      "pose": "two kids racing side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_32_kid_striped_bucket_hat_sitting_popcorn_3q.png",
+      "category": "crowd",
+      "width": 135,
+      "height": 197,
+      "height_class": "child",
+      "height_ratio": 0.5,
+      "foot_anchor": [
+        58,
+        194
+      ],
+      "pose": "kid striped bucket hat sitting popcorn 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera. Seated on the ground: height_ratio is the seated height."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_33_young_man_olive_jacket_backpack_walk_side.png",
+      "category": "crowd",
+      "width": 150,
+      "height": 249,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        73,
+        246
+      ],
+      "pose": "young man olive jacket backpack walk side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_34_young_woman_white_tank_iced_matcha_3q.png",
+      "category": "crowd",
+      "width": 138,
+      "height": 244,
+      "height_class": "adult",
+      "height_ratio": 0.98,
+      "foot_anchor": [
+        64,
+        241
+      ],
+      "pose": "young woman white tank iced matcha 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_35_college_guy_navy_varsity_pin_lanyard_3q.png",
+      "category": "crowd",
+      "width": 131,
+      "height": 252,
+      "height_class": "teen",
+      "height_ratio": 0.95,
+      "foot_anchor": [
+        61,
+        249
+      ],
+      "pose": "college guy navy varsity pin lanyard 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_36_young_woman_rust_jumpsuit_phone_photo_side.png",
+      "category": "crowd",
+      "width": 131,
+      "height": 244,
+      "height_class": "adult",
+      "height_ratio": 0.98,
+      "foot_anchor": [
+        60,
+        241
+      ],
+      "pose": "young woman rust jumpsuit phone photo side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_37_guy_yellow_windbreaker_poster_tube_3q_back.png",
+      "category": "crowd",
+      "width": 138,
+      "height": 247,
+      "height_class": "adult",
+      "height_ratio": 0.98,
+      "foot_anchor": [
+        66,
+        244
+      ],
+      "pose": "guy yellow windbreaker poster tube 3q back",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_38_woman_teal_blouse_phone_laugh_side.png",
+      "category": "crowd",
+      "width": 119,
+      "height": 242,
+      "height_class": "adult",
+      "height_ratio": 0.98,
+      "foot_anchor": [
+        55,
+        239
+      ],
+      "pose": "woman teal blouse phone laugh side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_39_tourist_man_cargo_vest_two_cameras_3q.png",
+      "category": "crowd",
+      "width": 131,
+      "height": 248,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        61,
+        245
+      ],
+      "pose": "tourist man cargo vest two cameras 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_40_tourist_woman_red_cardigan_selfie_stick_3q.png",
+      "category": "crowd",
+      "width": 149,
+      "height": 243,
+      "height_class": "adult",
+      "height_ratio": 0.98,
+      "foot_anchor": [
+        61,
+        240
+      ],
+      "pose": "tourist woman red cardigan selfie stick 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_41_guy_green_flannel_beanie_coffee_walk_side.png",
+      "category": "crowd",
+      "width": 125,
+      "height": 242,
+      "height_class": "adult",
+      "height_ratio": 0.98,
+      "foot_anchor": [
+        62,
+        239
+      ],
+      "pose": "guy green flannel beanie coffee walk side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_42_woman_cream_knit_phone_map_3q_back.png",
+      "category": "crowd",
+      "width": 132,
+      "height": 236,
+      "height_class": "adult",
+      "height_ratio": 0.98,
+      "foot_anchor": [
+        63,
+        233
+      ],
+      "pose": "woman cream knit phone map 3q back",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_43_teen_gray_tee_headphones_walk_side.png",
+      "category": "crowd",
+      "width": 141,
+      "height": 238,
+      "height_class": "teen",
+      "height_ratio": 0.92,
+      "foot_anchor": [
+        69,
+        235
+      ],
+      "pose": "teen gray tee headphones walk side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_44_young_woman_mustard_dress_mickey_ears_3q_back.png",
+      "category": "crowd",
+      "width": 124,
+      "height": 239,
+      "height_class": "teen",
+      "height_ratio": 0.95,
+      "foot_anchor": [
+        56,
+        236
+      ],
+      "pose": "young woman mustard dress mickey ears 3q back",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_45_man_blue_gingham_two_souvenir_mugs_3q.png",
+      "category": "crowd",
+      "width": 141,
+      "height": 252,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        68,
+        249
+      ],
+      "pose": "man blue gingham two souvenir mugs 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_46_woman_brown_leather_jacket_stretch_side.png",
+      "category": "crowd",
+      "width": 127,
+      "height": 256,
+      "height_class": "adult",
+      "height_ratio": 0.98,
+      "foot_anchor": [
+        60,
+        253
+      ],
+      "pose": "woman brown leather jacket stretch side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_47_guy_white_linen_fanning_cap_3q.png",
+      "category": "crowd",
+      "width": 130,
+      "height": 255,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        66,
+        252
+      ],
+      "pose": "guy white linen fanning cap 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_48_woman_striped_rugby_jogging_side.png",
+      "category": "crowd",
+      "width": 157,
+      "height": 249,
+      "height_class": "adult",
+      "height_ratio": 0.98,
+      "foot_anchor": [
+        74,
+        246
+      ],
+      "pose": "woman striped rugby jogging side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_49_churro_vendor_tan_apron_visored_cap_3q.png",
+      "category": "crowd",
+      "width": 123,
+      "height": 232,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        44,
+        229
+      ],
+      "pose": "churro vendor tan apron visored cap 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_50_security_guard_navy_uniform_gesturing_side.png",
+      "category": "crowd",
+      "width": 150,
+      "height": 242,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        92,
+        239
+      ],
+      "pose": "security guard navy uniform gesturing side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_51_gardener_green_overalls_cart_watering_can_side.png",
+      "category": "crowd",
+      "width": 201,
+      "height": 225,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        96,
+        222
+      ],
+      "pose": "gardener green overalls cart watering can side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_52_marching_band_drummer_red_gold_snare_3q.png",
+      "category": "crowd",
+      "width": 137,
+      "height": 249,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        54,
+        246
+      ],
+      "pose": "marching band drummer red gold snare 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_53_street_juggler_striped_vest_three_balls_3q.png",
+      "category": "crowd",
+      "width": 149,
+      "height": 236,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        77,
+        233
+      ],
+      "pose": "street juggler striped vest three balls 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_54_icecream_server_striped_shirt_scoop_side.png",
+      "category": "crowd",
+      "width": 126,
+      "height": 232,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        64,
+        229
+      ],
+      "pose": "icecream server striped shirt scoop side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_55_tour_guide_plaid_vest_pennant_walk_3q.png",
+      "category": "crowd",
+      "width": 158,
+      "height": 232,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        101,
+        229
+      ],
+      "pose": "tour guide plaid vest pennant walk 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_56_senior_man_safari_vest_camp_stool_side.png",
+      "category": "crowd",
+      "width": 141,
+      "height": 222,
+      "height_class": "adult",
+      "height_ratio": 0.78,
+      "foot_anchor": [
+        64,
+        219
+      ],
+      "pose": "senior man safari vest camp stool side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera. Already drawn sitting on its own folding stool. Seated height.",
+      "seated": true
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_57_senior_woman_blue_sunshirt_wheeled_tote_side.png",
+      "category": "crowd",
+      "width": 147,
+      "height": 234,
+      "height_class": "adult",
+      "height_ratio": 0.95,
+      "foot_anchor": [
+        72,
+        231
+      ],
+      "pose": "senior woman blue sunshirt wheeled tote side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_58_chef_hat_apron_pretzel_tray_walk_3q.png",
+      "category": "crowd",
+      "width": 160,
+      "height": 244,
+      "height_class": "adult",
+      "height_ratio": 1.02,
+      "foot_anchor": [
+        66,
+        241
+      ],
+      "pose": "chef hat apron pretzel tray walk 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_59_woman_yellow_floral_pointing_3q_back.png",
+      "category": "crowd",
+      "width": 161,
+      "height": 230,
+      "height_class": "adult",
+      "height_ratio": 0.98,
+      "foot_anchor": [
+        96,
+        227
+      ],
+      "pose": "woman yellow floral pointing 3q back",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_60_jogger_navy_tee_wiping_brow_side.png",
+      "category": "crowd",
+      "width": 161,
+      "height": 247,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        127,
+        244
+      ],
+      "pose": "jogger navy tee wiping brow side",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_61_man_brown_rain_jacket_fedora_pocket_watch_3q.png",
+      "category": "crowd",
+      "width": 122,
+      "height": 246,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        56,
+        243
+      ],
+      "pose": "man brown rain jacket fedora pocket watch 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_62_woman_green_poncho_backpack_drizzle_3q_back.png",
+      "category": "crowd",
+      "width": 159,
+      "height": 233,
+      "height_class": "adult",
+      "height_ratio": 0.98,
+      "foot_anchor": [
+        80,
+        230
+      ],
+      "pose": "woman green poncho backpack drizzle 3q back",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_63_grandpa_red_striped_shirt_laughing_3q.png",
+      "category": "crowd",
+      "width": 110,
+      "height": 238,
+      "height_class": "adult",
+      "height_ratio": 0.95,
+      "foot_anchor": [
+        55,
+        235
+      ],
+      "pose": "grandpa red striped shirt laughing 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera."
+    },
+    {
+      "path": "sprites/crowd/crowd_pack2_64_guest_wheelchair_tan_jacket_waving_map_3q.png",
+      "category": "crowd",
+      "width": 191,
+      "height": 242,
+      "height_class": "adult",
+      "height_ratio": 0.8,
+      "foot_anchor": [
+        112,
+        239
+      ],
+      "pose": "guest wheelchair tan jacket waving map 3q",
+      "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera. Seated in wheelchair; height_ratio is the seated height."
     }
   ],
   "heads_note": "sprites/heads/: 25 mix-and-match heads (neck-up) for swapping onto crowd bodies. neck_anchor gives the bottom-centre of the neck in sprite pixels.",

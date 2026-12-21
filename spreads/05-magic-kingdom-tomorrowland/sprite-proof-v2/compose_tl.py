@@ -263,6 +263,14 @@ print('crowd placed',placed_c,'fails',fails,'unique base used',len(uses),'max re
 print('repeats hist',Counter(uses.values()))
 # Joey (F7) shifted right after crowd placement so the crowd layout (seed 5) stays identical
 F['F7']['x']=588
+# Redrawn fuller-build Joey/Jon sprites: swap in AFTER crowd placement so the
+# seed-5 crowd layout stays identical (placement only sees the original boxes).
+def _swap_sprite(p,path):
+    im=load(path); h=p['im'].shape[0]
+    sc=h/im.shape[0]
+    p['im']=cv2.resize(im,(max(4,int(round(im.shape[1]*sc))),h),interpolation=cv2.INTER_AREA)
+_swap_sprite(F['F7'],EX+'/famS_joey_v2.png')
+_swap_sprite(F['F8'],EX+'/famS_jon_v2.png')
 # ---------- RENDER ----------
 canvas=bg.copy()
 for p in sorted(placed,key=lambda p:p['y']):

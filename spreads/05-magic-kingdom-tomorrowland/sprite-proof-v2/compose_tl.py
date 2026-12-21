@@ -9,7 +9,7 @@ os.makedirs(OUT,exist_ok=True)
 SEED=int(sys.argv[2]) if len(sys.argv)>2 else 7
 rng=random.Random(SEED)
 bg=cv2.imread(BG); H,W=bg.shape[:2]
-walk=cv2.imread(WD+'/walk7.png',0)>0
+walk=cv2.imread(WD+'/'+os.environ.get('WALK','walk18.png'),0)>0
 
 def load(p):
     im=cv2.imread(p,cv2.IMREAD_UNCHANGED)
@@ -57,12 +57,12 @@ F['F5']=put('hannah',load(EX+'/pmh_01.png'),1560,1860,0.98,kind='family',tid='F5
 put('princess_parade',load(EX+'/pr_00.png'),1560+330,1872,0.98,kind='special',label='Princess parade')
 F['F6']=put('alex',load(EX+'/famS_alex.png'),900,1760,0.82,kind='family',tid='F6',label='Alex')
 put('robot_breakdance',load(EX+'/robot_a.png'),1032,1782,0.8,hpx=112,kind='special',label='Robot')
-F['F7']=put('joey',load(EX+'/famS_joey.png'),560,1960,1.0,kind='family',tid='F7',label='Joey')
-F['F8']=put('jon',load(EX+'/famS_jon.png'),720,1975,1.0,kind='family',tid='F8',label='Jon')
-F['F9']=put('pretzel',load(EX+'/famS_pretzel.png'),640,2060,0.62,kind='family',tid='F9',label='Pretzel')
+F['F7']=put('joey',load(EX+'/famS_joey.png'),560,1960,1.05,kind='family',tid='F7',label='Joey')
+F['F8']=put('jon',load(EX+'/famS_jon.png'),720,1975,1.05,kind='family',tid='F8',label='Jon')
+F['F9']=put('pretzel',load(EX+'/famS_pretzel.png'),640,2060,0.35,kind='family',tid='F9',label='Pretzel')
 # Ffej cameo + OFF box
-ff=put('ffej_evil_jeff',load(EX+'/ffej_a.png'),1875,1395,kind='cameo',tid='E1',label='Ffej (Evil Jeff engineer)',hpx=180)
-put('off_control_box',load(WD+'/off_box11.png'),1815,1393,kind='prop',hpx=117)
+ff=put('ffej_evil_jeff',load(EX+'/ffej_a.png'),1875,1395,kind='cameo',tid='E1',label='Ffej (Evil Jeff engineer)',hpx=134)
+put('off_control_box',load(WD+'/off_box11.png'),1815,1393,kind='prop',hpx=87)
 
 # ---------- BONUS ITEMS ----------
 BON='/workspace/wb-tomorrowland-work/kits/epcot-sprite-kit/sprites/bonus/'
@@ -91,6 +91,7 @@ SITTERS=[
  ('sit_00',905,1452,80,False,[[(884,1434),(958,1422),(990,1428),(990,1440),(960,1448),(890,1456),(882,1446)]]),
  ('sit_04',1046,1456,78,False,[[(1032,1432),(1074,1426),(1098,1432),(1096,1446),(1056,1454),(1032,1450)]]),
 ]
+SITTERS=[]  # all bench sitters removed (legless/cropped)
 for n,x,y,h,fl,polys in SITTERS:
     put(n,load(EX+f'/{n}.png'),x,y,kind='sitter',hpx=h,flip=fl,shadow=False)
     restore.append(poly_mask(polys))
@@ -141,10 +142,24 @@ for c in PM_CLIPS:
     for p in c['fg']: cv2.fillPoly(m,[np.array(p,np.int32)],255)
     PM_MASKS.append(m); restore.append(m)
 
+# ---------- BACK TO THE FUTURE hidden Easter eggs (visual only; NOT in answer_key targets) ----------
+BTTF=[]
+def bttf(name,x,y,ratio,flip=False,hpx=None):
+    p=put(name,load(EX+f'/{name}.png'),x,y,ratio,flip=flip,kind='easter',hpx=hpx,shadow=False)
+    BTTF.append(p); return p
+_st_y=1600
+bttf('bttf_strickland',252,_st_y,0.80)
+bttf('bttf_marty_1985',560,1450,0.92)
+bttf('bttf_marty_2015',2070,1640,0.92)
+bttf('bttf_marty_1885',2990,2010,0.92)
+bttf('bttf_biff',1080,1880,1.05)
+
 # ---------- CROWD ----------
 import json as _json
 # mixin_tl disabled: no programmatic head/face mixins
 NAT='/workspace/wb-tomorrowland-work/kits/epcot-sprite-kit/sprites/crowd/'
+for _b in os.environ.get('CROWD_BAN_EXTRA','').split(','):
+    if _b: CROWD_BAN.add(_b)
 CROWD_BAN={'dyn_kid_tumbling_side','elderly_woman_seated_stool_fan','dyn_man_seated_sideways_eating_sandwich',
   'crowd_pack2_56_senior_man_safari_vest_camp_stool_side','dyn_woman_crosslegged_drinking_iced','dyn_woman_tree_yoga_side',
   'crowd_pack2_32_kid_striped_bucket_hat_sitting_popcorn_3q','crowd_new_kid_orange_tee_crosslegged_toy',
@@ -158,21 +173,23 @@ def _walkm(o):
     elif isinstance(o,list):
         for v in o: _walkm(v)
 _walkm(_json.load(open('/workspace/wb-tomorrowland-work/kits/epcot-sprite-kit/manifest.json')))
+# crouching/kneeling sprites: scale by the crouching body, 0.62-0.70x standing adult
+for _b,_r in {'crowd_pack2_25_boy_orange_polo_tying_shoe_crouch_side':0.64,'dyn_man_kneeling_tying_shoe_3q_back':0.68,'crowd_new_man_navy_hoodie_tying_sneaker':0.68}.items(): hr[_b]=_r
 # sprite record: name, im, ratio, cap, natural, base
 SPR={}
 for f in sorted(glob.glob(NAT+'*.png')):
     b=os.path.basename(f)[:-4]
     if b in CROWD_BAN: continue
     SPR['nat_'+b]=dict(im=load(f),ratio=hr.get(b,1.0),cap=2,natural=True,base='nat_'+b)
+CUSTOM_BAN=set(os.environ.get('CUSTOM_BAN','cr_00,cr_01,cr_02,cr_03,cr_04,cr_05,cr_06,cr_07,cr_08,cr_09,cr_10,cr_11,mo_00,mo_01,mo_02,mo_03,mo_04,mo_05,mo_06,mo_07,mo_08,mo_09,sp_00,sp_01,sp_02,sp_03,sp_04,sp_05,sp_06,sp_07,sp_08,sp_09,sp_10,sp_11').split(','))-{''}  # cropped-feet cr_/mo_/sp_ sprites banned
 CUSTOM_CAP1={'cr_01','cr_02','cr_03','sp_00','sp_01','sp_08','sp_09','sp_10'}
-CUSTOM_RATIO={'cr_00':0.7,'cr_08':0.6,'mo_02':0.7,'sp_00':0.9,'sp_01':0.45}
+CUSTOM_RATIO={'cr_00':0.7,'cr_08':1.18,'mo_02':1.0,'mo_03':0.66,'sp_00':0.9,'sp_01':0.45}
 for pre in ['cr','mo','sp']:
     for f in sorted(glob.glob(EX+f'/{pre}_*.png')):
         b=os.path.basename(f)[:-4]
         if b in ('sp_02','sp_03','sp_04','sp_05','sp_06','sp_07','sp_11'): continue
+        if b in CUSTOM_BAN: continue
         SPR[b]=dict(im=load(f),ratio=CUSTOM_RATIO.get(b,1.0),cap=1 if b in CUSTOM_CAP1 else 2,natural=False,base=b)
-for b in ['sit_06','sit_08','sit_10']:
-    SPR[b]=dict(im=load(EX+f'/{b}.png'),ratio=1.0,cap=2,natural=False,base=b)
 POOL=list(SPR)
 print('crowd pool unique',len(POOL),'natural',sum(SPR[n]['natural'] for n in POOL))
 
@@ -190,7 +207,7 @@ def feet_ok(x,y,hw):
 def boxes_overlap(a,b,m=0):
     return not (a[2]+m<=b[0] or b[2]+m<=a[0] or a[3]+m<=b[1] or b[3]+m<=a[1])
 NCROWD=int(os.environ.get('NCROWD','262'))
-MIN_SAME_DIST=950
+MIN_SAME_DIST=int(os.environ.get('MSD','950'))
 OV=float(os.environ.get('OV','0.16'))
 MIX_FRAC=0.26
 ys,xs=np.nonzero(walk)
@@ -225,7 +242,7 @@ while placed_c<NCROWD and fails<4000:
         bad=False
         for q in placed:
             qb=pbox(q)
-            if q['kind'] in ('family','item','cameo','prop','special'):
+            if q['kind'] in ('family','item','cameo','prop','special','easter'):
                 if boxes_overlap(box,qb,14): bad=True;break
             elif q['kind'] in ('sitter','rider'):
                 if boxes_overlap(box,qb,6): bad=True;break

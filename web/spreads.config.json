@@ -52,8 +52,8 @@
       "title": "Animal Kingdom",
       "order": 2,
       "status": "draft",
-      "image": "spreads/02-animal-kingdom/sprite-v1/spread_02_animal_kingdom_sprite_v1.png",
-      "key": "spreads/02-animal-kingdom/sprite-v1/spread_02_animal_kingdom_sprite_v1_key.json",
+      "image": "spreads/02-animal-kingdom/sprite-v2/spread_02_animal_kingdom_sprite_v2.png",
+      "key": "spreads/02-animal-kingdom/sprite-v2/spread_02_animal_kingdom_sprite_v2_key.json",
       "names": {
         "F1": "Baba",
         "F2": "Mimi",

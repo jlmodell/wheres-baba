@@ -232,9 +232,9 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/animal-kingdom/full-cj8z2yo.webp",
-    "mid": "/spreads/animal-kingdom/mid-cj8z2yo.webp",
-    "thumb": "/spreads/animal-kingdom/thumb-cj8z2yo.webp",
+    "full": "/spreads/animal-kingdom/full-fdpw2yo.webp",
+    "mid": "/spreads/animal-kingdom/mid-fdpw2yo.webp",
+    "thumb": "/spreads/animal-kingdom/thumb-fdpw2yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -242,9 +242,9 @@
         "name": "Baba",
         "hint": null,
         "box": [
-          2743,
+          2755,
           1091,
-          2794,
+          2806,
           1224
         ],
         "art": "/cast/F1.webp"
@@ -256,7 +256,7 @@
         "hint": null,
         "box": [
           991,
-          683,
+          682,
           1025,
           792
         ],
@@ -269,9 +269,9 @@
         "hint": null,
         "box": [
           2311,
-          362,
+          354,
           2345,
-          464
+          456
         ],
         "art": "/cast/F3.webp"
       },
@@ -281,9 +281,9 @@
         "name": "Meagan",
         "hint": null,
         "box": [
-          1563,
+          1575,
           1874,
-          1621,
+          1633,
           2024
         ],
         "art": "/cast/F4.webp"
@@ -295,8 +295,8 @@
         "hint": null,
         "box": [
           3079,
-          1134,
-          3113,
+          1133,
+          3114,
           1248
         ],
         "art": "/cast/F5.webp"
@@ -321,9 +321,9 @@
         "hint": null,
         "box": [
           1881,
-          1568,
+          1574,
           2051,
-          1734
+          1740
         ],
         "art": "/cast/F7.webp"
       },
@@ -334,7 +334,7 @@
         "hint": null,
         "box": [
           2588,
-          1889,
+          1888,
           2645,
           2064
         ],
@@ -346,9 +346,9 @@
         "name": "Pretzel's pink donut",
         "hint": null,
         "box": [
-          1153,
-          1310,
-          1184,
+          1152,
+          1309,
+          1185,
           1344
         ],
         "art": "/cast/B1.webp"
@@ -386,8 +386,8 @@
         "hint": null,
         "box": [
           778,
-          904,
-          806,
+          903,
+          807,
           936
         ],
         "art": "/cast/B4.webp"
@@ -398,7 +398,7 @@
         "name": "Baba's AirPods",
         "hint": null,
         "box": [
-          2396,
+          2395,
           1146,
           2421,
           1176
@@ -411,10 +411,10 @@
         "name": "Pizza slice 1",
         "hint": null,
         "box": [
-          1576,
-          359,
-          1593,
-          384
+          1563,
+          350,
+          1581,
+          376
         ],
         "art": "/cast/B6.webp"
       },
@@ -437,9 +437,9 @@
         "name": "Pizza slice 3",
         "hint": null,
         "box": [
-          3181,
-          999,
-          3203,
+          3180,
+          998,
+          3204,
           1032
         ],
         "art": "/cast/B6.webp"

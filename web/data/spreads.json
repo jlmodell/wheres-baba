@@ -10,9 +10,9 @@
     "status": "final",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/magic-kingdom/full-986j2yo.webp",
-    "mid": "/spreads/magic-kingdom/mid-986j2yo.webp",
-    "thumb": "/spreads/magic-kingdom/thumb-986j2yo.webp",
+    "full": "/spreads/magic-kingdom/full-8oqt2yo.webp",
+    "mid": "/spreads/magic-kingdom/mid-8oqt2yo.webp",
+    "thumb": "/spreads/magic-kingdom/thumb-8oqt2yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -95,13 +95,13 @@
       {
         "id": "F7",
         "category": "family",
-        "name": "Joey & Pretzel",
+        "name": "Joey",
         "hint": null,
         "box": [
           1354,
           1717,
-          1556,
-          1902
+          1442,
+          1896
         ],
         "art": "/cast/F7.webp"
       },
@@ -117,6 +117,19 @@
           1566
         ],
         "art": "/cast/F8.webp"
+      },
+      {
+        "id": "F9",
+        "category": "family",
+        "name": "Pretzel",
+        "hint": null,
+        "box": [
+          1486,
+          1825,
+          1556,
+          1902
+        ],
+        "art": "/cast/F9.webp"
       },
       {
         "id": "B1",
@@ -317,13 +330,13 @@
       {
         "id": "F7",
         "category": "family",
-        "name": "Joey & Pretzel",
+        "name": "Joey",
         "hint": null,
         "box": [
           1881,
           1574,
-          2051,
-          1740
+          1960,
+          1734
         ],
         "art": "/cast/F7.webp"
       },
@@ -339,6 +352,19 @@
           2064
         ],
         "art": "/cast/F8.webp"
+      },
+      {
+        "id": "F9",
+        "category": "family",
+        "name": "Pretzel",
+        "hint": null,
+        "box": [
+          1989,
+          1671,
+          2051,
+          1740
+        ],
+        "art": "/cast/F9.webp"
       },
       {
         "id": "B1",
@@ -539,7 +565,7 @@
       {
         "id": "F7",
         "category": "family",
-        "name": "Joey & Pretzel",
+        "name": "Joey",
         "hint": null,
         "box": [
           2501,
@@ -561,6 +587,19 @@
           1944
         ],
         "art": "/cast/F8.webp"
+      },
+      {
+        "id": "F9",
+        "category": "family",
+        "name": "Pretzel",
+        "hint": null,
+        "box": [
+          2547,
+          2005,
+          2626,
+          2082
+        ],
+        "art": "/cast/F9.webp"
       },
       {
         "id": "B1",
@@ -761,13 +800,13 @@
       {
         "id": "F7",
         "category": "family",
-        "name": "Joey & Pretzel",
+        "name": "Joey",
         "hint": null,
         "box": [
           1783,
           1639,
-          1944,
-          1796
+          1857,
+          1790
         ],
         "art": "/cast/F7.webp"
       },
@@ -783,6 +822,19 @@
           1960
         ],
         "art": "/cast/F8.webp"
+      },
+      {
+        "id": "F9",
+        "category": "family",
+        "name": "Pretzel",
+        "hint": null,
+        "box": [
+          1887,
+          1732,
+          1944,
+          1796
+        ],
+        "art": "/cast/F9.webp"
       },
       {
         "id": "B1",
@@ -1005,6 +1057,19 @@
           1748
         ],
         "art": "/cast/F8.webp"
+      },
+      {
+        "id": "F9",
+        "category": "family",
+        "name": "Pretzel",
+        "hint": null,
+        "box": [
+          605,
+          1872,
+          676,
+          1950
+        ],
+        "art": "/cast/F9.webp"
       },
       {
         "id": "B1",

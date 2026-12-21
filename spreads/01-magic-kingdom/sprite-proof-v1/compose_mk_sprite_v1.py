@@ -160,7 +160,7 @@ FAM = [
     ('F4', 'meagan', 'Meagan', (902, 286)),
     ('F5', 'hannah', 'Hannah', (496, 196)),
     ('F6', 'alex', 'Alex', (1088, 646)),
-    ('F7', 'joey', 'Joey & Pretzel', (466, 632)),
+    ('F7', 'joey', 'Joey', (466, 632)),
     ('F8', 'jon', 'Jon', (592, 522)),
 ]
 for tid, f, label, (fx, fy) in FAM:
@@ -171,7 +171,7 @@ for tid, f, label, (fx, fy) in FAM:
     if f == 'joey':
         pim = load(KIT + 'sprites/family/pretzel.png')
         px, py = snapw(x + int(adult_h(y) * 0.68), y + 6, 'pretzel')
-        put('pretzel', pim, px, py, 0.42, kind='family', tid='F7', label=label)
+        put('pretzel', pim, px, py, 0.42, kind='family', tid='F9', label='Pretzel')
         occupied.append((px, py, adult_h(y) * 0.30))
 
 # 3) All 8 Bonus Items (Targets B1-B5 + 3 Pizza Slices B6a-c)
@@ -220,12 +220,12 @@ FIXED = [
     # Whimsical crowd flavour (including bridges & right brick plaza!)
     ('balloon_vendor', (642, 534)), ('gold_living_statue', (534, 446)), ('jester_red_blue', (496, 392)),
     ('robot_tour_guide', (1024, 498)), ('astronaut_helmet_under_arm', (906, 344)),
-    ('chef_pastry_tray', (495, 668)), ('dyn_mime_3q_back_invisible_wall', (1132, 612)),
+    ('chef_pastry_tray', (1070, 560)), ('dyn_mime_3q_back_invisible_wall', (1132, 612)),
     ('dyn_kimono_woman_parasol_back_3q', (798, 232)), ('dyn_mariachi_3q_back_guitar', (244, 636)),
     ('dyn_lederhosen_man_walking_left_pretzel', (556, 332)), # on left arched stone bridge!
     ('dyn_astronaut_running_right_side', (918, 356)),        # in big right brick plaza!
     ('dyn_chef_running_left_pastry_tray', (430, 618)),
-    ('dyn_detective_crouched_magnifying_side', (512, 642)),
+    ('dyn_detective_crouched_magnifying_side', (1035, 600)),
     ('mariachi_guitar_sombrero', (1180, 668)), ('victorian_lamplighter', (736, 518)),
     ('professor_labcoat_gadget', (852, 424)), ('canadian_mountie', (394, 334)),
     ('gondolier_boater_oar', (474, 214)), ('french_painter_easel', (1152, 578)),
@@ -424,9 +424,9 @@ for p in placed:
         t = tg.setdefault(p['id'], dict(id=p['id'], category='family' if p['kind'] == 'family' else 'bonus_item', name=p['label'], box=list(b), sprites=[]))
         t['box'] = [min(t['box'][0], b[0]), min(t['box'][1], b[1]), max(t['box'][2], b[2]), max(t['box'][3], b[3])]
         t['sprites'].append(p['name'])
-order = ['F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7', 'F8', 'B1', 'B2', 'B3', 'B4', 'B5', 'B6a', 'B6b', 'B6c']
+order = ['F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7', 'F8', 'F9', 'B1', 'B2', 'B3', 'B4', 'B5', 'B6a', 'B6b', 'B6c']
 targets = [tg[k] for k in order if k in tg]
-assert len(targets) == 16, f"Expected 16 targets, got {len(targets)}"
+assert len(targets) == 17, f"Expected 17 targets, got {len(targets)}"
 
 json.dump(dict(
     spread='01-magic-kingdom',
@@ -434,7 +434,7 @@ json.dump(dict(
     image='mk_sprite_v1_4k.png',
     width=W,
     height=H,
-    note='Boxes [x1,y1,x2,y2] in 4K pixels, written from the actual sprite placements on mk_blank_bg_v2_4k.png (with Villains Land, Dole Whip Shack, MAIN STREET sign, and Cinderella Castle occluder). F1 is Baba in the black "BABA WANTS A DOLE WHIP" shirt. F7 covers Joey and Pretzel together.',
+    note='Boxes [x1,y1,x2,y2] in 4K pixels, written from the actual sprite placements on mk_blank_bg_v2_4k.png (with Villains Land, Dole Whip Shack, MAIN STREET sign, and Cinderella Castle occluder). F1 is Baba in the black "BABA WANTS A DOLE WHIP" shirt. F7 is Joey and F9 is Pretzel (separate family targets).',
     targets=targets,
     counts=dict(Counter(p['kind'] for p in placed)),
     total_sprites_pasted=len(placed),
@@ -448,4 +448,4 @@ for t in targets:
     cv2.rectangle(ks, (b[0] - 6, b[1] - 6), (b[2] + 6, b[3] + 6), (255, 0, 255), 4)
     cv2.putText(ks, t['id'], (b[0] - 6, b[1] - 14), cv2.FONT_HERSHEY_SIMPLEX, 1.4, (255, 0, 255), 4)
 cv2.imwrite(OUT + '/keysheet.jpg', cv2.resize(ks, (1920, 1080), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 85])
-print("DONE! 16 targets verified, total sprites:", len(placed))
+print("DONE! 17 targets verified, total sprites:", len(placed))

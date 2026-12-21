@@ -261,6 +261,8 @@ while placed_c<NCROWD and fails<4000:
 print('crowd placed',placed_c,'fails',fails,'unique base used',len(uses),'max repeats',max(uses.values()),
       'natural placed',nat_placed,'mixed',mixed_n, 'mix frac of natural', round(mixed_n/max(1,nat_placed),3))
 print('repeats hist',Counter(uses.values()))
+# Joey (F7) shifted right after crowd placement so the crowd layout (seed 5) stays identical
+F['F7']['x']=588
 # ---------- RENDER ----------
 canvas=bg.copy()
 for p in sorted(placed,key=lambda p:p['y']):

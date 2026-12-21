@@ -454,9 +454,9 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/hollywood-studios/full-6c6y2yo.webp",
-    "mid": "/spreads/hollywood-studios/mid-6c6y2yo.webp",
-    "thumb": "/spreads/hollywood-studios/thumb-6c6y2yo.webp",
+    "full": "/spreads/hollywood-studios/full-1jex2yo.webp",
+    "mid": "/spreads/hollywood-studios/mid-1jex2yo.webp",
+    "thumb": "/spreads/hollywood-studios/thumb-1jex2yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -477,9 +477,9 @@
         "name": "Mimi",
         "hint": null,
         "box": [
-          2686,
+          2693,
           786,
-          2744,
+          2751,
           900
         ],
         "art": "/cast/F2.webp"
@@ -503,10 +503,10 @@
         "name": "Meagan",
         "hint": null,
         "box": [
-          1648,
-          1235,
-          1712,
-          1340
+          1461,
+          1303,
+          1528,
+          1434
         ],
         "art": "/cast/F4.webp"
       },
@@ -529,10 +529,10 @@
         "name": "Alex",
         "hint": null,
         "box": [
-          1006,
-          1890,
-          1091,
-          2036
+          1242,
+          1871,
+          1326,
+          2016
         ],
         "art": "/cast/F6.webp"
       },
@@ -543,9 +543,9 @@
         "hint": null,
         "box": [
           2501,
-          1711,
+          1705,
           2600,
-          1890
+          1884
         ],
         "art": "/cast/F7.webp"
       },
@@ -555,10 +555,10 @@
         "name": "Jon",
         "hint": null,
         "box": [
-          2613,
-          1756,
-          2692,
-          1938
+          2547,
+          1762,
+          2626,
+          1944
         ],
         "art": "/cast/F8.webp"
       },
@@ -568,10 +568,10 @@
         "name": "Pretzel's pink donut",
         "hint": null,
         "box": [
-          822,
-          2067,
-          862,
-          2110
+          1452,
+          1797,
+          1489,
+          1836
         ],
         "art": "/cast/B1.webp"
       },
@@ -581,10 +581,10 @@
         "name": "Alex's magic wand",
         "hint": null,
         "box": [
-          445,
-          1083,
-          456,
-          1120
+          369,
+          1119,
+          380,
+          1160
         ],
         "art": "/cast/B2.webp"
       },
@@ -594,10 +594,10 @@
         "name": "Dance shoes & compact",
         "hint": null,
         "box": [
-          2056,
-          1057,
-          2093,
-          1084
+          2220,
+          1425,
+          2269,
+          1456
         ],
         "art": "/cast/B3.webp"
       },
@@ -607,10 +607,10 @@
         "name": "Mimi's mini vacuum",
         "hint": null,
         "box": [
-          2085,
-          423,
-          2104,
-          444
+          2257,
+          455,
+          2276,
+          476
         ],
         "art": "/cast/B4.webp"
       },
@@ -620,10 +620,10 @@
         "name": "Baba's AirPods",
         "hint": null,
         "box": [
-          1668,
-          1651,
-          1693,
-          1680
+          1880,
+          1794,
+          1906,
+          1824
         ],
         "art": "/cast/B5.webp"
       },
@@ -633,10 +633,10 @@
         "name": "Pizza slice 1",
         "hint": null,
         "box": [
-          1245,
-          1876,
-          1276,
-          1920
+          1462,
+          1675,
+          1491,
+          1716
         ],
         "art": "/cast/B6.webp"
       },
@@ -646,10 +646,10 @@
         "name": "Pizza slice 2",
         "hint": null,
         "box": [
-          2476,
-          1639,
-          2505,
-          1680
+          2322,
+          1712,
+          2351,
+          1754
         ],
         "art": "/cast/B6.webp"
       },
@@ -659,10 +659,10 @@
         "name": "Pizza slice 3",
         "hint": null,
         "box": [
-          2613,
-          1563,
-          2640,
-          1602
+          2602,
+          1590,
+          2630,
+          1630
         ],
         "art": "/cast/B6.webp"
       }

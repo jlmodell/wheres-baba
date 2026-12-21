@@ -92,21 +92,30 @@ def hits_placed(box,frac=0.12,kinds=None):
         if abs(q['y']-CURY[0])>DEPTH[0]*max(box[3]-box[1],b[3]-b[1]): continue
         return True
     return False
+def occl_clip_frac(box, y):
+    x0, y0, x1, y1 = max(0, box[0]), max(0, box[1]), min(W, box[2]), min(H, box[3])
+    if x1 <= x0 or y1 <= y0: return 1.0
+    ol = OCCL[y0:y1, x0:x1]
+    ob = OCCB[np.clip(ol, 0, len(OCCB)-1)]
+    hid = (ol > 0) & (y < ob - 4)
+    return float(hid.mean())
+
 CANDS=[(dx,dy) for rr in range(0,9) for dx in range(-rr*12,rr*12+1,12) for dy in range(-rr*8,rr*8+1,8) if max(abs(dx)//12,abs(dy)//8)==rr]
 
-def place_fixed(path, name, xy, ratio, kind, tid=None, label=None, flip=False, snap=True, sep=0.30):
+def place_fixed(path, name, xy, ratio, kind, tid=None, label=None, flip=False, snap=True, sep=0.30, max_ov=None):
     x,y=P(*xy)
     if snap: x,y=snapw(x,y,name)
     im=load(path)
-    # nudge sideways if it would overlap a pre-placed figure
+    # nudge sideways if it would overlap a pre-placed figure or be clipped by an occluder
     for dx,dy in CANDS:
             xx,yy=x+dx*3//2,y+dy*3//2
             if not on_walk(xx,yy): continue
             box=box_of(im,xx,yy,ratio); CURY[0]=yy
             if hits_pre(box): continue
-            if kind=='item':
-                if hits_placed(box,0.05): continue
-            elif hits_placed(box,0.10): continue
+            if occl_clip_frac(box, yy) > 0.02: continue
+            ov_lim = max_ov if max_ov is not None else (0.05 if kind=='item' else 0.10)
+            if hits_placed(box, ov_lim): continue
+            if kind != 'family' and name != 'ninja_turtle_blue_katana' and any(q['id'] in {'F1','F2','F3','F4','F5','F6','F7','F8','B1','B2','B3','B4','B5','B6a','B6b','B6c'} and overlap(box, pbox(q), m=4) for q in placed): continue
             if (dx or dy): warn.append(('nudge',name,(x//3,y//3),'->',(xx//3,yy//3)))
             q=put(name,im,xx,yy,ratio,flip=flip,kind=kind,tid=tid,label=label)
             occupied.append((xx,yy,adult_h(yy)*sep)); return q
@@ -115,22 +124,22 @@ def place_fixed(path, name, xy, ratio, kind, tid=None, label=None, flip=False, s
 FAM=[('F1','F1_baba_tiedye','Baba (rainbow tie-dye Mickey tee, pizza slice)',(700,690),0.96),
      ('F2','F2_mimi_tiedye','Mimi / Lori (tie-dye Mickey tee, park map)',(905,300),0.93),
      ('F3','F3_jeff_tiedye','Jeff (tie-dye Mickey tee, pointing up)',(950,312),1.0),
-     ('F4','F4_meagan_tiedye','Meagan (tie-dye Mickey tee, LEGO bag)',(560,400),0.85),
+     ('F4','F4_meagan_tiedye','Meagan (tie-dye Mickey tee, LEGO bag)',(505,478),0.85),
      ('F5','F5_hannah_tiedye','Hannah (tie-dye Mickey tee, snack)',(612,641),0.82),
-     ('F6','F6_alex_tiedye','Alex (tie-dye Mickey tee, toy lightsaber)',(330,640),0.765),
-     ('F7','F7_joey_tiedye','Joey (tie-dye Mickey tee, iced coffee)',(850,630),0.985),
-     ('F8','F8_jon_tiedye','Jon (tie-dye Mickey tee, laughing)',(884,646),0.985),
+     ('F6','F6_alex_tiedye','Alex (tie-dye Mickey tee, toy lightsaber)',(428,672),0.765),
+     ('F7','F7_joey_tiedye','Joey (tie-dye Mickey tee, iced coffee)',(840,628),0.985),
+     ('F8','F8_jon_tiedye','Jon (tie-dye Mickey tee, laughing)',(862,648),0.985),
      ('F9','F9_pretzel_tiedye_bandana','Pretzel (tie-dye bandana)',(862,694),0.40)]
 for tid,f,label,xy,r in FAM:
     place_fixed(PK+f'sprites/family_tiedye/{f}.png',f,xy,r,'family',tid,label,sep=0.28)
 
-ITEMS=[('B1','donut',"Pretzel's bitten donut toy",(250,680),0.22),
+ITEMS=[('B1','donut',"Pretzel's bitten donut toy",(468,612),0.22),
        ('B2','wand',"Alex's star wand",(150,440),0.30),
-       ('B3','shoes_mirror',"Hannah's dance shoes and mirror",(640,300),0.20),
-       ('B4','vacuum',"Mimi's mini table vacuum",(700,150),0.22),
-       ('B5','airpods',"Baba's AirPods case",(560,560),0.17),
-       ('B6a','pizza','Pizza slice',(420,640),0.24),
-       ('B6b','pizza','Pizza slice',(830,560),0.24),
+       ('B3','shoes_mirror',"Hannah's dance shoes and mirror",(748,480),0.20),
+       ('B4','vacuum',"Mimi's mini table vacuum",(755,162),0.22),
+       ('B5','airpods',"Baba's AirPods case",(625,612),0.17),
+       ('B6a','pizza','Pizza slice',(492,572),0.24),
+       ('B6b','pizza','Pizza slice',(772,585),0.24),
        ('B6c','pizza','Pizza slice',(872,520),0.24)]
 for tid,f,label,xy,r in ITEMS:
     place_fixed(KIT+f'sprites/bonus/{f}.png',f,xy,r,'item',tid,label)
@@ -150,10 +159,10 @@ print('theme placed',len(theme_placed),'of',len(_theme))
 # ---------- v2: Monsters Inc crew + Monstropolis props around the Monsters Inc plaza ----------
 MI=PK+'sprites/hs_monsters/'
 MONSTERS=[
- ('mi_sulley',(852,612),1.15,'special'),
- ('mi_mike_wazowski',(888,628),0.72,'special'),
- ('mi_boo',(826,634),0.62,'special'),
- ('mi_roz',(812,590),0.85,'special'),
+ ('mi_sulley',(852,598),1.15,'special'),
+ ('mi_mike_wazowski',(875,612),0.72,'special'),
+ ('mi_boo',(815,612),0.62,'special'),
+ ('mi_roz',(792,576),0.85,'special'),
  ('mi_scream_canisters',(846,552),0.62,'item'),
  ('mi_pennants',(800,530),0.40,'item'),
  ('mi_banner',(884,572),0.70,'item'),
@@ -166,42 +175,41 @@ SPECIALS=[
  ('S_peter','peter_parker_spiderman_suit_backpack','Peter Parker (Spider-Man suit hanging out of his backpack)',(640,640),0.95),
  ('S_imkid','kid_iron_man_mask','Kid in an Iron Man mask',(760,640),0.72),
  ('S_doomkid','kid_doctor_doom_mask','Kid in a Doctor Doom mask & cape',(812,646),0.72),
- ('S_ff_dad','ff_tracksuit_dad','Fantastic Four tracksuit family - Dad',(640,520),0.98),
- ('S_ff_mom','ff_tracksuit_mom','Fantastic Four tracksuit family - Mom',(676,524),0.92),
- ('S_ff_boy','ff_tracksuit_boy','Fantastic Four tracksuit family - Boy',(606,530),0.72),
- ('S_ff_girl','ff_tracksuit_girl','Fantastic Four tracksuit family - Girl',(706,534),0.70),
+ ('S_ff_dad','ff_tracksuit_dad','Fantastic Four tracksuit family - Dad',(638,556),0.78),
+ ('S_ff_mom','ff_tracksuit_mom','Fantastic Four tracksuit family - Mom',(670,558),0.76),
+ ('S_ff_boy','ff_tracksuit_boy','Fantastic Four tracksuit family - Boy',(608,562),0.56),
+ ('S_ff_girl','ff_tracksuit_girl','Fantastic Four tracksuit family - Girl',(698,564),0.55),
  ('S_thorhulk','thor_hulk_turkey_legs','Thor & Hulk clinking turkey legs',(540,600),1.0),
  ('S_groot','groot_rocket_pretzel','Groot with Rocket stealing a Mickey pretzel',(330,470),1.05),
  ('S_capbp','cap_black_panther_shield','Captain America & Black Panther tossing the shield',(600,205),0.98),
- ('S_strange','doctor_strange_ice_cream_portals','Doctor Strange conjuring portals around an ice cream',(800,420),1.0),
+ ('S_strange','doctor_strange_ice_cream_portals','Doctor Strange conjuring portals around an ice cream',(795,480),0.95),
  ('S_deadpool','deadpool_chimichanga','Deadpool eating a chimichanga',(905,585),1.0),
  ('S_loki','loki_mickey_balloon','Loki sneaking off with a Mickey balloon',(870,470),1.0),
- ('S_ironman','iron_man_coffee','Iron Man with a coffee cup',(1010,300),1.0),
- ('S_pretzelboy','boy_mickey_pretzel_extra','Boy with a Mickey pretzel',(520,620),0.72),
+ ('S_ironman','iron_man_coffee','Iron Man with a coffee cup',(962,316),1.0),
 ]
 for tid,f,label,xy,r in SPECIALS:
     place_fixed(HS+f+'.png',f,xy,r,'special',tid,label,sep=0.30)
 
 FIXED=[
  ('duck_pilot_aviator_scarf',(300,560)),('duck_girl_red_hair_green_sweater',(330,575)),('duck_wealthy_tophat_cane',(280,590)),
- ('duck_nephew_red_cap',(305,600)),('duck_nephew_blue_cap',(330,606)),('duck_nephew_green_cap',(352,598)),
+ ('duck_nephew_red_cap',(396,576)),('duck_nephew_blue_cap',(330,606)),('duck_nephew_green_cap',(352,598)),
  ('duck_superhero_purple_cape_hat',(1240,300)),
- ('ninja_turtle_orange_pizza',(400,690)),('ninja_turtle_blue_katana',(372,686)),('ninja_turtle_red_sai',(430,694)),('ninja_turtle_purple_bo_staff',(455,684)),
- ('gargoyle_purple_leader',(905,410)),('gargoyle_green_teal',(800,560)),('gargoyle_red_spiky_hair',(845,440)),
+ ('ninja_turtle_orange_pizza',(465,698)),('ninja_turtle_blue_katana',(422,698)),('ninja_turtle_red_sai',(500,696)),('ninja_turtle_purple_bo_staff',(532,688)),
+ ('gargoyle_purple_leader',(918,468)),('gargoyle_green_teal',(800,560)),('gargoyle_red_spiky_hair',(722,505)),
  ('medic_stethoscope_kit',(520,300)),('medic_puzzled_map',(545,306)),
- ('knight_ice_cream',(690,170)),('pirate_captain_treasure_map',(200,650)),('detective_magnifying_glass',(760,330)),
- ('deep_sea_diver_brass_helmet',(150,600)),('caveman_smartphone_selfie',(560,250)),('conductor_tuxedo_baton',(720,440)),
- ('tourist_penguin_hawaiian_shirt',(450,560)),('aerobics_instructor_80s_boombox',(840,640)),('roman_centurion_churro',(690,560)),
+ ('knight_ice_cream',(690,170)),('pirate_captain_treasure_map',(415,638)),('detective_magnifying_glass',(760,330)),
+ ('deep_sea_diver_brass_helmet',(378,522)),('caveman_smartphone_selfie',(560,250)),('conductor_tuxedo_baton',(720,440)),
+ ('tourist_penguin_hawaiian_shirt',(450,560)),('aerobics_instructor_80s_boombox',(728,652)),('roman_centurion_churro',(690,560)),
  ('walt_frozen_head',(590,680)),
- ('cameo_waldo',(560,170)),('cameo_wenda',(800,640)),('cameo_odlaw',(250,500)),('cameo_wizard_whitebeard',(760,250)),('cameo_woof_dog',(836,676)),
+ ('cameo_waldo',(515,155)),('cameo_wenda',(800,640)),('cameo_odlaw',(250,500)),('cameo_wizard_whitebeard',(760,250)),('cameo_woof_dog',(836,676)),
  ('balloon_vendor',(660,470)),('gold_living_statue',(600,600)),('jester_red_blue',(380,500)),('robot_tour_guide',(880,490)),
- ('astronaut_helmet_under_arm',(860,360)),('chef_pastry_tray',(300,700)),('dyn_mime_3q_back_invisible_wall',(836,600)),
+ ('astronaut_helmet_under_arm',(928,288)),('chef_pastry_tray',(560,682)),('dyn_mime_3q_back_invisible_wall',(836,600)),
  ('dyn_kimono_woman_parasol_back_3q',(720,200)),('dyn_mariachi_3q_back_guitar',(180,560)),('dyn_lederhosen_man_walking_left_pretzel',(540,600)),
- ('dyn_astronaut_running_right_side',(930,340)),('dyn_chef_running_left_pastry_tray',(458,590)),('dyn_detective_crouched_magnifying_side',(520,660)),
- ('mariachi_guitar_sombrero',(895,560)),('victorian_lamplighter',(748,520)),('professor_labcoat_gadget',(836,424)),
+ ('dyn_astronaut_running_right_side',(960,325)),('dyn_chef_running_left_pastry_tray',(458,590)),('dyn_detective_crouched_magnifying_side',(520,660)),
+ ('mariachi_guitar_sombrero',(895,560)),('victorian_lamplighter',(748,520)),('professor_labcoat_gadget',(678,495)),
  ('canadian_mountie',(388,300)),('gondolier_boater_oar',(940,250)),('french_painter_easel',(790,470)),('taiko_drummer',(1010,330)),
  ('viking_reenactor',(440,240)),('accordion_player_lederhosen',(690,240)),('chinese_plate_acrobat',(800,180)),
- ('moroccan_storyteller_lantern',(196,612)),('mime',(960,450)),
+ ('moroccan_storyteller_lantern',(390,455)),('mime',(960,450)),
 ]
 for n,xy in FIXED:
     cat='whimsical' if os.path.exists(KIT+f'sprites/whimsical/{n}.png') else 'crossover'
@@ -215,7 +223,7 @@ for n,xy in FIXED:
     r=man.get(n+'.png',{}).get('height_ratio') or 1.0
     if n=='cameo_woof_dog': r=0.45
     tid='C_'+n if n.startswith('cameo_') or n=='walt_frozen_head' else None
-    place_fixed(f,n,xy,r,'cameo' if tid else 'special',tid,n)
+    place_fixed(f,n,xy,r,'cameo' if tid else 'special',tid,n,max_ov=(0.45 if n=='ninja_turtle_blue_katana' else None))
 
 
 PROPS=[('scooter_vintage_vespa',(760,690),0.60),('scooter_mobility_ecv_red_blue',(880,700),0.55),('scooter_electric_standing',(800,520),0.65),
@@ -227,7 +235,8 @@ for n,xy,r in PROPS:
 
 # ---------- crowd (v2: doubled pool, natural colours, anti-clone rules) ----------
 # Full shared crowd pool (61 unique: 29 original + 32 crowd_new_*), natural colours only.
-crowd=[(os.path.basename(f)[:-4],naturalize_purple(load(f),PURPLE_FIX.get(os.path.basename(f)[:-4]))) for f in sorted(glob.glob(KIT+'sprites/crowd/*.png'))]
+CROWD_BAN={'dyn_kid_tumbling_side','elderly_woman_seated_stool_fan','dyn_man_seated_sideways_eating_sandwich','crowd_pack2_56_senior_man_safari_vest_camp_stool_side'}
+crowd=[(os.path.basename(f)[:-4],naturalize_purple(load(f),PURPLE_FIX.get(os.path.basename(f)[:-4]))) for f in sorted(glob.glob(KIT+'sprites/crowd/*.png')) if os.path.basename(f)[:-4] not in CROWD_BAN]
 CAP_DEFAULT=4
 CAPS={'dyn_elderly_woman_back_pointing_up':1,   # the purple-cardigan pointing grandma: at most once
       'mother_purple_dress_with_child':2,'grandma_sunhat_map':3}
@@ -249,9 +258,11 @@ def blocks_clear(box,y):
 NO_STAND=[(1450,560,1780,800),(2300,560,2560,800)]
 def on_ledge(x,y):
     return any(x0<=x<=x1 and y0<=y<=y1 for x0,y0,x1,y1 in NO_STAND)
-uses={}; spots={}; n=0; fails=0
+uses={}; spots={}; n=0; fails=0; cy_n=0; cy_fails=0
 order=[]
-while n<NCROWD and fails<200000:
+courtyard_pts = np.array([[x,y] for x,y in pts if 40 <= x <= 1140 and 950 <= y <= 1400])
+print('courtyard walkable pts:', len(courtyard_pts))
+while n < NCROWD and fails < 8000:
     # least-used-first with random tie-break -> every unique sprite gets used before repeats pile up
     if not order:
         order=[c for c in crowd if uses.get(c[0],0)<CAPS.get(c[0],CAP_DEFAULT)]
@@ -261,7 +272,9 @@ while n<NCROWD and fails<200000:
     name,im=order.pop()
     placed_ok=False
     for _try in range(60):
-        x,y=pts[nrng.integers(len(pts))]; x,y=int(x),int(y); r=adult_h(y)*0.25
+        in_cy = (cy_n < 18 and cy_fails < 40 and len(courtyard_pts) > 0)
+        pool_pts = courtyard_pts if in_cy else pts
+        x,y=pool_pts[nrng.integers(len(pool_pts))]; x,y=int(x),int(y); r=adult_h(y)*0.25
         if y>H-6 or y<200 or not free(x,y,r,3): continue
         if on_ledge(x,y): continue
         if any((px-x)**2+(py-y)**2<MIN_SAME_DIST**2 for px,py in spots.get(name,[])): continue
@@ -272,13 +285,18 @@ while n<NCROWD and fails<200000:
         CURY[0]=y
         if hits_placed(box,0.35): continue
         if blocks_clear(box,y): continue
+        if any(q['id'] in {'F1','F2','F3','F4','F5','F6','F7','F8','B1','B2','B3','B4','B5','B6a','B6b','B6c'} and y >= q['y']-30 and overlap(box, pbox(q), m=8) for q in placed): continue
+        if occl_clip_frac(box,y) > 0.02: continue
         k=uses.get(name,0)
         flip=(k%2==1) if rng.random()<0.85 else (k%2==0)   # alternate mirroring on repeats
         put(name,im,x,y,ratio,flip=flip)
         placed[-1]['flip']=flip
         occupied.append((x,y,r)); spots.setdefault(name,[]).append((x,y)); uses[name]=k+1; n+=1
+        if in_cy: cy_n+=1
         placed_ok=True; break
-    if not placed_ok: fails+=1
+    if not placed_ok:
+        if in_cy: cy_fails+=1
+        else: fails+=1
 print('crowd placed',n,'total pasted',len(placed),'unique crowd sprites used',len(uses),'max repeats',max(uses.values()))
 # ---------- render ----------
 def render(canvas):

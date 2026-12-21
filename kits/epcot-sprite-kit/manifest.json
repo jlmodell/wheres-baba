@@ -948,21 +948,6 @@
       "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
     },
     {
-      "path": "sprites/crowd/dyn_kid_tumbling_side.png",
-      "category": "crowd",
-      "width": 178,
-      "height": 151,
-      "height_class": "child",
-      "height_ratio": 0.6,
-      "pose": "rolling / tumbling on ground",
-      "facing": "side",
-      "pose_tags": [
-        "rolling",
-        "side"
-      ],
-      "notes": "Dynamic rotated pose; not facing camera. Seated/low pose: height_ratio is the seated height."
-    },
-    {
       "path": "sprites/crowd/dyn_man_kneeling_tying_shoe_3q_back.png",
       "category": "crowd",
       "width": 186,

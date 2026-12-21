@@ -454,20 +454,20 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/hollywood-studios/full-4atj2yo.webp",
-    "mid": "/spreads/hollywood-studios/mid-4atj2yo.webp",
-    "thumb": "/spreads/hollywood-studios/thumb-4atj2yo.webp",
+    "full": "/spreads/hollywood-studios/full-6c6y2yo.webp",
+    "mid": "/spreads/hollywood-studios/mid-6c6y2yo.webp",
+    "thumb": "/spreads/hollywood-studios/thumb-6c6y2yo.webp",
     "targets": [
       {
         "id": "F1",
         "category": "family",
         "name": "Baba",
-        "hint": "lower center, stone plaza below Echo Lake",
+        "hint": null,
         "box": [
-          1756,
-          1776,
-          1840,
-          1944
+          2047,
+          1885,
+          2153,
+          2070
         ],
         "art": "/cast/F1.webp"
       },
@@ -475,12 +475,12 @@
         "id": "F2",
         "category": "family",
         "name": "Mimi",
-        "hint": "upper right, path by the Hollywood Tower Hotel",
+        "hint": null,
         "box": [
-          3478,
-          420,
-          3532,
-          558
+          2686,
+          786,
+          2744,
+          900
         ],
         "art": "/cast/F2.webp"
       },
@@ -488,12 +488,12 @@
         "id": "F3",
         "category": "family",
         "name": "Jeff",
-        "hint": "left of center, Galaxy's Edge rockwork area",
+        "hint": null,
         "box": [
-          1018,
-          681,
-          1066,
-          800
+          2818,
+          812,
+          2883,
+          936
         ],
         "art": "/cast/F3.webp"
       },
@@ -501,12 +501,12 @@
         "id": "F4",
         "category": "family",
         "name": "Meagan",
-        "hint": "lower left, Toy Story Land edge, bench behind coaster track",
+        "hint": null,
         "box": [
-          796,
-          1742,
-          910,
-          1872
+          1648,
+          1235,
+          1712,
+          1340
         ],
         "art": "/cast/F4.webp"
       },
@@ -514,12 +514,12 @@
         "id": "F5",
         "category": "family",
         "name": "Hannah",
-        "hint": "lower left, Toy Story Land plaza",
+        "hint": null,
         "box": [
-          588,
-          1764,
-          654,
-          1890
+          1797,
+          1772,
+          1875,
+          1923
         ],
         "art": "/cast/F5.webp"
       },
@@ -527,12 +527,12 @@
         "id": "F6",
         "category": "family",
         "name": "Alex",
-        "hint": "lower center-right, stone plaza east of the footbridges, between two green-shirted adults seen from behind",
+        "hint": null,
         "box": [
-          2130,
-          1734,
-          2269,
-          1848
+          1006,
+          1890,
+          1091,
+          2036
         ],
         "art": "/cast/F6.webp"
       },
@@ -540,12 +540,12 @@
         "id": "F7",
         "category": "family",
         "name": "Joey & Pretzel",
-        "hint": "mid right, wooden footbridge over Echo Lake",
+        "hint": null,
         "box": [
-          2372,
-          1312,
-          2492,
-          1432
+          2501,
+          1711,
+          2600,
+          1890
         ],
         "art": "/cast/F7.webp"
       },
@@ -553,12 +553,12 @@
         "id": "F8",
         "category": "family",
         "name": "Jon",
-        "hint": "lower right, plaza near Monsters, Inc.",
+        "hint": null,
         "box": [
-          2498,
-          1794,
-          2566,
-          1940
+          2613,
+          1756,
+          2692,
+          1938
         ],
         "art": "/cast/F8.webp"
       },
@@ -566,12 +566,12 @@
         "id": "B1",
         "category": "bonus",
         "name": "Pretzel's pink donut",
-        "hint": "mid left, Galaxy's Edge market crowd",
+        "hint": null,
         "box": [
-          777,
-          835,
-          823,
-          881
+          822,
+          2067,
+          862,
+          2110
         ],
         "art": "/cast/B1.webp"
       },
@@ -579,12 +579,12 @@
         "id": "B2",
         "category": "bonus",
         "name": "Alex's magic wand",
-        "hint": "mid right, paving below the door coaster track, Monsters Inc. side",
+        "hint": null,
         "box": [
-          3315,
-          1158,
-          3366,
-          1187
+          445,
+          1083,
+          456,
+          1120
         ],
         "art": "/cast/B2.webp"
       },
@@ -592,12 +592,12 @@
         "id": "B3",
         "category": "bonus",
         "name": "Dance shoes & compact",
-        "hint": "bottom right, sidewalk in front of Monsters, Inc.",
+        "hint": null,
         "box": [
-          2952,
-          2017,
-          2998,
-          2053
+          2056,
+          1057,
+          2093,
+          1084
         ],
         "art": "/cast/B3.webp"
       },
@@ -605,12 +605,12 @@
         "id": "B4",
         "category": "bonus",
         "name": "Mimi's mini vacuum",
-        "hint": "bottom left, Toy Story Land crowd near bottom edge",
+        "hint": null,
         "box": [
-          1147,
-          2069,
-          1177,
-          2107
+          2085,
+          423,
+          2104,
+          444
         ],
         "art": "/cast/B4.webp"
       },
@@ -618,12 +618,12 @@
         "id": "B5",
         "category": "bonus",
         "name": "Baba's AirPods",
-        "hint": "bottom center, paving below Echo Lake",
+        "hint": null,
         "box": [
-          1686,
-          2052,
-          1714,
-          2083
+          1668,
+          1651,
+          1693,
+          1680
         ],
         "art": "/cast/B5.webp"
       },
@@ -631,12 +631,12 @@
         "id": "B6a",
         "category": "bonus",
         "name": "Pizza slice 1",
-        "hint": "lower center-right, paving above Jon",
+        "hint": null,
         "box": [
-          2547,
-          1661,
-          2583,
-          1703
+          1245,
+          1876,
+          1276,
+          1920
         ],
         "art": "/cast/B6.webp"
       },
@@ -644,12 +644,12 @@
         "id": "B6b",
         "category": "bonus",
         "name": "Pizza slice 2",
-        "hint": "mid left, Toy Story Land blocks",
+        "hint": null,
         "box": [
-          591,
-          1139,
-          627,
-          1183
+          2476,
+          1639,
+          2505,
+          1680
         ],
         "art": "/cast/B6.webp"
       },
@@ -657,12 +657,12 @@
         "id": "B6c",
         "category": "bonus",
         "name": "Pizza slice 3",
-        "hint": "mid right edge, Toy Story blocks below the door coaster",
+        "hint": null,
         "box": [
-          3676,
-          1139,
-          3712,
-          1182
+          2613,
+          1563,
+          2640,
+          1602
         ],
         "art": "/cast/B6.webp"
       }

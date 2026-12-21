@@ -11,7 +11,7 @@
   "categories": {
     "bonus": 6,
     "crossover": 38,
-    "crowd": 93,
+    "crowd": 125,
     "family": 9,
     "whimsical": 30,
     "heads": 25,
@@ -3136,6 +3136,487 @@
       ],
       "pose": "guest wheelchair tan jacket waving map 3q",
       "notes": "New crowd_pack2 sprite (Dec 2026 crowd expansion); dynamic pose, not facing camera. Seated in wheelchair; height_ratio is the seated height."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_balloon_seller.png",
+      "category": "crowd",
+      "width": 162,
+      "height": 243,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        27,
+        242
+      ],
+      "pose": "balloon seller holding balloons",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_boy_mickey_ears_pointing.png",
+      "category": "crowd",
+      "width": 139,
+      "height": 229,
+      "height_class": "child",
+      "height_ratio": 0.7,
+      "foot_anchor": [
+        45,
+        228
+      ],
+      "pose": "wearing Mickey ears, pointing excitedly",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_boy_mustard_airplane_arms.png",
+      "category": "crowd",
+      "width": 194,
+      "height": 226,
+      "height_class": "child",
+      "height_ratio": 0.7,
+      "foot_anchor": [
+        60,
+        225
+      ],
+      "pose": "running with arms out like an airplane",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_boy_red_cap_mickey_ice_cream.png",
+      "category": "crowd",
+      "width": 107,
+      "height": 224,
+      "height_class": "child",
+      "height_ratio": 0.68,
+      "foot_anchor": [
+        53,
+        223
+      ],
+      "pose": "walking, licking Mickey ice cream bar",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_couple_arm_in_arm_back.png",
+      "category": "crowd",
+      "width": 147,
+      "height": 252,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        73,
+        251
+      ],
+      "pose": "couple walking arm in arm",
+      "facing": "3/4-back",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_custodian_white_uniform_sweeping.png",
+      "category": "crowd",
+      "width": 149,
+      "height": 235,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        86,
+        234
+      ],
+      "pose": "custodian sweeping with dustpan and broom",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_dad_toddler_shoulders.png",
+      "category": "crowd",
+      "width": 111,
+      "height": 247,
+      "height_class": "adult",
+      "height_ratio": 1.22,
+      "foot_anchor": [
+        52,
+        246
+      ],
+      "pose": "carrying toddler on shoulders",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_girl_overalls_plush_back.png",
+      "category": "crowd",
+      "width": 112,
+      "height": 213,
+      "height_class": "child",
+      "height_ratio": 0.68,
+      "foot_anchor": [
+        55,
+        212
+      ],
+      "pose": "holding plush toy",
+      "facing": "3/4-back",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_girl_teal_windbreaker_cotton_candy.png",
+      "category": "crowd",
+      "width": 116,
+      "height": 246,
+      "height_class": "child",
+      "height_ratio": 0.7,
+      "foot_anchor": [
+        81,
+        245
+      ],
+      "pose": "eating cotton candy",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_girl_yellow_sundress_bubbles.png",
+      "category": "crowd",
+      "width": 120,
+      "height": 216,
+      "height_class": "child",
+      "height_ratio": 0.66,
+      "foot_anchor": [
+        87,
+        215
+      ],
+      "pose": "skipping with bubble wand",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_grandma_teal_cardigan_iced_coffee.png",
+      "category": "crowd",
+      "width": 95,
+      "height": 223,
+      "height_class": "adult",
+      "height_ratio": 0.95,
+      "foot_anchor": [
+        63,
+        222
+      ],
+      "pose": "walking, holding iced coffee",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_grandpa_bucket_hat_walking_stick.png",
+      "category": "crowd",
+      "width": 107,
+      "height": 226,
+      "height_class": "adult",
+      "height_ratio": 0.95,
+      "foot_anchor": [
+        68,
+        225
+      ],
+      "pose": "walking with walking stick",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_guy_red_varsity_headphones.png",
+      "category": "crowd",
+      "width": 117,
+      "height": 257,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        82,
+        256
+      ],
+      "pose": "walking with headphones",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_hiker_dad_safari_hat_backpack.png",
+      "category": "crowd",
+      "width": 138,
+      "height": 248,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        79,
+        247
+      ],
+      "pose": "walking with big backpack, drinking coffee",
+      "facing": "3/4-back",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_kid_orange_tee_crosslegged_toy.png",
+      "category": "crowd",
+      "width": 113,
+      "height": 165,
+      "height_class": "child",
+      "height_ratio": 0.5,
+      "foot_anchor": [
+        33,
+        164
+      ],
+      "pose": "sitting cross-legged looking at a toy",
+      "facing": "front-3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink. Seated/low pose: height_ratio is the seated height.",
+      "seated": true
+    },
+    {
+      "path": "sprites/crowd/crowd_new_kid_piggyback_brother.png",
+      "category": "crowd",
+      "width": 127,
+      "height": 233,
+      "height_class": "teen",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        84,
+        232
+      ],
+      "pose": "kid riding piggyback on older brother",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_man_navy_hoodie_tying_sneaker.png",
+      "category": "crowd",
+      "width": 126,
+      "height": 171,
+      "height_class": "adult",
+      "height_ratio": 0.7,
+      "foot_anchor": [
+        20,
+        170
+      ],
+      "pose": "crouching, tying sneaker",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_man_orange_tee_mickey_pretzel.png",
+      "category": "crowd",
+      "width": 110,
+      "height": 240,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        78,
+        239
+      ],
+      "pose": "walking, eating Mickey pretzel",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_mom_denim_stroller.png",
+      "category": "crowd",
+      "width": 180,
+      "height": 246,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        129,
+        245
+      ],
+      "pose": "pushing compact stroller",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_photographer_khaki_vest_dslr.png",
+      "category": "crowd",
+      "width": 149,
+      "height": 227,
+      "height_class": "adult",
+      "height_ratio": 0.95,
+      "foot_anchor": [
+        75,
+        226
+      ],
+      "pose": "photographer crouching to shoot",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_popcorn_vendor_striped_vest.png",
+      "category": "crowd",
+      "width": 116,
+      "height": 233,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        31,
+        232
+      ],
+      "pose": "popcorn vendor holding scoop",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_senior_couple_windbreakers_map.png",
+      "category": "crowd",
+      "width": 178,
+      "height": 248,
+      "height_class": "adult",
+      "height_ratio": 0.95,
+      "foot_anchor": [
+        84,
+        247
+      ],
+      "pose": "senior couple looking at a map together",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_street_artist_beret_sketchbook.png",
+      "category": "crowd",
+      "width": 124,
+      "height": 249,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        38,
+        248
+      ],
+      "pose": "street artist holding sketchbook",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_tall_guy_plaid_churros.png",
+      "category": "crowd",
+      "width": 135,
+      "height": 252,
+      "height_class": "adult",
+      "height_ratio": 1.05,
+      "foot_anchor": [
+        65,
+        251
+      ],
+      "pose": "walking, holding two churros",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_teen_boy_gray_hoodie_backpack.png",
+      "category": "crowd",
+      "width": 114,
+      "height": 236,
+      "height_class": "teen",
+      "height_ratio": 0.85,
+      "foot_anchor": [
+        81,
+        235
+      ],
+      "pose": "walking with backpack",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_teen_girl_selfie.png",
+      "category": "crowd",
+      "width": 125,
+      "height": 228,
+      "height_class": "teen",
+      "height_ratio": 0.85,
+      "foot_anchor": [
+        59,
+        227
+      ],
+      "pose": "taking a selfie",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_tourist_hawaiian_camera.png",
+      "category": "crowd",
+      "width": 93,
+      "height": 247,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        31,
+        246
+      ],
+      "pose": "snapping photo with camera",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_woman_green_tee_mickey_balloon.png",
+      "category": "crowd",
+      "width": 144,
+      "height": 257,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        88,
+        256
+      ],
+      "pose": "holding Mickey balloon",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_woman_olive_overalls_watch.png",
+      "category": "crowd",
+      "width": 111,
+      "height": 225,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        57,
+        224
+      ],
+      "pose": "checking her watch",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_woman_red_sundress_sunhat_map.png",
+      "category": "crowd",
+      "width": 104,
+      "height": 241,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        62,
+        240
+      ],
+      "pose": "walking, fanning herself with park map",
+      "facing": "side",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_woman_striped_shirt_water_bottle.png",
+      "category": "crowd",
+      "width": 123,
+      "height": 230,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        54,
+        229
+      ],
+      "pose": "drinking from water bottle",
+      "facing": "3/4-back",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
+    },
+    {
+      "path": "sprites/crowd/crowd_new_woman_yellow_poncho_laughing.png",
+      "category": "crowd",
+      "width": 125,
+      "height": 235,
+      "height_class": "adult",
+      "height_ratio": 1.0,
+      "foot_anchor": [
+        87,
+        234
+      ],
+      "pose": "laughing in rain poncho",
+      "facing": "3/4",
+      "notes": "New crowd sprite (Dec 2026 crowd expansion): natural park palette, no purple/pink."
     }
   ],
   "heads_note": "sprites/heads/: 25 mix-and-match heads (neck-up) for swapping onto crowd bodies. neck_anchor gives the bottom-centre of the neck in sprite pixels.",

@@ -108,8 +108,8 @@
       "title": "Hollywood Studios",
       "order": 3,
       "status": "draft",
-      "image": "spreads/03-hollywood-studios/unified-4k-v3/spread_03_hs_unified_4k_v3.png",
-      "key": "spreads/03-hollywood-studios/unified-4k-v3/spread_03_hs_unified_v3_key.json",
+      "image": "spreads/03-hollywood-studios/sprite-proof-v1/hs_sprite_v1_4k.png",
+      "key": "spreads/03-hollywood-studios/sprite-proof-v1/answer_key.json",
       "names": {
         "F1": "Baba",
         "F2": "Mimi",

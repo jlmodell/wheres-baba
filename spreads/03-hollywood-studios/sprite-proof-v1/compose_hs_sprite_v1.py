@@ -24,19 +24,27 @@ def load(p):
     if im.shape[2]==3: im=np.dstack([im,np.full(im.shape[:2],255,np.uint8)])
     im[:,:,3]=cv2.erode(im[:,:,3],np.ones((3,3),np.uint8)); a=im[:,:,3]; ys,xs=np.nonzero(a>20)
     return im[ys.min():ys.max()+1, xs.min():xs.max()+1].copy()
-def recolor(im, shift, sat=1.0):
-    if shift==0 and sat==1.0: return im
-    hsv=cv2.cvtColor(im[:,:,:3],cv2.COLOR_BGR2HSV).astype(np.int16)
-    h,s,v=hsv[:,:,0],hsv[:,:,1],hsv[:,:,2]
-    cloth=((s>60)&(v>60)&~((h>=4)&(h<=24)&(s<150)))
-    h2=(h+shift)%180
-    # keep the shift from landing on neon green / cyan (hue 40..95) - nudge those to warm tones
-    cloth2=cloth.copy()
-    h[cloth]=(h[cloth]+shift)%180
-    neon=cloth&(h>=38)&(h<=96); h[neon]=(h[neon]+60)%180
-    s[cloth]=np.clip(s[cloth]*sat,0,190)
-    out=im.copy(); out[:,:,:3]=cv2.cvtColor(np.clip(hsv,0,255).astype(np.uint8),cv2.COLOR_HSV2BGR)
+def naturalize_purple(im, target=None):
+    """Crowd recolor (v2): NO free hue rotation. Sprites keep their natural hand-painted colours.
+    Only pixels that are already purple/violet/magenta/pink (OpenCV hue 130..172, ~260..345 deg) and
+    saturated are remapped onto a curated natural hue (target, OpenCV units), keeping their
+    watercolour shading. Nothing is ever shifted INTO the purple/pink range."""
+    if target is None: return im
+    hsv=cv2.cvtColor(im[:,:,:3],cv2.COLOR_BGR2HSV)
+    h,s_,v=hsv[:,:,0].astype(np.int16),hsv[:,:,1],hsv[:,:,2]
+    pur=(h>=130)&(h<=172)&(s_>35)&(v>40)
+    if not pur.any(): return im
+    h[pur]=target
+    s_[pur]=np.clip(s_[pur]*0.8,0,150).astype(np.uint8)
+    hsv[:,:,0]=h.astype(np.uint8)
+    out=im.copy(); out[:,:,:3]=cv2.cvtColor(hsv,cv2.COLOR_HSV2BGR)
     return out
+# curated natural replacement hues (OpenCV 0..179) for crowd sprites whose own clothes are purple/pink
+PURPLE_FIX={'dyn_elderly_woman_back_pointing_up':40,   # purple cardigan -> sage green
+            'mother_purple_dress_with_child':105,      # purple dress -> denim blue
+            'elderly_woman_seated_stool_fan':12,       # -> warm rust
+            'dyn_woman_crosslegged_drinking_iced':90,  # -> teal
+            'girl_pink_cotton_candy':100}              # pink dress -> light blue
 def adult_h(y): return 68.0+0.0601*y
 def P(x,y): return int(round(x*3)),int(round(y*3))
 
@@ -108,7 +116,7 @@ FAM=[('F1','F1_baba_tiedye','Baba (rainbow tie-dye Mickey tee, pizza slice)',(70
      ('F2','F2_mimi_tiedye','Mimi / Lori (tie-dye Mickey tee, park map)',(905,300),0.93),
      ('F3','F3_jeff_tiedye','Jeff (tie-dye Mickey tee, pointing up)',(950,312),1.0),
      ('F4','F4_meagan_tiedye','Meagan (tie-dye Mickey tee, LEGO bag)',(560,400),0.85),
-     ('F5','F5_hannah_tiedye','Hannah (tie-dye Mickey tee, snack)',(470,665),0.82),
+     ('F5','F5_hannah_tiedye','Hannah (tie-dye Mickey tee, snack)',(612,641),0.82),
      ('F6','F6_alex_tiedye','Alex (tie-dye Mickey tee, toy lightsaber)',(330,640),0.765),
      ('F7','F7_joey_tiedye','Joey (tie-dye Mickey tee, iced coffee)',(850,630),0.985),
      ('F8','F8_jon_tiedye','Jon (tie-dye Mickey tee, laughing)',(884,646),0.985),
@@ -190,30 +198,61 @@ for n,xy,r in PROPS:
     if os.path.exists(f): place_fixed(f,n,xy,r,'item')
     else: warn.append(('MISSING PROP',n))
 
-# ---------- crowd ----------
-BAD=('seated','crosslegged','kneeling','tumbling','yoga','climbing','stool')
-crowd=[(os.path.basename(f)[:-4],load(f)) for f in sorted(glob.glob(KIT+'sprites/crowd/*.png')) if not any(k in f for k in BAD)]
-crowd=crowd+[c for c in crowd if c[0].startswith('dyn_')]
+# ---------- crowd (v2: doubled pool, natural colours, anti-clone rules) ----------
+# Full shared crowd pool (61 unique: 29 original + 32 crowd_new_*), natural colours only.
+crowd=[(os.path.basename(f)[:-4],naturalize_purple(load(f),PURPLE_FIX.get(os.path.basename(f)[:-4]))) for f in sorted(glob.glob(KIT+'sprites/crowd/*.png'))]
+CAP_DEFAULT=4
+CAPS={'dyn_elderly_woman_back_pointing_up':1,   # the purple-cardigan pointing grandma: at most once
+      'mother_purple_dress_with_child':2,'grandma_sunhat_map':3}
+MIN_SAME_DIST=900   # 4K px between two instances of the same base sprite
 ys,xs=np.nonzero(walk[::4,::4]); pts=np.stack([xs*4,ys*4],1)
-SHIFTS=[0,0,0,0,8,170,162,14,110,128,140]
-last={}; n=0; fails=0
-while n<NCROWD and fails<40000:
-    name,im=crowd[rng.randrange(len(crowd))]
-    x,y=pts[nrng.integers(len(pts))]; x,y=int(x),int(y); r=adult_h(y)*0.25
-    if y>H-6 or y<200 or not free(x,y,r,3): fails+=1; continue
-    if any((px-x)**2+(py-y)**2<240**2 for px,py in last.get(name,[])): fails+=1; continue
-    shift=rng.choice(SHIFTS); sat=rng.choice([0.85,0.9,0.95,1.0])
-    ratio=(man.get(name+'.png',{}).get('height_ratio') or 1.0)*rng.uniform(0.94,1.05)
-    rc=recolor(im,shift,sat); flip=rng.random()<0.5
-    th=max(12,int(round(adult_h(y)*ratio))); w=int(round(rc.shape[1]*th/rc.shape[0]))
-    if hits_pre([x-w//2,y-th,x-w//2+w,y]): fails+=1; continue
-    CURY[0]=y
-    if hits_placed([x-w//2,y-th,x-w//2+w,y],0.35): fails+=1; continue
-    # don't crowd the key targets too tightly
-    put(name,rc,x,y,ratio,flip=flip)
-    occupied.append((x,y,r)); last.setdefault(name,[]).append((x,y)); n+=1
-print('crowd placed',n,'total pasted',len(placed))
-
+# keep the foreground in front of Alex (F6), Hannah (F5) and Peter Parker (S_peter) clear
+CLEAR_IDS=('F6','F5','S_peter')
+clear_boxes=[]
+for q in placed:
+    if q.get('id') in CLEAR_IDS:
+        b=pbox(q); clear_boxes.append((q['id'],b,q['y']))
+def blocks_clear(box,y):
+    for cid,b,fy in clear_boxes:
+        if y<=fy-6: continue   # behind the target: fine
+        ix=max(0,min(box[2],b[2]+8)-max(box[0],b[0]-8)); iy=max(0,min(box[3],b[3])-max(box[1],b[1]))
+        if ix>0 and iy>0: return True
+    return False
+# Chinese Theatre side-wing roofs / upper ledges: never stand crowd there (4K boxes)
+NO_STAND=[(1450,560,1780,800),(2300,560,2560,800)]
+def on_ledge(x,y):
+    return any(x0<=x<=x1 and y0<=y<=y1 for x0,y0,x1,y1 in NO_STAND)
+uses={}; spots={}; n=0; fails=0
+order=[]
+while n<NCROWD and fails<200000:
+    # least-used-first with random tie-break -> every unique sprite gets used before repeats pile up
+    if not order:
+        order=[c for c in crowd if uses.get(c[0],0)<CAPS.get(c[0],CAP_DEFAULT)]
+        if not order: break
+        mn=min(uses.get(c[0],0) for c in order); order=[c for c in order if uses.get(c[0],0)==mn]
+        rng.shuffle(order)
+    name,im=order.pop()
+    placed_ok=False
+    for _try in range(60):
+        x,y=pts[nrng.integers(len(pts))]; x,y=int(x),int(y); r=adult_h(y)*0.25
+        if y>H-6 or y<200 or not free(x,y,r,3): continue
+        if on_ledge(x,y): continue
+        if any((px-x)**2+(py-y)**2<MIN_SAME_DIST**2 for px,py in spots.get(name,[])): continue
+        ratio=(man.get(name+'.png',{}).get('height_ratio') or 1.0)*rng.uniform(0.94,1.05)
+        th=max(12,int(round(adult_h(y)*ratio))); w=int(round(im.shape[1]*th/im.shape[0]))
+        box=[x-w//2,y-th,x-w//2+w,y]
+        if hits_pre(box): continue
+        CURY[0]=y
+        if hits_placed(box,0.35): continue
+        if blocks_clear(box,y): continue
+        k=uses.get(name,0)
+        flip=(k%2==1) if rng.random()<0.85 else (k%2==0)   # alternate mirroring on repeats
+        put(name,im,x,y,ratio,flip=flip)
+        placed[-1]['flip']=flip
+        occupied.append((x,y,r)); spots.setdefault(name,[]).append((x,y)); uses[name]=k+1; n+=1
+        placed_ok=True; break
+    if not placed_ok: fails+=1
+print('crowd placed',n,'total pasted',len(placed),'unique crowd sprites used',len(uses),'max repeats',max(uses.values()))
 # ---------- render ----------
 def render(canvas):
     for p in sorted(placed,key=lambda p:p['y']):
@@ -262,7 +301,8 @@ json.dump(dict(spread='03-hollywood-studios',version='sprite-proof-v1',image='hs
   note='Boxes [x1,y1,x2,y2] in 4K pixels (box_norm = fractions of width/height), written from the actual placements; occluded parts are excluded from a box. F1-F9 are the Modell family in matching rainbow tie-dye Mickey tees (F9 = Pretzel with tie-dye bandana). S_* are the Hollywood Studios MCU specials. preplaced lists the 44 Star Wars / Droid / Toy Story figures already painted into the background.',
   targets=targets,preplaced=prel,
   counts=dict(Counter(p['kind'] for p in placed),preplaced=len(pre)),
-  total_sprites_pasted=len(placed),total_sprites_including_preplaced=len(placed)+len(pre),
+  total_sprites_pasted=len(placed),
+  crowd_variety=dict(unique_crowd_pool=len(crowd),unique_crowd_used=len(uses),max_repeats_per_crowd_sprite=max(uses.values()),uses_per_crowd_sprite=dict(sorted(uses.items(),key=lambda kv:-kv[1])),min_same_sprite_distance_px=MIN_SAME_DIST,crowd_recolor='natural colours only; no hue rotation; purple/pink cloth pixels remapped to curated natural hues'),total_sprites_including_preplaced=len(placed)+len(pre),
   figures=[dict(sprite=p['name'],kind=p['kind'],box=p['box'],foot=[p['x'],p['y']]) for p in sorted(placed,key=lambda p:p['y'])]),open(OUT+'/answer_key.json','w'),indent=1)
 ks=canvas.copy()
 for t in targets:

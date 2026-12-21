@@ -1,0 +1,263 @@
+# Tomorrowland sprite-v2 compositor
+import cv2, numpy as np, json, glob, os, random, sys
+from collections import Counter
+WD='/workspace/tl-work'
+EX=WD+'/ex'
+BG=WD+'/tomorrowland_blank_bg_4k.png'
+OUT=sys.argv[1] if len(sys.argv)>1 else WD+'/out'
+os.makedirs(OUT,exist_ok=True)
+SEED=int(sys.argv[2]) if len(sys.argv)>2 else 7
+rng=random.Random(SEED)
+bg=cv2.imread(BG); H,W=bg.shape[:2]
+walk=cv2.imread(WD+'/walk7.png',0)>0
+
+def load(p):
+    im=cv2.imread(p,cv2.IMREAD_UNCHANGED)
+    if im.shape[2]==3: im=np.dstack([im,np.full(im.shape[:2],255,np.uint8)])
+    a=im[:,:,3]; ys,xs=np.nonzero(a>20)
+    return im[ys.min():ys.max()+1, xs.min():xs.max()+1].copy()
+def adult_h(y):
+    # perspective: ~95 px at y=1000, ~200 px at y=2100
+    return 95.0+0.095*(y-1000)
+
+placed=[]
+def put(name, im, x, y, ratio=1.0, flip=False, kind='crowd', tid=None, label=None, hpx=None, shadow=True, anchor='feet'):
+    th=hpx if hpx else max(12,int(round(adult_h(y)*ratio)))
+    sc=th/im.shape[0]
+    s=cv2.resize(im,(max(4,int(round(im.shape[1]*sc))),th),interpolation=cv2.INTER_AREA)
+    if flip: s=np.ascontiguousarray(s[:,::-1])
+    p=dict(name=name,im=s,x=int(x),y=int(y),kind=kind,id=tid,label=label,shadow=shadow,anchor=anchor)
+    placed.append(p); return p
+def pbox(p):
+    h,w=p['im'].shape[:2]
+    return [p['x']-w//2,p['y']-h,p['x']-w//2+w,p['y']]
+
+# ---------- special foreground restorations (applied after all sprites) ----------
+restore=[]  # masks where original background is redrawn on top
+def car_fg_mask():
+    fg=np.zeros((H,W),np.uint8)
+    poly=np.array([
+     (3048,1428),(3060,1436),(3080,1444),(3110,1454),(3145,1466),(3175,1478),(3200,1490),(3210,1500),
+     (3215,1560),(3180,1575),(3100,1560),(3040,1520),(3035,1460)],np.int32)
+    cv2.fillPoly(fg,[poly],255)
+    seat=np.array([(3158,1462),(3170,1456),(3195,1460),(3212,1472),(3210,1515),(3190,1522),(3162,1510),(3155,1485)],np.int32)
+    cv2.fillPoly(fg,[seat],255)
+    return fg
+
+# ---------- FAMILY ----------
+F={}
+F['F1']=put('baba_doc_brown',load(EX+'/famC_00.png'),1250,1100,1.0,kind='family',tid='F1',label='Baba (Doc Brown)')
+F['F2']=put('mimi_hoverboard',load(EX+'/famB_03.png'),3150,1042,1.05,kind='family',tid='F2',label='Mimi on hoverboard to TRON',shadow=False)
+# Jeff & Meagan seated in PeopleMover: fixed pixel heights, tops anchored
+jf=load(EX+'/famB_00.png'); mf=load(EX+'/famB_01.png')
+F['F3']=put('jeff_peoplemover',jf,3110,1348+150,kind='family',tid='F3',label='Jeff (PeopleMover)',hpx=150,shadow=False,anchor='top')
+F['F4']=put('meagan_peoplemover',mf,3172,1352+142,kind='family',tid='F4',label='Meagan (PeopleMover)',hpx=142,shadow=False,anchor='top')
+restore.append(car_fg_mask())
+F['F5']=put('hannah',load(EX+'/pmh_01.png'),1560,1860,0.98,kind='family',tid='F5',label='Hannah')
+put('princess_parade',load(EX+'/pr_00.png'),1560+330,1872,0.98,kind='special',label='Princess parade')
+F['F6']=put('alex',load(EX+'/famS_alex.png'),900,1760,0.82,kind='family',tid='F6',label='Alex')
+put('robot_herbie',load(EX+'/sp_11.png'),1010,1770,0.8,kind='special',label='Robot')
+F['F7']=put('joey',load(EX+'/famS_joey.png'),560,1960,1.0,kind='family',tid='F7',label='Joey')
+F['F8']=put('jon',load(EX+'/famS_jon.png'),720,1975,1.0,kind='family',tid='F8',label='Jon')
+F['F9']=put('pretzel',load(EX+'/famS_pretzel.png'),640,2060,0.62,kind='family',tid='F9',label='Pretzel')
+# Ffej cameo + OFF box
+ff=put('ffej_evil_jeff',load(EX+'/ff_00.png'),1875,1395,kind='cameo',tid='E1',label='Ffej (Evil Jeff engineer)',hpx=180)
+put('off_control_box',load(WD+'/off_box11.png'),1815,1393,kind='prop',hpx=117)
+
+# ---------- BONUS ITEMS ----------
+BON='/workspace/wb-tomorrowland-work/kits/epcot-sprite-kit/sprites/bonus/'
+items=[('B1','donut',"Pretzel's pink donut",(860,2040),0.20),
+       ('B2','wand',"Alex's star wand",(1062,1712),0.28),
+       ('B3','shoes_mirror','Dance shoes & compact',(2150,1900),0.22),
+       ('B4','vacuum',"Mimi's mini vacuum",(1330,1560),0.22),
+       ('B5','airpods',"Baba's AirPods",(1400,1240),0.20),
+       ('B6a','pizza','Pizza slice',(1760,1700),0.22),
+       ('B6b','pizza','Pizza slice',(2500,1960),0.22),
+       ('B6c','pizza','Pizza slice',(420,1560),0.22)]
+for tid,f,label,(x,y),r in items:
+    put(f,load(BON+f+'.png'),x,y,r,kind='item',tid=tid,label=label)
+
+# ---------- BENCH SITTERS & PEOPLEMOVER RIDERS ----------
+def poly_mask(polys):
+    m=np.zeros((H,W),np.uint8)
+    for p in polys: cv2.fillPoly(m,[np.array(p,np.int32)],255)
+    return m
+# sitters: (sprite, feet_x, feet_y, pixel_height, flip, bench_front_polys restored on top)
+SITTERS=[
+ ('sit_01',172,1590,92,False,[[(140,1562),(236,1564),(246,1572),(244,1586),(150,1588),(138,1576)]]),
+ ('sit_03',214,1592,92,True, [[(140,1562),(236,1564),(246,1572),(244,1586),(150,1588),(138,1576)]]),
+ ('sit_07',312,1600,92,False,[[(280,1570),(368,1568),(382,1576),(378,1592),(286,1594),(272,1582)]]),
+ ('sit_09',350,1601,92,True, [[(280,1570),(368,1568),(382,1576),(378,1592),(286,1594),(272,1582)]]),
+ ('sit_00',905,1452,80,False,[[(884,1434),(958,1422),(990,1428),(990,1440),(960,1448),(890,1456),(882,1446)]]),
+ ('sit_04',1046,1456,78,False,[[(1032,1432),(1074,1426),(1098,1432),(1096,1446),(1056,1454),(1032,1450)]]),
+]
+for n,x,y,h,fl,polys in SITTERS:
+    put(n,load(EX+f'/{n}.png'),x,y,kind='sitter',hpx=h,flip=fl,shadow=False)
+    restore.append(poly_mask(polys))
+# riders in other PeopleMover cars: (sprite, center_x, bottom_y, pixel_height, flip, car-body fg polys)
+RIDERS=[
+ ('ride_04',2962,1366,70,False,[]),
+ ('ride_02',3010,1370,68,True, []),
+ ('ride_07',2722,1272,62,False,[]),
+ ('ride_09',2762,1276,60,True, []),
+ ('ride_01',2592,1228,52,False,[]),
+ ('ride_06',2172,1094,44,True, []),
+ ('ride_10',2214,1096,42,False,[]),
+]
+for n,x,y,h,fl,polys in RIDERS:
+    put(n,load(EX+f'/{n}.png'),x,y,kind='rider',hpx=h,flip=fl,shadow=False)
+
+# ---------- CROWD ----------
+import json as _json
+from mixin_tl import apply_mixins
+NAT='/workspace/wb-tomorrowland-work/kits/epcot-sprite-kit/sprites/crowd/'
+CROWD_BAN={'dyn_kid_tumbling_side','elderly_woman_seated_stool_fan','dyn_man_seated_sideways_eating_sandwich',
+  'crowd_pack2_56_senior_man_safari_vest_camp_stool_side','dyn_woman_crosslegged_drinking_iced','dyn_woman_tree_yoga_side',
+  'crowd_pack2_32_kid_striped_bucket_hat_sitting_popcorn_3q','crowd_new_kid_orange_tee_crosslegged_toy',
+  'dyn_teen_boy_walking_left_eating_icecream','crowd_pack2_54_icecream_server_striped_shirt_scoop_side',
+  'crowd_new_custodian_white_uniform_sweeping','crowd_new_boy_red_cap_mickey_ice_cream'}
+hr={}
+def _walkm(o):
+    if isinstance(o,dict):
+        if 'path' in o and '/crowd/' in o['path']: hr[os.path.basename(o['path'])[:-4]]=o.get('height_ratio') or 1.0
+        for v in o.values(): _walkm(v)
+    elif isinstance(o,list):
+        for v in o: _walkm(v)
+_walkm(_json.load(open('/workspace/wb-tomorrowland-work/kits/epcot-sprite-kit/manifest.json')))
+# sprite record: name, im, ratio, cap, natural, base
+SPR={}
+for f in sorted(glob.glob(NAT+'*.png')):
+    b=os.path.basename(f)[:-4]
+    if b in CROWD_BAN: continue
+    SPR['nat_'+b]=dict(im=load(f),ratio=hr.get(b,1.0),cap=2,natural=True,base='nat_'+b)
+CUSTOM_CAP1={'cr_01','cr_02','cr_03','sp_00','sp_01','sp_08','sp_09','sp_10'}
+CUSTOM_RATIO={'cr_00':0.7,'cr_08':0.6,'mo_02':0.7,'sp_00':0.9,'sp_01':0.45}
+for pre in ['cr','mo','sp']:
+    for f in sorted(glob.glob(EX+f'/{pre}_*.png')):
+        b=os.path.basename(f)[:-4]
+        if b in ('sp_02','sp_03','sp_04','sp_05','sp_06','sp_07','sp_11'): continue
+        SPR[b]=dict(im=load(f),ratio=CUSTOM_RATIO.get(b,1.0),cap=1 if b in CUSTOM_CAP1 else 2,natural=False,base=b)
+for b in ['sit_06','sit_08','sit_10']:
+    SPR[b]=dict(im=load(EX+f'/{b}.png'),ratio=1.0,cap=2,natural=False,base=b)
+POOL=list(SPR)
+print('crowd pool unique',len(POOL),'natural',sum(SPR[n]['natural'] for n in POOL))
+
+def feet_ok(x,y,hw):
+    hw=max(5,int(hw))
+    for dx in np.linspace(-hw,hw,5):
+        for dy in (0,-4,-8,-12):
+            xx=int(round(x+dx)); yy=int(round(y+dy))
+            if not(0<=xx<W and 0<=yy<H) or not walk[yy,xx]: return False
+    for dx in np.linspace(-hw,hw,3):
+        for dy in (4,8):
+            xx=int(round(x+dx)); yy=int(round(y+dy))
+            if not(0<=xx<W and 0<=yy<H) or not walk[yy,xx]: return False
+    return True
+def boxes_overlap(a,b,m=0):
+    return not (a[2]+m<=b[0] or b[2]+m<=a[0] or a[3]+m<=b[1] or b[3]+m<=a[1])
+NCROWD=int(os.environ.get('NCROWD','262'))
+MIN_SAME_DIST=950
+OV=float(os.environ.get('OV','0.16'))
+MIX_FRAC=0.26
+ys,xs=np.nonzero(walk)
+mr=random.Random(SEED+100)
+MIX_COMBOS=[['helmet'],['antenna'],['ears'],['glasses'],['visor'],['jetpack'],['handheld'],['headphones'],
+            ['helmet','jetpack'],['antenna','glasses'],['ears','handheld'],['visor','jetpack'],['glasses','handheld'],['antenna','handheld'],['ears','jetpack'],['helmet','handheld']]
+uses=Counter(); spots={}; placed_c=0; nat_placed=0; mixed_n=0; fails=0
+nat_names=[n for n in POOL if SPR[n]['natural']]
+order=[]
+os.makedirs(WD+'/mix',exist_ok=True)
+while placed_c<NCROWD and fails<4000:
+    if not order:
+        order=[n for n in POOL if uses[SPR[n]['base']]<SPR[n]['cap']]
+        if not order: break
+        mn=min(uses[SPR[n]['base']] for n in order); order=[n for n in order if uses[SPR[n]['base']]==mn]; rng.shuffle(order)
+    name=order.pop(); S=SPR[name]; base=S['base']
+    im=S['im']; mixname=''
+    want_mix = S['natural'] and (mixed_n < MIX_FRAC*max(1,nat_placed+1) + 0.5) and rng.random()<0.6
+    if want_mix:
+        combo=mr.choice(MIX_COMBOS); im=apply_mixins(im,combo,mr); mixname='__'+'+'.join(combo)
+    ok=False
+    for _ in range(120):
+        i=rng.randrange(len(ys)); x=int(xs[i]); y=int(ys[i])
+        if y<1010 or y>H-6: continue
+        ratio=S['ratio']*rng.uniform(0.94,1.04)
+        th=max(12,int(round(adult_h(y)*ratio)))
+        sc=th/S['im'].shape[0]
+        w=int(im.shape[1]*sc); hh=int(im.shape[0]*sc)
+        if not feet_ok(x,y,w*0.30 if not mixname else S['im'].shape[1]*sc*0.3): continue
+        if any((px-x)**2+(py-y)**2<MIN_SAME_DIST**2 for px,py in spots.get(base,[])): continue
+        box=[x-w//2,y-hh,x-w//2+w,y]
+        bad=False
+        for q in placed:
+            qb=pbox(q)
+            if q['kind'] in ('family','item','cameo','prop','special'):
+                if boxes_overlap(box,qb,14): bad=True;break
+            elif q['kind'] in ('sitter','rider'):
+                if boxes_overlap(box,qb,6): bad=True;break
+            else:
+                ix=max(0,min(box[2],qb[2])-max(box[0],qb[0])); iy=max(0,min(box[3],qb[3])-max(box[1],qb[1]))
+                if ix*iy>OV*(box[2]-box[0])*(box[3]-box[1]): bad=True;break
+                # keep heads of nearer figures from covering farther figures' faces badly: ok
+        if bad: continue
+        p=put(name+mixname,im,x,y,ratio=th/im.shape[0]*im.shape[0]/ (adult_h(y)) ,flip=rng.random()<0.5,kind='crowd',hpx=hh)
+        p['base']=base; p['natural']=S['natural']; p['mixed']=bool(mixname)
+        uses[base]+=1; spots.setdefault(base,[]).append((x,y)); placed_c+=1
+        if S['natural']: nat_placed+=1
+        if mixname: mixed_n+=1
+        ok=True; break
+    if not ok: fails+=1
+print('crowd placed',placed_c,'fails',fails,'unique base used',len(uses),'max repeats',max(uses.values()),
+      'natural placed',nat_placed,'mixed',mixed_n, 'mix frac of natural', round(mixed_n/max(1,nat_placed),3))
+print('repeats hist',Counter(uses.values()))
+# ---------- RENDER ----------
+canvas=bg.copy()
+for p in sorted(placed,key=lambda p:p['y']):
+    s=p['im']; h,w=s.shape[:2]; x0=p['x']-w//2; y0=p['y']-h
+    if p['shadow']:
+        rx,ry=int(w*0.34)+2,max(3,int(h*0.045))
+        sh=np.zeros((H,W),np.float32)
+        cv2.ellipse(sh,(p['x']+int(w*0.05),p['y']-1),(rx,ry),0,0,360,0.34,-1,cv2.LINE_AA)
+        sh=cv2.GaussianBlur(sh,(0,0),max(1.5,h*0.02))
+        canvas=(canvas*(1-sh[:,:,None])).astype(np.uint8)
+    cx0,cy0,cx1,cy1=max(0,x0),max(0,y0),min(W,x0+w),min(H,y0+h)
+    sub=s[cy0-y0:cy1-y0,cx0-x0:cx1-x0].astype(np.float32)
+    a=cv2.GaussianBlur(sub[:,:,3]/255.,(0,0),0.5)
+    reg=canvas[cy0:cy1,cx0:cx1]
+    canvas[cy0:cy1,cx0:cx1]=(reg*(1-a[:,:,None])+sub[:,:,:3]*a[:,:,None]).astype(np.uint8)
+for m in restore:
+    canvas[m>0]=bg[m>0]
+# visible boxes
+for p in placed:
+    s=p['im']; h,w=s.shape[:2]; x0=p['x']-w//2; y0=p['y']-h
+    a=s[:,:,3]>40
+    for m in restore:
+        mm=m[max(0,y0):y0+h, max(0,x0):x0+w]
+        a[:mm.shape[0],:mm.shape[1]] &= ~(mm>0)
+    yy,xx=np.nonzero(a)
+    if len(xx): p['box']=[int(x0+xx.min()),int(y0+yy.min()),int(x0+xx.max()+1),int(y0+yy.max()+1)]
+    else: p['box']=pbox(p)
+cv2.imwrite(OUT+'/tomorrowland_sprite_v2_4k.png',canvas)
+cv2.imwrite(OUT+'/tomorrowland_v2_full.png',cv2.resize(canvas,(1920,1080),interpolation=cv2.INTER_AREA))
+
+def norm(b): return [round(b[0]/W,4),round(b[1]/H,4),round(b[2]/W,4),round(b[3]/H,4)]
+targets=[]; extra=[]
+for p in placed:
+    if not p['id']: continue
+    cat={'family':'family','item':'bonus_item','cameo':'cameo'}[p['kind']]
+    t=dict(id=p['id'],category=cat,name=p['label'],sprite=p['name'],box=p['box'],box_norm=norm(p['box']),foot=[p['x'],p['y']])
+    (extra if p['kind']=='cameo' else targets).append(t)
+order=['F1','F2','F3','F4','F5','F6','F7','F8','F9','B1','B2','B3','B4','B5','B6a','B6b','B6c']
+targets=sorted(targets,key=lambda t:order.index(t['id']))
+json.dump(dict(spread='magic-kingdom-tomorrowland',version='sprite-v2',image='tomorrowland_sprite_v2_4k.png',width=W,height=H,
+  note='Boxes [x1,y1,x2,y2] in 4K pixels. F9 = Pretzel. E1 = Ffej cameo (Odlaw-style Evil Jeff engineer by the PeopleMover station).',
+  targets=targets,extra_targets=extra,counts=dict(Counter(p['kind'] for p in placed)),
+  crowd_variety=dict(unique_crowd_pool=len(POOL),unique_crowd_used=len(uses),max_repeats_per_crowd_sprite=max(uses.values()),min_same_sprite_distance_px=MIN_SAME_DIST,
+     natural_crowd_placed=nat_placed,natural_with_retro_mixins=mixed_n,mixin_fraction_of_natural=round(mixed_n/max(1,nat_placed),3),repeats_histogram={str(k):v for k,v in Counter(uses.values()).items()}),total_sprites_pasted=len(placed),
+  figures=[dict(sprite=p['name'],kind=p['kind'],box=p['box'],foot=[p['x'],p['y']]) for p in sorted(placed,key=lambda p:p['y'])]),open(OUT+'/answer_key.json','w'),indent=1)
+ks=canvas.copy()
+for t in targets+extra:
+    b=t['box']; cv2.rectangle(ks,(b[0]-6,b[1]-6),(b[2]+6,b[3]+6),(255,0,255),4); cv2.putText(ks,t['id'],(b[0]-6,b[1]-14),cv2.FONT_HERSHEY_SIMPLEX,1.2,(255,0,255),4)
+cv2.imwrite(OUT+'/keysheet.jpg',cv2.resize(ks,(1920,1080),interpolation=cv2.INTER_AREA),[cv2.IMWRITE_JPEG_QUALITY,85])
+print('targets',len(targets),'extra',len(extra), dict(Counter(p['kind'] for p in placed)))
+for t in targets+extra: print(t['id'],t['box'],t['foot'])

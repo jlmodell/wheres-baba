@@ -50,6 +50,34 @@
       "poster": "print/final/magic-kingdom_36x24_poster.jpg"
     },
     {
+      "slug": "magic-kingdom-tomorrowland",
+      "title": "Magic Kingdom: Tomorrowland",
+      "order": 5,
+      "status": "draft",
+      "image": "spreads/05-magic-kingdom-tomorrowland/sprite-proof-v2/tomorrowland_sprite_v2_4k.png",
+      "key": "spreads/05-magic-kingdom-tomorrowland/sprite-proof-v2/answer_key.json",
+      "names": {
+        "F1": "Baba",
+        "F2": "Mimi",
+        "F3": "Jeff",
+        "F4": "Meagan",
+        "F5": "Hannah",
+        "F6": "Alex",
+        "F7": "Joey",
+        "F8": "Jon",
+        "F9": "Pretzel",
+        "B1": "Pretzel's pink donut",
+        "B2": "Alex's magic wand",
+        "B3": "Dance shoes & compact",
+        "B4": "Mimi's mini vacuum",
+        "B5": "Baba's AirPods",
+        "B6a": "Pizza slice 1",
+        "B6b": "Pizza slice 2",
+        "B6c": "Pizza slice 3",
+        "E1": "Ffej (Evil Jeff engineer)"
+      }
+    },
+    {
       "slug": "animal-kingdom",
       "title": "Animal Kingdom",
       "order": 2,

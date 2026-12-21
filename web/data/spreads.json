@@ -950,9 +950,9 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/magic-kingdom-tomorrowland/full-9c6y2yo.webp",
-    "mid": "/spreads/magic-kingdom-tomorrowland/mid-9c6y2yo.webp",
-    "thumb": "/spreads/magic-kingdom-tomorrowland/thumb-9c6y2yo.webp",
+    "full": "/spreads/magic-kingdom-tomorrowland/full-99zv2yo.webp",
+    "mid": "/spreads/magic-kingdom-tomorrowland/mid-99zv2yo.webp",
+    "thumb": "/spreads/magic-kingdom-tomorrowland/thumb-99zv2yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -1038,7 +1038,7 @@
         "name": "Joey",
         "hint": null,
         "box": [
-          529,
+          538,
           1764,
           591,
           1960

@@ -278,6 +278,27 @@ for p in sorted(placed,key=lambda p:p['y']):
     canvas[cy0:cy1,cx0:cx1]=(reg*(1-a[:,:,None])+sub[:,:,:3]*a[:,:,None]).astype(np.uint8)
 for m in restore:
     canvas[m>0]=bg[m>0]
+# ---------- foreground globe lamp posts (bottom-right & bottom-left) ----------
+# Pixel-tight occluder masks traced on tomorrowland_blank_bg_4k.png (globe + blue band +
+# collar + pole + base). Any sprite whose feet are above the lamp base bottom stands
+# behind the lamp, so the lamp's background pixels are restored on top of it.
+LAMP_OCCLUDERS=[  # (mask file, lamp_base_y = bottom of the lamp base)
+    ('lamp_occ_br.png',2160),
+    ('lamp_occ_bl.png',2143),
+]
+LAMP_MASKS={fn:cv2.imread(WD+'/'+fn,0) for fn,_ in LAMP_OCCLUDERS}
+for fn,lamp_base_y in LAMP_OCCLUDERS:
+    lm=LAMP_MASKS[fn]
+    if lm is None: raise FileNotFoundError(fn)
+    # only sprites standing behind this lamp (foot_y < lamp_base_y) get occluded by it;
+    # nothing is drawn after this step, so sprites with foot_y >= lamp_base_y stay in front.
+    behind=np.zeros((H,W),bool)
+    for p in placed:
+        if p['y']<lamp_base_y:
+            s_=p['im']; h,w=s_.shape[:2]; x0=max(0,p['x']-w//2); y0=max(0,p['y']-h)
+            behind[y0:p['y'],x0:p['x']-w//2+w]=True
+    sel=(lm>0)&behind
+    canvas[sel]=bg[sel]
 # visible boxes
 for p in placed:
     s=p['im']; h,w=s.shape[:2]; x0=p['x']-w//2; y0=p['y']-h
@@ -285,6 +306,11 @@ for p in placed:
     for m in restore:
         mm=m[max(0,y0):y0+h, max(0,x0):x0+w]
         a[:mm.shape[0],:mm.shape[1]] &= ~(mm>0)
+    for fn,lamp_base_y in LAMP_OCCLUDERS:
+        if p['y']<lamp_base_y:
+            lm=LAMP_MASKS[fn]
+            mm=lm[max(0,y0):y0+h, max(0,x0):x0+w]
+            a[:mm.shape[0],:mm.shape[1]] &= ~(mm>0)
     yy,xx=np.nonzero(a)
     if len(xx): p['box']=[int(x0+xx.min()),int(y0+yy.min()),int(x0+xx.max()+1),int(y0+yy.max()+1)]
     else: p['box']=pbox(p)

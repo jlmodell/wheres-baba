@@ -144,13 +144,13 @@
    "name": "Joey",
    "sprite": "joey",
    "box": [
-    529,
+    538,
     1764,
     591,
     1960
    ],
    "box_norm": [
-    0.1378,
+    0.1401,
     0.8167,
     0.1539,
     0.9074
@@ -2520,7 +2520,7 @@
    "sprite": "nat_crowd_new_girl_overalls_plush_back",
    "kind": "crowd",
    "box": [
-    3128,
+    3141,
     1829,
     3194,
     1955
@@ -2548,7 +2548,7 @@
    "sprite": "joey",
    "kind": "family",
    "box": [
-    529,
+    538,
     1764,
     591,
     1960
@@ -3024,7 +3024,7 @@
    "sprite": "nat_dyn_woman_walking_right_drinking_bottle",
    "kind": "crowd",
    "box": [
-    3108,
+    3124,
     1946,
     3231,
     2151

@@ -47,21 +47,21 @@ def car_fg_mask():
 # ---------- FAMILY ----------
 F={}
 F['F1']=put('baba_doc_brown',load(EX+'/famC_00.png'),1250,1100,1.0,kind='family',tid='F1',label='Baba (Doc Brown)')
-F['F2']=put('mimi_hoverboard',load(EX+'/famB_03.png'),3150,1042,1.05,kind='family',tid='F2',label='Mimi on hoverboard to TRON',shadow=False)
+F['F2']=put('mimi_hoverboard',load(EX+'/mimi_a.png'),3150,1046,1.05,hpx=112,kind='family',tid='F2',label='Mimi on hoverboard to TRON',shadow=False)
 # Jeff & Meagan seated in PeopleMover: fixed pixel heights, tops anchored
-jf=load(EX+'/famB_00.png'); mf=load(EX+'/famB_01.png')
-F['F3']=put('jeff_peoplemover',jf,3110,1348+150,kind='family',tid='F3',label='Jeff (PeopleMover)',hpx=150,shadow=False,anchor='top')
-F['F4']=put('meagan_peoplemover',mf,3172,1352+142,kind='family',tid='F4',label='Meagan (PeopleMover)',hpx=142,shadow=False,anchor='top')
+jf=load(EX+'/jeff_a.png'); mf=load(EX+'/famB_01.png')
+F['F3']=put('jeff_peoplemover',jf,3106,1464,kind='family',tid='F3',label='Jeff (PeopleMover)',hpx=104,shadow=False,anchor='top')
+F['F4']=put('meagan_peoplemover',mf,3168,1466,kind='family',tid='F4',label='Meagan (PeopleMover)',hpx=98,shadow=False,anchor='top')
 restore.append(car_fg_mask())
 F['F5']=put('hannah',load(EX+'/pmh_01.png'),1560,1860,0.98,kind='family',tid='F5',label='Hannah')
 put('princess_parade',load(EX+'/pr_00.png'),1560+330,1872,0.98,kind='special',label='Princess parade')
 F['F6']=put('alex',load(EX+'/famS_alex.png'),900,1760,0.82,kind='family',tid='F6',label='Alex')
-put('robot_herbie',load(EX+'/sp_11.png'),1010,1770,0.8,kind='special',label='Robot')
+put('robot_breakdance',load(EX+'/robot_a.png'),1032,1782,0.8,hpx=112,kind='special',label='Robot')
 F['F7']=put('joey',load(EX+'/famS_joey.png'),560,1960,1.0,kind='family',tid='F7',label='Joey')
 F['F8']=put('jon',load(EX+'/famS_jon.png'),720,1975,1.0,kind='family',tid='F8',label='Jon')
 F['F9']=put('pretzel',load(EX+'/famS_pretzel.png'),640,2060,0.62,kind='family',tid='F9',label='Pretzel')
 # Ffej cameo + OFF box
-ff=put('ffej_evil_jeff',load(EX+'/ff_00.png'),1875,1395,kind='cameo',tid='E1',label='Ffej (Evil Jeff engineer)',hpx=180)
+ff=put('ffej_evil_jeff',load(EX+'/ffej_a.png'),1875,1395,kind='cameo',tid='E1',label='Ffej (Evil Jeff engineer)',hpx=180)
 put('off_control_box',load(WD+'/off_box11.png'),1815,1393,kind='prop',hpx=117)
 
 # ---------- BONUS ITEMS ----------
@@ -96,20 +96,54 @@ for n,x,y,h,fl,polys in SITTERS:
     restore.append(poly_mask(polys))
 # riders in other PeopleMover cars: (sprite, center_x, bottom_y, pixel_height, flip, car-body fg polys)
 RIDERS=[
- ('ride_04',2962,1366,70,False,[]),
- ('ride_02',3010,1370,68,True, []),
- ('ride_07',2722,1272,62,False,[]),
- ('ride_09',2762,1276,60,True, []),
- ('ride_01',2592,1228,52,False,[]),
- ('ride_06',2172,1094,44,True, []),
- ('ride_10',2214,1096,42,False,[]),
+ ('ride_04',2958,1372,58,False,[]),
+ ('ride_02',3006,1376,56,True, []),
+ ('ride_07',2716,1256,54,False,[]),
+ ('ride_09',2756,1260,52,True, []),
+ ('ride_01',2594,1214,46,False,[]),
+ ('ride_06',2172,1102,40,True, []),
+ ('ride_10',2212,1104,38,False,[]),
+ # new riders in the empty frontmost car (side window), seated, clipped to window interior
+ ('ride_09',3432,1648,72,False,[]),
+ ('ride_04',3486,1652,74,True, []),
 ]
 for n,x,y,h,fl,polys in RIDERS:
     put(n,load(EX+f'/{n}.png'),x,y,kind='rider',hpx=h,flip=fl,shadow=False)
 
+
+# ---------- PEOPLEMOVER CAR-WINDOW INTERIOR CLIP MASKS ----------
+# For each car: riders may only be visible inside the window-interior polygon(s).
+# Everywhere else inside the car's outer region, the original background (roof canopy,
+# pillars/mullions, lower body wall, track) is restored on top of the riders.
+PM_CLIPS=[
+ # Jeff & Meagan car: windshield + side window interior
+ dict(allow=[[(3068,1382),(3080,1364),(3100,1352),(3130,1350),(3160,1356),(3190,1366),(3208,1378),(3212,1400),(3210,1440),(3206,1478),(3180,1482),(3150,1474),(3110,1462),(3080,1450),(3064,1440),(3060,1410)]],
+      region=[(3010,1310),(3240,1310),(3240,1600),(3010,1600)],
+      fg=[[(3158,1462),(3170,1456),(3195,1460),(3212,1472),(3210,1515),(3190,1522),(3162,1510),(3155,1485)]]),
+ # car behind Jeff & Meagan: front windshield interior
+ dict(allow=[[(2936,1290),(2950,1274),(2972,1266),(3000,1264),(3026,1268),(3040,1278),(3042,1300),(3040,1330),(3038,1352),(3020,1358),(2990,1358),(2960,1352),(2938,1344),(2930,1320),(2930,1300)]],
+      region=[(2880,1215),(3062,1215),(3062,1440),(2880,1440)], fg=[]),
+ # frontmost car: side window interior
+ dict(allow=[[(3392,1558),(3406,1544),(3428,1540),(3456,1544),(3488,1554),(3516,1566),(3526,1576),(3528,1600),(3526,1630),(3520,1646),(3500,1650),(3460,1644),(3414,1632),(3394,1622),(3386,1600),(3386,1574)]],
+      region=[(3340,1490),(3540,1490),(3540,1800),(3340,1800)], fg=[]),
+ # farther cars
+ dict(allow=[[(2682,1188),(2700,1178),(2730,1174),(2760,1178),(2782,1188),(2790,1200),(2792,1225),(2790,1250),(2775,1258),(2740,1258),(2705,1252),(2684,1242),(2678,1220),(2678,1200)]],
+      region=[(2650,1130),(2820,1130),(2820,1320),(2650,1320)], fg=[]),
+ dict(allow=[[(2562,1168),(2576,1159),(2590,1156),(2612,1158),(2626,1165),(2632,1174),(2633,1192),(2632,1210),(2620,1215),(2590,1213),(2566,1208),(2559,1198),(2558,1182)]],
+      region=[(2520,1090),(2660,1090),(2660,1260),(2520,1260)], fg=[]),
+ dict(allow=[[(2156,1064),(2170,1056),(2195,1054),(2218,1058),(2230,1066),(2232,1080),(2230,1100),(2210,1104),(2185,1104),(2160,1100),(2152,1088),(2152,1074)]],
+      region=[(2110,1000),(2250,1000),(2250,1140),(2110,1140)], fg=[]),
+]
+PM_MASKS=[]
+for c in PM_CLIPS:
+    allow=poly_mask(c['allow']); region=poly_mask([c['region']])
+    m=((region>0)&(allow==0)).astype(np.uint8)*255
+    for p in c['fg']: cv2.fillPoly(m,[np.array(p,np.int32)],255)
+    PM_MASKS.append(m); restore.append(m)
+
 # ---------- CROWD ----------
 import json as _json
-from mixin_tl import apply_mixins
+# mixin_tl disabled: no programmatic head/face mixins
 NAT='/workspace/wb-tomorrowland-work/kits/epcot-sprite-kit/sprites/crowd/'
 CROWD_BAN={'dyn_kid_tumbling_side','elderly_woman_seated_stool_fan','dyn_man_seated_sideways_eating_sandwich',
   'crowd_pack2_56_senior_man_safari_vest_camp_stool_side','dyn_woman_crosslegged_drinking_iced','dyn_woman_tree_yoga_side',
@@ -174,9 +208,9 @@ while placed_c<NCROWD and fails<4000:
         mn=min(uses[SPR[n]['base']] for n in order); order=[n for n in order if uses[SPR[n]['base']]==mn]; rng.shuffle(order)
     name=order.pop(); S=SPR[name]; base=S['base']
     im=S['im']; mixname=''
-    want_mix = S['natural'] and (mixed_n < MIX_FRAC*max(1,nat_placed+1) + 0.5) and rng.random()<0.6
+    want_mix = False and S['natural'] and (mixed_n < MIX_FRAC*max(1,nat_placed+1) + 0.5) and rng.random()<0.6
     if want_mix:
-        combo=mr.choice(MIX_COMBOS); im=apply_mixins(im,combo,mr); mixname='__'+'+'.join(combo)
+        combo=mr.choice(MIX_COMBOS); mixname=''  # mixins disabled
     ok=False
     for _ in range(120):
         i=rng.randrange(len(ys)); x=int(xs[i]); y=int(ys[i])

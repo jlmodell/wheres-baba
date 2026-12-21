@@ -10,9 +10,9 @@
     "status": "final",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/magic-kingdom/full-c73y2yo.webp",
-    "mid": "/spreads/magic-kingdom/mid-c73y2yo.webp",
-    "thumb": "/spreads/magic-kingdom/thumb-c73y2yo.webp",
+    "full": "/spreads/magic-kingdom/full-986j2yo.webp",
+    "mid": "/spreads/magic-kingdom/mid-986j2yo.webp",
+    "thumb": "/spreads/magic-kingdom/thumb-986j2yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -20,10 +20,10 @@
         "name": "Baba",
         "hint": null,
         "box": [
-          985,
-          1759,
-          1047,
-          1936
+          983,
+          1763,
+          1045,
+          1940
         ],
         "art": "/cast/F1.webp"
       },
@@ -59,10 +59,10 @@
         "name": "Meagan",
         "hint": null,
         "box": [
-          2686,
-          756,
-          2726,
-          858
+          2703,
+          741,
+          2742,
+          842
         ],
         "art": "/cast/F4.webp"
       },
@@ -85,9 +85,9 @@
         "name": "Alex",
         "hint": null,
         "box": [
-          3243,
+          3247,
           1797,
-          3290,
+          3294,
           1938
         ],
         "art": "/cast/F6.webp"
@@ -124,10 +124,10 @@
         "name": "Pretzel's pink donut",
         "hint": null,
         "box": [
-          823,
-          2012,
-          862,
-          2054
+          937,
+          1929,
+          975,
+          1970
         ],
         "art": "/cast/B1.webp"
       },
@@ -163,10 +163,10 @@
         "name": "Mimi's mini vacuum",
         "hint": null,
         "box": [
-          2588,
-          696,
-          2609,
-          720
+          2645,
+          648,
+          2666,
+          672
         ],
         "art": "/cast/B4.webp"
       },
@@ -176,10 +176,10 @@
         "name": "Baba's AirPods",
         "hint": null,
         "box": [
-          2251,
-          1394,
-          2273,
-          1420
+          2243,
+          1402,
+          2265,
+          1428
         ],
         "art": "/cast/B5.webp"
       },
@@ -202,9 +202,9 @@
         "name": "Pizza slice 2",
         "hint": null,
         "box": [
-          2824,
+          2820,
           948,
-          2845,
+          2841,
           978
         ],
         "art": "/cast/B6.webp"

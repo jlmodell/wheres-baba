@@ -63,14 +63,19 @@ def draw_sprite(canvas, p):
     h, w = s.shape[:2]
     x0 = p['x'] - w // 2
     y0 = p['y'] - h
-    if p['kind'] not in ('item', 'float'):
-        rx, ry = int(w * 0.34) + 2, max(3, int(h * 0.05))
+    if p['kind'] != 'float':
+        if p['kind'] == 'item':
+            rx, ry = max(4, int(w * 0.42) + 1), max(2, int(h * 0.14))
+            opac = 0.32
+        else:
+            rx, ry = int(w * 0.34) + 2, max(3, int(h * 0.05))
+            opac = 0.38
         X0, X1 = max(0, p['x'] - rx * 2), min(W, p['x'] + rx * 2)
         Y0, Y1 = max(0, p['y'] - ry * 4), min(H, p['y'] + ry * 4)
         if X1 > X0 and Y1 > Y0:
             roi = np.zeros((Y1 - Y0, X1 - X0), np.float32)
-            cv2.ellipse(roi, (p['x'] - X0 + int(w * 0.05), p['y'] - Y0 - 1), (rx, ry), 0, 0, 360, 0.38, -1, cv2.LINE_AA)
-            roi = cv2.GaussianBlur(roi, (0, 0), max(1.5, h * 0.02))
+            cv2.ellipse(roi, (p['x'] - X0 + int(w * 0.05), p['y'] - Y0 - 1), (rx, ry), 0, 0, 360, opac, -1, cv2.LINE_AA)
+            roi = cv2.GaussianBlur(roi, (0, 0), max(1.2, h * 0.02))
             canvas[Y0:Y1, X0:X1] = (canvas[Y0:Y1, X0:X1] * (1 - roi[:, :, None])).astype(np.uint8)
     cx0, cy0, cx1, cy1 = max(0, x0), max(0, y0), min(W, x0 + w), min(H, y0 + h)
     if cx1 <= cx0 or cy1 <= cy0:
@@ -126,7 +131,7 @@ def snapw(x, y, name):
 VILLAINS = [
     ('villain_maleficent_staff', (194, 224), 1.12),
     ('villain_hades_flaming_hair', (214, 244), 1.12),
-    ('villain_ursula_tentacles', (248, 270), 1.10),
+    ('villain_ursula_tentacles', (256, 278), 1.10),
     ('villain_jafar_cobra_staff', (290, 290), 1.12),
     ('villain_evil_queen_apple', (334, 312), 1.05),
     ('villain_captain_hook', (382, 304), 1.08),
@@ -174,7 +179,7 @@ ITEMS = [
     ('B1', 'donut', "Pretzel's bitten donut toy", (264, 654), 0.22),
     ('B2', 'wand', "Alex's star wand", (1214, 668), 0.30),
     ('B3', 'shoes_mirror', "Hannah's dance shoes and mirror", (462, 206), 0.20),
-    ('B4', 'vacuum', "Mimi's mini table vacuum", (866, 240), 0.22),
+    ('B4', 'vacuum', "Mimi's mini table vacuum", (885, 224), 0.22),
     ('B5', 'airpods', "Baba's AirPods case", (762, 466), 0.17),
     ('B6a', 'pizza', 'Pizza slice', (405, 396), 0.24),
     ('B6b', 'pizza', 'Pizza slice', (950, 326), 0.24),
@@ -299,10 +304,18 @@ def place_crowd_at(x, y, sp=1.0):
     for name, im in cands:
         if any((px - x) ** 2 + (py - y) ** 2 < MIN_DIST_SQ for px, py in last.get(name, [])):
             continue
+        ratio = (man.get(name + '.png', {}).get('height_ratio') or 1.0) * rng.uniform(0.95, 1.04)
+        th = max(12, int(round(adult_h(y) * ratio)))
+        sw = max(4, int(round(im.shape[1] * (th / im.shape[0]))))
+        # Ensure full foot/stroller width sits on solid walkable pavement (never hanging over moat walls/bushes!)
+        nl = name.lower()
+        fw_frac = 0.38 if any(k in nl for k in ('stroller', 'wheelchair', 'two_kids', 'cart', 'jogger', 'running', 'scooter')) else 0.28
+        hw = max(5, int(round(sw * fw_frac)))
+        if not (on_walk(x - hw, y) and on_walk(x + hw, y) and on_walk(x, max(0, y - 4))):
+            continue
         # Strictly natural tint (no hue rotation!)
         v_sc = rng.choice([0.96, 1.0, 1.0, 1.03])
         s_sc = rng.choice([0.94, 1.0, 1.0, 1.04])
-        ratio = (man.get(name + '.png', {}).get('height_ratio') or 1.0) * rng.uniform(0.95, 1.04)
         put(name, natural_tint(im, v_sc, s_sc), x, y, ratio, flip=rng.random() < 0.5, kind='crowd')
         occupied.append((x, y, r))
         last.setdefault(name, []).append((x, y))

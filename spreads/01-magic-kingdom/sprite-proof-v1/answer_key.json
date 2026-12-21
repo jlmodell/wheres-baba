@@ -11,10 +11,10 @@
    "category": "family",
    "name": "Baba (Dole Whip shirt)",
    "box": [
-    985,
-    1759,
-    1047,
-    1936
+    983,
+    1763,
+    1045,
+    1940
    ],
    "sprites": [
     "baba"
@@ -53,10 +53,10 @@
    "category": "family",
    "name": "Meagan",
    "box": [
-    2686,
-    756,
-    2726,
-    858
+    2703,
+    741,
+    2742,
+    842
    ],
    "sprites": [
     "meagan"
@@ -81,9 +81,9 @@
    "category": "family",
    "name": "Alex",
    "box": [
-    3243,
+    3247,
     1797,
-    3290,
+    3294,
     1938
    ],
    "sprites": [
@@ -124,10 +124,10 @@
    "category": "bonus_item",
    "name": "Pretzel's bitten donut toy",
    "box": [
-    823,
-    2012,
-    862,
-    2054
+    937,
+    1929,
+    975,
+    1970
    ],
    "sprites": [
     "donut"
@@ -166,10 +166,10 @@
    "category": "bonus_item",
    "name": "Mimi's mini table vacuum",
    "box": [
-    2588,
-    696,
-    2609,
-    720
+    2645,
+    648,
+    2666,
+    672
    ],
    "sprites": [
     "vacuum"
@@ -180,10 +180,10 @@
    "category": "bonus_item",
    "name": "Baba's AirPods case",
    "box": [
-    2251,
-    1394,
-    2273,
-    1420
+    2243,
+    1402,
+    2265,
+    1428
    ],
    "sprites": [
     "airpods"
@@ -208,9 +208,9 @@
    "category": "bonus_item",
    "name": "Pizza slice",
    "box": [
-    2824,
+    2820,
     948,
-    2845,
+    2841,
     978
    ],
    "sprites": [
@@ -238,9 +238,9 @@
   "item": 16,
   "special": 61,
   "float": 6,
-  "crowd": 216
+  "crowd": 150
  },
- "total_sprites_pasted": 318,
+ "total_sprites_pasted": 252,
  "preplaced_villains": [
   {
    "sprite": "villain_maleficent_staff.png",
@@ -254,27 +254,27 @@
   {
    "sprite": "villain_hades_flaming_hair.png",
    "box": [
-    618,
-    607,
-    666,
-    732
+    640,
+    655,
+    689,
+    784
    ]
   },
   {
    "sprite": "villain_ursula_tentacles.png",
    "box": [
-    699,
-    685,
-    782,
-    814
+    727,
+    712,
+    810,
+    842
    ]
   },
   {
    "sprite": "villain_jafar_cobra_staff.png",
    "box": [
-    833,
+    831,
     735,
-    908,
+    906,
     870
    ]
   },
@@ -317,10 +317,10 @@
   {
    "sprite": "villain_scar_lion.png",
    "box": [
-    1332,
-    969,
-    1461,
-    1086
+    1267,
+    974,
+    1397,
+    1092
    ]
   },
   {
@@ -335,45 +335,59 @@
  ],
  "figures": [
   {
-   "sprite": "crowd_pack2_06_grandpa_plaid_suspenders_camera_side",
+   "sprite": "crowd_new_girl_yellow_sundress_bubbles",
    "kind": "crowd",
    "box": [
-    2280,
-    453,
-    2329,
+    2278,
+    486,
+    2315,
     552
    ],
    "foot": [
-    2304,
+    2296,
     552
    ]
   },
   {
-   "sprite": "young_man_wheelchair",
+   "sprite": "crowd_pack2_25_boy_orange_polo_tying_shoe_crouch_side",
    "kind": "crowd",
    "box": [
-    1341,
-    464,
-    1396,
-    552
+    2352,
+    511,
+    2385,
+    560
    ],
    "foot": [
-    1368,
-    552
+    2368,
+    560
    ]
   },
   {
-   "sprite": "crowd_pack2_35_college_guy_navy_varsity_pin_lanyard_3q",
+   "sprite": "crowd_pack2_21_boy_explorer_hat_binoculars_3q",
    "kind": "crowd",
    "box": [
-    2333,
-    463,
-    2380,
-    556
+    1370,
+    502,
+    1398,
+    564
    ],
    "foot": [
-    2356,
-    556
+    1384,
+    564
+   ]
+  },
+  {
+   "sprite": "woman_hijab_shopping_bag",
+   "kind": "crowd",
+   "box": [
+    2424,
+    475,
+    2464,
+    568
+   ],
+   "foot": [
+    2444,
+    568
    ]
   },
   {
@@ -381,55 +395,13 @@
    "kind": "special",
    "box": [
     1529,
-    462,
-    1579,
-    564
+    475,
+    1580,
+    578
    ],
    "foot": [
     1554,
-    564
-   ]
-  },
-  {
-   "sprite": "mother_purple_dress_with_child",
-   "kind": "crowd",
-   "box": [
-    2406,
-    478,
-    2458,
-    576
-   ],
-   "foot": [
-    2432,
-    576
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_24_teen_girl_cream_sweater_guidebook_walk_3q",
-   "kind": "crowd",
-   "box": [
-    1271,
-    491,
-    1314,
-    576
-   ],
-   "foot": [
-    1292,
-    576
-   ]
-  },
-  {
-   "sprite": "dyn_girl_running_left_chasing_hat",
-   "kind": "crowd",
-   "box": [
-    1364,
-    502,
-    1452,
-    576
-   ],
-   "foot": [
-    1408,
-    576
+    578
    ]
   },
   {
@@ -447,30 +419,30 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_12_dad_gray_polo_park_map_glasses_3q",
-   "kind": "crowd",
+   "sprite": "cameo_wizard_whitebeard",
+   "kind": "special",
    "box": [
-    1316,
-    484,
-    1364,
+    2304,
+    479,
+    2361,
     588
    ],
    "foot": [
-    1340,
+    2332,
     588
    ]
   },
   {
-   "sprite": "cameo_wizard_whitebeard",
-   "kind": "special",
+   "sprite": "crowd_pack2_48_woman_striped_rugby_jogging_side",
+   "kind": "crowd",
    "box": [
-    2302,
-    483,
-    2359,
+    2378,
+    494,
+    2438,
     592
    ],
    "foot": [
-    2330,
+    2408,
     592
    ]
   },
@@ -489,30 +461,30 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_04_dad_navy_tee_mickey_ice_cream_bars_walk_3q",
+   "sprite": "crowd_pack2_20_girl_yellow_tee_denim_skirt_twirl_side",
    "kind": "crowd",
    "box": [
-    2571,
-    494,
-    2621,
+    1303,
+    532,
+    1345,
     600
    ],
    "foot": [
-    2596,
+    1324,
     600
    ]
   },
   {
-   "sprite": "crowd_pack2_58_chef_hat_apron_pretzel_tray_walk_3q",
+   "sprite": "crowd_pack2_02_mom_sage_dress_pushing_stroller_side",
    "kind": "crowd",
    "box": [
-    2351,
+    2511,
     504,
-    2426,
+    2602,
     612
    ],
    "foot": [
-    2388,
+    2556,
     612
    ]
   },
@@ -545,62 +517,6 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_57_senior_woman_blue_sunshirt_wheeled_tote_side",
-   "kind": "crowd",
-   "box": [
-    2257,
-    518,
-    2320,
-    620
-   ],
-   "foot": [
-    2288,
-    620
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_62_woman_green_poncho_backpack_drizzle_3q_back",
-   "kind": "crowd",
-   "box": [
-    1285,
-    521,
-    1340,
-    620
-   ],
-   "foot": [
-    1312,
-    620
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_57_senior_woman_blue_sunshirt_wheeled_tote_side",
-   "kind": "crowd",
-   "box": [
-    497,
-    532,
-    559,
-    632
-   ],
-   "foot": [
-    528,
-    632
-   ]
-  },
-  {
-   "sprite": "park_staff_khaki_pointing",
-   "kind": "crowd",
-   "box": [
-    1563,
-    527,
-    1621,
-    632
-   ],
-   "foot": [
-    1592,
-    632
-   ]
-  },
-  {
    "sprite": "gargoyle_purple_leader",
    "kind": "special",
    "box": [
@@ -615,31 +531,45 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_35_college_guy_navy_varsity_pin_lanyard_3q",
+   "sprite": "crowd_pack2_45_man_blue_gingham_two_souvenir_mugs_3q",
    "kind": "crowd",
    "box": [
-    1512,
-    538,
-    1561,
+    1514,
+    528,
+    1574,
     636
    ],
    "foot": [
-    1536,
+    1544,
     636
    ]
   },
   {
-   "sprite": "crowd_pack2_40_tourist_woman_red_cardigan_selfie_stick_3q",
+   "sprite": "park_staff_khaki_pointing",
    "kind": "crowd",
    "box": [
-    2555,
-    537,
-    2614,
-    636
+    2570,
+    531,
+    2630,
+    640
    ],
    "foot": [
-    2584,
-    636
+    2600,
+    640
+   ]
+  },
+  {
+   "sprite": "gargoyle_green_teal",
+   "kind": "special",
+   "box": [
+    2317,
+    535,
+    2388,
+    642
+   ],
+   "foot": [
+    2352,
+    642
    ]
   },
   {
@@ -657,72 +587,30 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_05_mom_striped_shirt_diaper_backpack_back",
+   "sprite": "crowd_pack2_22_girl_teal_dress_lollipop_walk_side",
    "kind": "crowd",
    "box": [
-    2676,
-    542,
-    2717,
+    2687,
+    573,
+    2730,
     644
    ],
    "foot": [
-    2696,
+    2708,
     644
    ]
   },
   {
-   "sprite": "woman_hijab_shopping_bag",
+   "sprite": "crowd_pack2_04_dad_navy_tee_mickey_ice_cream_bars_walk_3q",
    "kind": "crowd",
    "box": [
-    2742,
-    540,
-    2786,
-    644
-   ],
-   "foot": [
-    2764,
-    644
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_41_guy_green_flannel_beanie_coffee_walk_side",
-   "kind": "crowd",
-   "box": [
-    2610,
-    539,
-    2663,
-    644
-   ],
-   "foot": [
-    2636,
-    644
-   ]
-  },
-  {
-   "sprite": "gargoyle_green_teal",
-   "kind": "special",
-   "box": [
-    2317,
-    539,
-    2388,
-    646
-   ],
-   "foot": [
-    2352,
-    646
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_36_young_woman_rust_jumpsuit_phone_photo_side",
-   "kind": "crowd",
-   "box": [
-    1221,
-    548,
-    1276,
+    2735,
+    546,
+    2785,
     652
    ],
    "foot": [
-    1248,
+    2760,
     652
    ]
   },
@@ -730,28 +618,28 @@
    "sprite": "gargoyle_red_spiky_hair",
    "kind": "special",
    "box": [
-    2510,
-    556,
-    2578,
-    664
+    2514,
+    554,
+    2582,
+    662
    ],
    "foot": [
-    2544,
-    664
+    2548,
+    662
    ]
   },
   {
-   "sprite": "crowd_pack2_28_kid_mustard_raincoat_boots_splash_3q",
+   "sprite": "crowd_pack2_10_uncle_teal_hawaiian_poncho_3q",
    "kind": "crowd",
    "box": [
-    2459,
-    594,
-    2517,
-    664
+    1469,
+    560,
+    1523,
+    668
    ],
    "foot": [
-    2488,
-    664
+    1496,
+    668
    ]
   },
   {
@@ -783,143 +671,87 @@
    ]
   },
   {
-   "sprite": "dyn_kimono_woman_parasol_back_3q",
-   "kind": "special",
-   "box": [
-    2383,
-    567,
-    2445,
-    676
-   ],
-   "foot": [
-    2414,
-    676
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_55_tour_guide_plaid_vest_pennant_walk_3q",
-   "kind": "crowd",
-   "box": [
-    2690,
-    572,
-    2758,
-    676
-   ],
-   "foot": [
-    2724,
-    676
-   ]
-  },
-  {
-   "sprite": "dyn_woman_jogging_right_waving",
-   "kind": "crowd",
-   "box": [
-    2588,
-    575,
-    2669,
-    680
-   ],
-   "foot": [
-    2628,
-    680
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_01_dad_carrying_sleeping_toddler_3q",
-   "kind": "crowd",
-   "box": [
-    1440,
-    563,
-    1497,
-    680
-   ],
-   "foot": [
-    1468,
-    680
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_02_mom_sage_dress_pushing_stroller_side",
-   "kind": "crowd",
-   "box": [
-    1172,
-    580,
-    1260,
-    684
-   ],
-   "foot": [
-    1216,
-    684
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_07_grandma_cream_blouse_lemonade_3q",
-   "kind": "crowd",
-   "box": [
-    2658,
-    592,
-    2702,
-    700
-   ],
-   "foot": [
-    2680,
-    700
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_11_aunt_blue_cardigan_shopping_bag_side",
-   "kind": "crowd",
-   "box": [
-    2457,
-    590,
-    2512,
-    700
-   ],
-   "foot": [
-    2484,
-    700
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_08_dad_mustard_tee_double_stroller_3q_back",
-   "kind": "crowd",
-   "box": [
-    2708,
-    603,
-    2789,
-    708
-   ],
-   "foot": [
-    2748,
-    708
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_50_security_guard_navy_uniform_gesturing_side",
-   "kind": "crowd",
-   "box": [
-    1354,
-    597,
-    1422,
-    708
-   ],
-   "foot": [
-    1388,
-    708
-   ]
-  },
-  {
    "sprite": "vacuum",
    "kind": "item",
    "box": [
-    2588,
-    696,
-    2609,
-    720
+    2645,
+    648,
+    2666,
+    672
    ],
    "foot": [
-    2598,
-    720
+    2655,
+    672
+   ]
+  },
+  {
+   "sprite": "dyn_kimono_woman_parasol_back_3q",
+   "kind": "special",
+   "box": [
+    2387,
+    564,
+    2449,
+    672
+   ],
+   "foot": [
+    2418,
+    672
+   ]
+  },
+  {
+   "sprite": "crowd_new_boy_mickey_ears_pointing",
+   "kind": "crowd",
+   "box": [
+    2462,
+    598,
+    2506,
+    672
+   ],
+   "foot": [
+    2484,
+    672
+   ]
+  },
+  {
+   "sprite": "crowd_new_boy_red_cap_mickey_ice_cream",
+   "kind": "crowd",
+   "box": [
+    1430,
+    607,
+    1466,
+    684
+   ],
+   "foot": [
+    1448,
+    684
+   ]
+  },
+  {
+   "sprite": "elderly_man_cane_bucket_hat",
+   "kind": "crowd",
+   "box": [
+    2554,
+    599,
+    2590,
+    700
+   ],
+   "foot": [
+    2572,
+    700
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_15_dad_brown_vest_popcorn_bucket_side",
+   "kind": "crowd",
+   "box": [
+    1351,
+    595,
+    1409,
+    704
+   ],
+   "foot": [
+    1380,
+    704
    ]
   },
   {
@@ -937,87 +769,59 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_23_teen_boy_red_hoodie_scooter_side",
+   "sprite": "dyn_girl_running_left_chasing_hat",
    "kind": "crowd",
    "box": [
-    1146,
-    623,
-    1223,
+    2664,
+    640,
+    2760,
     720
    ],
    "foot": [
-    1184,
+    2712,
     720
    ]
   },
   {
-   "sprite": "crowd_pack2_16_mom_navy_windbreaker_umbrella_3q",
+   "sprite": "crowd_pack2_61_man_brown_rain_jacket_fedora_pocket_watch_3q",
    "kind": "crowd",
    "box": [
-    2504,
-    610,
-    2560,
-    724
+    2608,
+    605,
+    2664,
+    720
    ],
    "foot": [
-    2532,
-    724
+    2636,
+    720
    ]
   },
   {
-   "sprite": "villain_hades_flaming_hair",
-   "kind": "villain",
+   "sprite": "crowd_pack2_19_boy_blue_jersey_turkey_leg_3q",
+   "kind": "crowd",
    "box": [
-    618,
-    607,
-    666,
+    2772,
+    654,
+    2812,
     732
    ],
    "foot": [
-    642,
+    2792,
     732
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_09_mom_rust_top_holding_toddler_hand_side",
-   "kind": "crowd",
-   "box": [
-    2788,
-    626,
-    2860,
-    740
-   ],
-   "foot": [
-    2824,
-    740
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_48_woman_striped_rugby_jogging_side",
-   "kind": "crowd",
-   "box": [
-    2692,
-    643,
-    2757,
-    748
-   ],
-   "foot": [
-    2724,
-    748
    ]
   },
   {
    "sprite": "archer_purple_bow_quiver",
    "kind": "special",
    "box": [
-    2629,
-    644,
-    2683,
-    758
+    2633,
+    648,
+    2687,
+    762
    ],
    "foot": [
-    2656,
-    758
+    2660,
+    762
    ]
   },
   {
@@ -1031,20 +835,6 @@
    ],
    "foot": [
     825,
-    765
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_38_woman_teal_blouse_phone_laugh_side",
-   "kind": "crowd",
-   "box": [
-    2847,
-    650,
-    2902,
-    765
-   ],
-   "foot": [
-    2874,
     765
    ]
   },
@@ -1063,48 +853,6 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_51_gardener_green_overalls_cart_watering_can_side",
-   "kind": "crowd",
-   "box": [
-    659,
-    661,
-    757,
-    771
-   ],
-   "foot": [
-    708,
-    771
-   ]
-  },
-  {
-   "sprite": "viking_reenactor",
-   "kind": "special",
-   "box": [
-    1251,
-    658,
-    1310,
-    772
-   ],
-   "foot": [
-    1280,
-    772
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_60_jogger_navy_tee_wiping_brow_side",
-   "kind": "crowd",
-   "box": [
-    2448,
-    659,
-    2521,
-    772
-   ],
-   "foot": [
-    2484,
-    772
-   ]
-  },
-  {
    "sprite": "hero_red_gold_armor_iced_coffee",
    "kind": "special",
    "box": [
@@ -1119,101 +867,59 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_19_boy_blue_jersey_turkey_leg_3q",
-   "kind": "crowd",
+   "sprite": "viking_reenactor",
+   "kind": "special",
    "box": [
-    625,
-    706,
-    666,
-    786
+    1246,
+    659,
+    1306,
+    774
    ],
    "foot": [
-    645,
-    786
+    1276,
+    774
    ]
   },
   {
-   "sprite": "crowd_pack2_37_guy_yellow_windbreaker_poster_tube_3q_back",
+   "sprite": "dyn_woman_jogging_right_waving",
    "kind": "crowd",
    "box": [
-    2698,
-    681,
-    2762,
-    798
+    2825,
+    658,
+    2917,
+    777
    ],
    "foot": [
-    2730,
-    798
+    2871,
+    777
    ]
   },
   {
-   "sprite": "mother_pushing_stroller",
+   "sprite": "crowd_pack2_24_teen_girl_cream_sweater_guidebook_walk_3q",
    "kind": "crowd",
    "box": [
-    2500,
-    684,
-    2576,
-    798
+    2709,
+    683,
+    2758,
+    780
    ],
    "foot": [
-    2538,
-    798
+    2733,
+    780
    ]
   },
   {
-   "sprite": "crowd_pack2_30_girl_coral_sundress_churro_side",
-   "kind": "crowd",
-   "box": [
-    2619,
-    722,
-    2661,
-    798
-   ],
-   "foot": [
-    2640,
-    798
-   ]
-  },
-  {
-   "sprite": "girl_pink_cotton_candy",
-   "kind": "crowd",
-   "box": [
-    2821,
-    716,
-    2867,
-    800
-   ],
-   "foot": [
-    2844,
-    800
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_33_young_man_olive_jacket_backpack_walk_side",
-   "kind": "crowd",
-   "box": [
-    1102,
-    695,
-    1171,
-    812
-   ],
-   "foot": [
-    1136,
-    812
-   ]
-  },
-  {
-   "sprite": "villain_ursula_tentacles",
+   "sprite": "villain_hades_flaming_hair",
    "kind": "villain",
    "box": [
-    699,
-    685,
-    782,
-    814
+    640,
+    655,
+    689,
+    784
    ],
    "foot": [
-    740,
-    814
+    664,
+    784
    ]
   },
   {
@@ -1231,59 +937,101 @@
    ]
   },
   {
+   "sprite": "crowd_pack2_62_woman_green_poncho_backpack_drizzle_3q_back",
+   "kind": "crowd",
+   "box": [
+    2774,
+    708,
+    2836,
+    819
+   ],
+   "foot": [
+    2805,
+    819
+   ]
+  },
+  {
+   "sprite": "crowd_new_girl_yellow_sundress_bubbles",
+   "kind": "crowd",
+   "box": [
+    1171,
+    743,
+    1214,
+    820
+   ],
+   "foot": [
+    1192,
+    820
+   ]
+  },
+  {
    "sprite": "caveman_smartphone_selfie",
    "kind": "special",
    "box": [
     1239,
-    701,
+    705,
     1294,
-    818
+    822
    ],
    "foot": [
     1266,
-    818
+    822
    ]
   },
   {
-   "sprite": "crowd_pack2_39_tourist_man_cargo_vest_two_cameras_3q",
-   "kind": "crowd",
+   "sprite": "villain_ursula_tentacles",
+   "kind": "villain",
    "box": [
-    1169,
-    702,
-    1232,
-    824
+    727,
+    712,
+    810,
+    842
    ],
    "foot": [
-    1200,
-    824
+    768,
+    842
    ]
   },
   {
-   "sprite": "elderly_man_cane_bucket_hat",
-   "kind": "crowd",
+   "sprite": "meagan",
+   "kind": "family",
    "box": [
-    2801,
-    731,
-    2840,
-    840
+    2703,
+    741,
+    2742,
+    842
    ],
    "foot": [
-    2820,
-    840
+    2722,
+    842
    ]
   },
   {
-   "sprite": "crowd_pack2_03_dad_denim_adjusting_kid_cap_crouch_side",
+   "sprite": "adult_m_bald_green_polo",
    "kind": "crowd",
    "box": [
-    748,
-    751,
-    836,
-    843
+    1124,
+    728,
+    1165,
+    844
    ],
    "foot": [
-    792,
-    843
+    1144,
+    844
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_11_aunt_blue_cardigan_shopping_bag_side",
+   "kind": "crowd",
+   "box": [
+    2818,
+    730,
+    2876,
+    846
+   ],
+   "foot": [
+    2847,
+    846
    ]
   },
   {
@@ -1291,13 +1039,13 @@
    "kind": "special",
    "box": [
     2915,
-    735,
+    731,
     2978,
-    854
+    850
    ],
    "foot": [
     2946,
-    854
+    850
    ]
   },
   {
@@ -1305,96 +1053,54 @@
    "kind": "special",
    "box": [
     2906,
-    735,
+    731,
     2987,
-    854
+    850
    ],
    "foot": [
     2946,
-    854
+    850
    ]
   },
   {
-   "sprite": "meagan",
-   "kind": "family",
-   "box": [
-    2686,
-    756,
-    2726,
-    858
-   ],
-   "foot": [
-    2706,
-    858
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_26_girl_green_tee_pigtails_teddy_bear_3q_back",
+   "sprite": "woman_hijab_shopping_bag",
    "kind": "crowd",
    "box": [
-    1137,
-    779,
-    1183,
-    864
+    1196,
+    746,
+    1245,
+    860
    ],
    "foot": [
-    1160,
-    864
+    1220,
+    860
    ]
   },
   {
    "sprite": "villain_jafar_cobra_staff",
    "kind": "villain",
    "box": [
-    833,
+    831,
     735,
-    908,
+    906,
     870
    ],
    "foot": [
-    870,
+    868,
     870
-   ]
-  },
-  {
-   "sprite": "adult_m_backpack_camera",
-   "kind": "crowd",
-   "box": [
-    1198,
-    761,
-    1243,
-    884
-   ],
-   "foot": [
-    1220,
-    884
    ]
   },
   {
    "sprite": "thunder_god_winged_helmet_pretzel",
    "kind": "special",
    "box": [
-    2724,
+    2728,
     767,
-    2784,
+    2788,
     888
    ],
    "foot": [
-    2754,
-    888
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_46_woman_brown_leather_jacket_stretch_side",
-   "kind": "crowd",
-   "box": [
-    936,
-    772,
-    991,
-    888
-   ],
-   "foot": [
-    963,
+    2758,
     888
    ]
   },
@@ -1402,42 +1108,14 @@
    "sprite": "float_pink_flamingo",
    "kind": "float",
    "box": [
-    1512,
+    1516,
     847,
-    1560,
+    1564,
     896
    ],
    "foot": [
-    1536,
+    1540,
     896
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_06_grandpa_plaid_suspenders_camera_side",
-   "kind": "crowd",
-   "box": [
-    880,
-    792,
-    938,
-    909
-   ],
-   "foot": [
-    909,
-    909
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_18_girl_red_overalls_sunhat_pointing_up_3q",
-   "kind": "crowd",
-   "box": [
-    1843,
-    825,
-    1889,
-    909
-   ],
-   "foot": [
-    1866,
-    909
    ]
   },
   {
@@ -1455,16 +1133,16 @@
    ]
   },
   {
-   "sprite": "dyn_elderly_woman_back_pointing_up",
+   "sprite": "crowd_new_popcorn_vendor_striped_vest",
    "kind": "crowd",
    "box": [
-    2667,
-    793,
-    2725,
+    882,
+    788,
+    943,
     912
    ],
    "foot": [
-    2696,
+    912,
     912
    ]
   },
@@ -1486,41 +1164,27 @@
    "sprite": "green_hero_tiny_ice_cream",
    "kind": "special",
    "box": [
-    2803,
+    2799,
     795,
-    2866,
+    2862,
     918
    ],
    "foot": [
-    2834,
+    2830,
     918
    ]
   },
   {
-   "sprite": "crowd_pack2_29_boy_charcoal_tee_sunglasses_walk_3q",
+   "sprite": "crowd_new_woman_red_sundress_sunhat_map",
    "kind": "crowd",
    "box": [
-    2749,
-    844,
-    2795,
-    930
-   ],
-   "foot": [
-    2772,
-    930
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_09_mom_rust_top_holding_toddler_hand_side",
-   "kind": "crowd",
-   "box": [
-    1926,
-    810,
-    2004,
+    2738,
+    815,
+    2788,
     933
    ],
    "foot": [
-    1965,
+    2763,
     933
    ]
   },
@@ -1539,115 +1203,73 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_14_couple_safari_shirts_walking_away_back",
+   "sprite": "crowd_pack2_16_mom_navy_windbreaker_umbrella_3q",
    "kind": "crowd",
    "box": [
-    1862,
-    823,
-    1949,
-    948
+    1906,
+    830,
+    1970,
+    960
    ],
    "foot": [
-    1905,
-    948
+    1938,
+    960
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_30_girl_coral_sundress_churro_side",
+   "kind": "crowd",
+   "box": [
+    1846,
+    874,
+    1893,
+    960
+   ],
+   "foot": [
+    1869,
+    960
    ]
   },
   {
    "sprite": "crowd_pack2_07_grandma_cream_blouse_lemonade_3q",
    "kind": "crowd",
    "box": [
-    1191,
-    825,
-    1241,
-    948
+    1187,
+    837,
+    1237,
+    960
    ],
    "foot": [
-    1216,
-    948
+    1212,
+    960
    ]
   },
   {
-   "sprite": "woman_hijab_shopping_bag",
-   "kind": "crowd",
+   "sprite": "float_frosted_donut_bitten",
+   "kind": "float",
    "box": [
-    1820,
-    834,
-    1869,
-    948
+    424,
+    918,
+    481,
+    968
    ],
    "foot": [
-    1844,
-    948
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_36_young_woman_rust_jumpsuit_phone_photo_side",
-   "kind": "crowd",
-   "box": [
-    2650,
-    830,
-    2714,
-    951
-   ],
-   "foot": [
-    2682,
-    951
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_23_teen_boy_red_hoodie_scooter_side",
-   "kind": "crowd",
-   "box": [
-    2094,
-    866,
-    2178,
-    972
-   ],
-   "foot": [
-    2136,
-    972
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_41_guy_green_flannel_beanie_coffee_walk_side",
-   "kind": "crowd",
-   "box": [
-    1714,
-    849,
-    1778,
-    975
-   ],
-   "foot": [
-    1746,
-    975
+    452,
+    968
    ]
   },
   {
    "sprite": "pizza",
    "kind": "item",
    "box": [
-    2824,
+    2820,
     948,
-    2845,
+    2841,
     978
    ],
    "foot": [
-    2834,
+    2830,
     978
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_59_woman_yellow_floral_pointing_3q_back",
-   "kind": "crowd",
-   "box": [
-    1767,
-    860,
-    1851,
-    981
-   ],
-   "foot": [
-    1809,
-    981
    ]
   },
   {
@@ -1665,59 +1287,31 @@
    ]
   },
   {
-   "sprite": "boy_red_cap_pretzel",
+   "sprite": "crowd_pack2_51_gardener_green_overalls_cart_watering_can_side",
    "kind": "crowd",
    "box": [
-    1860,
-    890,
-    1893,
+    2658,
+    856,
+    2772,
     984
    ],
    "foot": [
-    1876,
+    2715,
     984
    ]
   },
   {
-   "sprite": "crowd_pack2_25_boy_orange_polo_tying_shoe_crouch_side",
+   "sprite": "crowd_new_teen_boy_gray_hoodie_backpack",
    "kind": "crowd",
    "box": [
-    996,
-    923,
-    1037,
-    984
-   ],
-   "foot": [
-    1016,
-    984
-   ]
-  },
-  {
-   "sprite": "young_man_wheelchair",
-   "kind": "crowd",
-   "box": [
-    2608,
-    875,
-    2679,
+    2086,
+    881,
+    2139,
     990
    ],
    "foot": [
-    2643,
+    2112,
     990
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_33_young_man_olive_jacket_backpack_walk_side",
-   "kind": "crowd",
-   "box": [
-    1918,
-    865,
-    1994,
-    993
-   ],
-   "foot": [
-    1956,
-    993
    ]
   },
   {
@@ -1749,31 +1343,45 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_17_boy_green_striped_pinwheel_skip_side",
+   "sprite": "crowd_pack2_64_guest_wheelchair_tan_jacket_waving_map_3q",
    "kind": "crowd",
    "box": [
-    2050,
-    910,
-    2103,
+    2007,
+    897,
+    2085,
     996
    ],
    "foot": [
-    2076,
+    2046,
     996
    ]
   },
   {
-   "sprite": "crowd_pack2_39_tourist_man_cargo_vest_two_cameras_3q",
+   "sprite": "park_staff_khaki_pointing",
    "kind": "crowd",
    "box": [
-    2734,
-    870,
-    2799,
-    996
+    1723,
+    872,
+    1793,
+    999
    ],
    "foot": [
-    2766,
-    996
+    1758,
+    999
+   ]
+  },
+  {
+   "sprite": "crowd_new_senior_couple_windbreakers_map",
+   "kind": "crowd",
+   "box": [
+    1779,
+    880,
+    1864,
+    999
+   ],
+   "foot": [
+    1821,
+    999
    ]
   },
   {
@@ -1791,73 +1399,73 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_54_icecream_server_striped_shirt_scoop_side",
+   "sprite": "crowd_pack2_05_mom_striped_shirt_diaper_backpack_back",
    "kind": "crowd",
    "box": [
-    1983,
+    1903,
+    876,
+    1955,
+    1005
+   ],
+   "foot": [
+    1929,
+    1005
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_18_girl_red_overalls_sunhat_pointing_up_3q",
+   "kind": "crowd",
+   "box": [
+    2619,
+    919,
+    2668,
+    1008
+   ],
+   "foot": [
+    2643,
+    1008
+   ]
+  },
+  {
+   "sprite": "crowd_new_kid_piggyback_brother",
+   "kind": "crowd",
+   "box": [
+    1569,
     881,
-    2049,
-    1008
-   ],
-   "foot": [
-    2016,
-    1008
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_11_aunt_blue_cardigan_shopping_bag_side",
-   "kind": "crowd",
-   "box": [
-    1562,
-    885,
-    1625,
-    1011
-   ],
-   "foot": [
-    1593,
-    1011
-   ]
-  },
-  {
-   "sprite": "float_frosted_donut_bitten",
-   "kind": "float",
-   "box": [
-    342,
-    960,
-    402,
+    1640,
     1012
    ],
    "foot": [
-    372,
+    1604,
     1012
    ]
   },
   {
-   "sprite": "dyn_woman_jogging_right_waving",
+   "sprite": "crowd_new_man_navy_hoodie_tying_sneaker",
    "kind": "crowd",
    "box": [
-    1698,
-    885,
-    1800,
-    1017
+    2228,
+    928,
+    2291,
+    1014
    ],
    "foot": [
-    1749,
-    1017
+    2259,
+    1014
    ]
   },
   {
-   "sprite": "dyn_teen_boy_walking_left_eating_icecream",
+   "sprite": "crowd_new_woman_yellow_poncho_laughing",
    "kind": "crowd",
    "box": [
-    2099,
-    899,
-    2161,
-    1017
+    2768,
+    894,
+    2836,
+    1023
    ],
    "foot": [
-    2130,
-    1017
+    2802,
+    1023
    ]
   },
   {
@@ -1875,16 +1483,16 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_44_young_woman_mustard_dress_mickey_ears_3q_back",
+   "sprite": "boy_red_balloon",
    "kind": "crowd",
    "box": [
-    1789,
-    899,
-    1853,
+    1527,
+    931,
+    1563,
     1026
    ],
    "foot": [
-    1821,
+    1545,
     1026
    ]
   },
@@ -1903,129 +1511,87 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_62_woman_green_poncho_backpack_drizzle_3q_back",
+   "sprite": "young_man_wheelchair",
    "kind": "crowd",
    "box": [
-    2225,
-    900,
-    2299,
-    1032
+    1855,
+    931,
+    1931,
+    1053
    ],
    "foot": [
-    2262,
-    1032
+    1893,
+    1053
    ]
   },
   {
-   "sprite": "dad_toddler_on_shoulders",
+   "sprite": "crowd_new_man_orange_tee_mickey_pretzel",
    "kind": "crowd",
    "box": [
-    2770,
-    868,
-    2852,
-    1032
-   ],
-   "foot": [
-    2811,
-    1032
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_22_girl_teal_dress_lollipop_walk_side",
-   "kind": "crowd",
-   "box": [
-    1874,
-    951,
-    1926,
-    1036
-   ],
-   "foot": [
-    1900,
-    1036
-   ]
-  },
-  {
-   "sprite": "adult_m_bald_green_polo",
-   "kind": "crowd",
-   "box": [
-    2365,
-    906,
-    2412,
-    1040
-   ],
-   "foot": [
-    2388,
-    1040
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_10_uncle_teal_hawaiian_poncho_3q",
-   "kind": "crowd",
-   "box": [
-    1930,
-    915,
-    1994,
-    1041
+    1932,
+    919,
+    1992,
+    1053
    ],
    "foot": [
     1962,
-    1041
-   ]
-  },
-  {
-   "sprite": "adult_m_bald_green_polo",
-   "kind": "crowd",
-   "box": [
-    1499,
-    922,
-    1543,
-    1047
-   ],
-   "foot": [
-    1521,
-    1047
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_63_grandpa_red_striped_shirt_laughing_3q",
-   "kind": "crowd",
-   "box": [
-    1427,
-    926,
-    1484,
-    1050
-   ],
-   "foot": [
-    1455,
-    1050
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_47_guy_white_linen_fanning_cap_3q",
-   "kind": "crowd",
-   "box": [
-    2292,
-    919,
-    2359,
-    1053
-   ],
-   "foot": [
-    2325,
     1053
    ]
   },
   {
-   "sprite": "tall_man_hawaiian_map",
+   "sprite": "crowd_pack2_27_toddler_balloon_string_waddle_side",
    "kind": "crowd",
    "box": [
-    2596,
-    930,
-    2661,
+    1473,
+    986,
+    1515,
+    1056
+   ],
+   "foot": [
+    1494,
+    1056
+   ]
+  },
+  {
+   "sprite": "boy_red_cap_pretzel",
+   "kind": "crowd",
+   "box": [
+    2324,
+    965,
+    2357,
     1059
    ],
    "foot": [
-    2628,
+    2340,
     1059
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_21_boy_explorer_hat_binoculars_3q",
+   "kind": "crowd",
+   "box": [
+    2585,
+    976,
+    2624,
+    1062
+   ],
+   "foot": [
+    2604,
+    1062
+   ]
+  },
+  {
+   "sprite": "boy_red_balloon",
+   "kind": "crowd",
+   "box": [
+    2808,
+    967,
+    2844,
+    1062
+   ],
+   "foot": [
+    2826,
+    1062
    ]
   },
   {
@@ -2071,185 +1637,73 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_08_dad_mustard_tee_double_stroller_3q_back",
-   "kind": "crowd",
-   "box": [
-    1873,
-    943,
-    1976,
-    1076
-   ],
-   "foot": [
-    1924,
-    1076
-   ]
-  },
-  {
    "sprite": "float_pink_flamingo",
    "kind": "float",
    "box": [
-    155,
-    1027,
-    206,
-    1080
+    163,
+    1023,
+    214,
+    1076
    ],
    "foot": [
-    180,
-    1080
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_31_two_kids_racing_side",
-   "kind": "crowd",
-   "box": [
-    1979,
-    991,
-    2071,
-    1080
-   ],
-   "foot": [
-    2025,
-    1080
+    188,
+    1076
    ]
   },
   {
    "sprite": "villain_scar_lion",
    "kind": "villain",
    "box": [
+    1267,
+    974,
+    1397,
+    1092
+   ],
+   "foot": [
     1332,
-    969,
-    1461,
-    1086
-   ],
-   "foot": [
-    1396,
-    1086
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_40_tourist_woman_red_cardigan_selfie_stick_3q",
-   "kind": "crowd",
-   "box": [
-    1775,
-    951,
-    1856,
-    1086
-   ],
-   "foot": [
-    1815,
-    1086
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_48_woman_striped_rugby_jogging_side",
-   "kind": "crowd",
-   "box": [
-    1443,
-    953,
-    1526,
-    1088
-   ],
-   "foot": [
-    1484,
-    1088
-   ]
-  },
-  {
-   "sprite": "dyn_girl_running_left_chasing_hat",
-   "kind": "crowd",
-   "box": [
-    2222,
-    984,
-    2346,
-    1088
-   ],
-   "foot": [
-    2284,
-    1088
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_64_guest_wheelchair_tan_jacket_waving_map_3q",
-   "kind": "crowd",
-   "box": [
-    2339,
-    986,
-    2420,
-    1089
-   ],
-   "foot": [
-    2379,
-    1089
-   ]
-  },
-  {
-   "sprite": "dyn_woman_walking_right_drinking_bottle",
-   "kind": "crowd",
-   "box": [
-    1262,
-    967,
-    1339,
-    1096
-   ],
-   "foot": [
-    1300,
-    1096
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_34_young_woman_white_tank_iced_matcha_3q",
-   "kind": "crowd",
-   "box": [
-    2773,
-    972,
-    2843,
-    1098
-   ],
-   "foot": [
-    2808,
-    1098
+    1092
    ]
   },
   {
    "sprite": "hoverboard_80s_neon_pink",
    "kind": "item",
    "box": [
-    2692,
-    1084,
-    2721,
-    1104
+    2690,
+    1080,
+    2719,
+    1100
    ],
    "foot": [
-    2706,
-    1104
+    2704,
+    1100
    ]
   },
   {
-   "sprite": "crowd_pack2_39_tourist_man_cargo_vest_two_cameras_3q",
+   "sprite": "dyn_teen_boy_walking_left_eating_icecream",
    "kind": "crowd",
    "box": [
-    1938,
+    1886,
     972,
-    2006,
+    1955,
     1104
    ],
    "foot": [
-    1972,
+    1920,
     1104
    ]
   },
   {
-   "sprite": "crowd_pack2_01_dad_carrying_sleeping_toddler_3q",
+   "sprite": "crowd_pack2_47_guy_white_linen_fanning_cap_3q",
    "kind": "crowd",
    "box": [
-    2557,
+    2594,
     965,
-    2627,
-    1107
+    2663,
+    1104
    ],
    "foot": [
-    2592,
-    1107
+    2628,
+    1104
    ]
   },
   {
@@ -2267,72 +1721,44 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_13_mom_yellow_tee_sunscreen_kid_crouch_3q",
+   "sprite": "crowd_new_woman_green_tee_mickey_balloon",
    "kind": "crowd",
    "box": [
-    1852,
-    1012,
-    1948,
-    1116
-   ],
-   "foot": [
-    1900,
-    1116
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_42_woman_cream_knit_phone_map_3q_back",
-   "kind": "crowd",
-   "box": [
-    1317,
-    999,
-    1388,
+    1797,
+    988,
+    1875,
     1128
-   ],
-   "foot": [
-    1352,
-    1128
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_45_man_blue_gingham_two_souvenir_mugs_3q",
-   "kind": "crowd",
-   "box": [
-    2606,
-    1002,
-    2680,
-    1137
-   ],
-   "foot": [
-    2643,
-    1137
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_15_dad_brown_vest_popcorn_bucket_side",
-   "kind": "crowd",
-   "box": [
-    2499,
-    1002,
-    2571,
-    1137
-   ],
-   "foot": [
-    2535,
-    1137
-   ]
-  },
-  {
-   "sprite": "dad_toddler_on_shoulders",
-   "kind": "crowd",
-   "box": [
-    1792,
-    968,
-    1880,
-    1144
    ],
    "foot": [
     1836,
+    1128
+   ]
+  },
+  {
+   "sprite": "crowd_new_boy_red_cap_mickey_ice_cream",
+   "kind": "crowd",
+   "box": [
+    2556,
+    1040,
+    2599,
+    1131
+   ],
+   "foot": [
+    2577,
+    1131
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_57_senior_woman_blue_sunshirt_wheeled_tote_side",
+   "kind": "crowd",
+   "box": [
+    1948,
+    1014,
+    2028,
+    1144
+   ],
+   "foot": [
+    1988,
     1144
    ]
   },
@@ -2354,42 +1780,14 @@
    "sprite": "duck_wealthy_tophat_cane",
    "kind": "special",
    "box": [
-    1083,
-    1011,
-    1169,
-    1148
-   ],
-   "foot": [
-    1126,
-    1148
-   ]
-  },
-  {
-   "sprite": "dyn_backpack_man_walking_away_3q_back",
-   "kind": "crowd",
-   "box": [
-    1924,
-    1010,
-    1996,
-    1152
-   ],
-   "foot": [
-    1960,
-    1152
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_25_boy_orange_polo_tying_shoe_crouch_side",
-   "kind": "crowd",
-   "box": [
-    2017,
     1087,
-    2063,
-    1156
+    1013,
+    1173,
+    1150
    ],
    "foot": [
-    2040,
-    1156
+    1130,
+    1150
    ]
   },
   {
@@ -2421,59 +1819,31 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_16_mom_navy_windbreaker_umbrella_3q",
+   "sprite": "crowd_new_hiker_dad_safari_hat_backpack",
    "kind": "crowd",
    "box": [
-    1739,
-    1025,
-    1805,
-    1160
-   ],
-   "foot": [
-    1772,
-    1160
-   ]
-  },
-  {
-   "sprite": "dyn_woman_walking_right_drinking_bottle",
-   "kind": "crowd",
-   "box": [
-    2063,
+    2479,
     1031,
-    2145,
+    2554,
     1168
-   ],
-   "foot": [
-    2104,
-    1168
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_38_woman_teal_blouse_phone_laugh_side",
-   "kind": "crowd",
-   "box": [
-    1360,
-    1035,
-    1424,
-    1168
-   ],
-   "foot": [
-    1392,
-    1168
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_51_gardener_green_overalls_cart_watering_can_side",
-   "kind": "crowd",
-   "box": [
-    2457,
-    1047,
-    2575,
-    1180
    ],
    "foot": [
     2516,
-    1180
+    1168
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_43_teen_gray_tee_headphones_walk_side",
+   "kind": "crowd",
+   "box": [
+    2041,
+    1049,
+    2112,
+    1172
+   ],
+   "foot": [
+    2076,
+    1172
    ]
   },
   {
@@ -2491,31 +1861,17 @@
    ]
   },
   {
-   "sprite": "jester_red_blue",
-   "kind": "special",
-   "box": [
-    1459,
-    1043,
-    1522,
-    1182
-   ],
-   "foot": [
-    1490,
-    1182
-   ]
-  },
-  {
-   "sprite": "boy_red_balloon",
+   "sprite": "crowd_new_grandpa_bucket_hat_walking_stick",
    "kind": "crowd",
    "box": [
-    656,
-    1083,
-    694,
-    1185
+    1741,
+    1050,
+    1803,
+    1184
    ],
    "foot": [
-    675,
-    1185
+    1772,
+    1184
    ]
   },
   {
@@ -2547,72 +1903,30 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_55_tour_guide_plaid_vest_pennant_walk_3q",
+   "sprite": "crowd_pack2_44_young_woman_mustard_dress_mickey_ears_3q_back",
    "kind": "crowd",
    "box": [
-    558,
-    1048,
-    649,
-    1188
-   ],
-   "foot": [
-    603,
-    1188
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_34_young_woman_white_tank_iced_matcha_3q",
-   "kind": "crowd",
-   "box": [
-    1624,
-    1057,
-    1697,
-    1188
-   ],
-   "foot": [
-    1660,
-    1188
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_63_grandpa_red_striped_shirt_laughing_3q",
-   "kind": "crowd",
-   "box": [
-    2250,
-    1058,
-    2311,
+    1667,
+    1061,
+    1733,
     1192
    ],
    "foot": [
-    2280,
+    1700,
     1192
    ]
   },
   {
-   "sprite": "crowd_pack2_20_girl_yellow_tee_denim_skirt_twirl_side",
-   "kind": "crowd",
+   "sprite": "jester_red_blue",
+   "kind": "special",
    "box": [
-    2159,
-    1100,
-    2218,
+    1460,
+    1056,
+    1524,
     1196
    ],
    "foot": [
-    2188,
-    1196
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_60_jogger_navy_tee_wiping_brow_side",
-   "kind": "crowd",
-   "box": [
-    1688,
-    1059,
-    1776,
-    1196
-   ],
-   "foot": [
-    1732,
+    1492,
     1196
    ]
   },
@@ -2620,28 +1934,56 @@
    "sprite": "duck_superhero_purple_cape_hat",
    "kind": "special",
    "box": [
-    1056,
-    1064,
-    1149,
-    1204
+    1060,
+    1062,
+    1153,
+    1202
    ],
    "foot": [
-    1102,
-    1204
+    1106,
+    1202
+   ]
+  },
+  {
+   "sprite": "crowd_new_popcorn_vendor_striped_vest",
+   "kind": "crowd",
+   "box": [
+    2447,
+    1073,
+    2513,
+    1208
+   ],
+   "foot": [
+    2480,
+    1208
    ]
   },
   {
    "sprite": "teen_girl_selfie",
    "kind": "crowd",
    "box": [
-    2432,
-    1065,
-    2488,
-    1204
+    2787,
+    1073,
+    2842,
+    1209
    ],
    "foot": [
-    2460,
-    1204
+    2814,
+    1209
+   ]
+  },
+  {
+   "sprite": "dyn_elderly_woman_back_pointing_up",
+   "kind": "crowd",
+   "box": [
+    1580,
+    1084,
+    1645,
+    1216
+   ],
+   "foot": [
+    1612,
+    1216
    ]
   },
   {
@@ -2673,157 +2015,129 @@
    ]
   },
   {
-   "sprite": "boy_red_cap_pretzel",
-   "kind": "crowd",
-   "box": [
-    738,
-    1116,
-    774,
-    1218
-   ],
-   "foot": [
-    756,
-    1218
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_51_gardener_green_overalls_cart_watering_can_side",
-   "kind": "crowd",
-   "box": [
-    1535,
-    1083,
-    1657,
-    1220
-   ],
-   "foot": [
-    1596,
-    1220
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_24_teen_girl_cream_sweater_guidebook_walk_3q",
-   "kind": "crowd",
-   "box": [
-    2778,
-    1103,
-    2838,
-    1221
-   ],
-   "foot": [
-    2808,
-    1221
-   ]
-  },
-  {
    "sprite": "mother_pushing_stroller",
    "kind": "crowd",
    "box": [
-    1744,
-    1080,
-    1840,
+    2267,
+    1073,
+    2365,
+    1220
+   ],
+   "foot": [
+    2316,
+    1220
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_23_teen_boy_red_hoodie_scooter_side",
+   "kind": "crowd",
+   "box": [
+    2358,
+    1108,
+    2450,
     1224
    ],
    "foot": [
-    1792,
+    2404,
     1224
    ]
   },
   {
-   "sprite": "crowd_pack2_03_dad_denim_adjusting_kid_cap_crouch_side",
+   "sprite": "crowd_new_guy_red_varsity_headphones",
    "kind": "crowd",
    "box": [
-    2301,
-    1122,
-    2403,
+    2217,
+    1090,
+    2279,
     1228
    ],
    "foot": [
-    2352,
+    2248,
     1228
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_19_boy_blue_jersey_turkey_leg_3q",
-   "kind": "crowd",
-   "box": [
-    2216,
-    1136,
-    2265,
-    1232
-   ],
-   "foot": [
-    2240,
-    1232
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_52_marching_band_drummer_red_gold_snare_3q",
-   "kind": "crowd",
-   "box": [
-    2092,
-    1092,
-    2172,
-    1240
-   ],
-   "foot": [
-    2132,
-    1240
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_22_girl_teal_dress_lollipop_walk_side",
-   "kind": "crowd",
-   "box": [
-    662,
-    1149,
-    719,
-    1242
-   ],
-   "foot": [
-    690,
-    1242
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_45_man_blue_gingham_two_souvenir_mugs_3q",
-   "kind": "crowd",
-   "box": [
-    1688,
-    1097,
-    1769,
-    1244
-   ],
-   "foot": [
-    1728,
-    1244
    ]
   },
   {
    "sprite": "crowd_pack2_46_woman_brown_leather_jacket_stretch_side",
    "kind": "crowd",
    "box": [
-    2028,
-    1108,
-    2093,
-    1244
+    2065,
+    1095,
+    2128,
+    1228
    ],
    "foot": [
-    2060,
-    1244
+    2096,
+    1228
    ]
   },
   {
-   "sprite": "crowd_pack2_37_guy_yellow_windbreaker_poster_tube_3q_back",
+   "sprite": "girl_pink_cotton_candy",
    "kind": "crowd",
    "box": [
-    1146,
-    1103,
-    1223,
-    1244
+    675,
+    1137,
+    730,
+    1236
    ],
    "foot": [
-    1184,
-    1244
+    702,
+    1236
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_38_woman_teal_blouse_phone_laugh_side",
+   "kind": "crowd",
+   "box": [
+    2143,
+    1098,
+    2209,
+    1236
+   ],
+   "foot": [
+    2176,
+    1236
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_40_tourist_woman_red_cardigan_selfie_stick_3q",
+   "kind": "crowd",
+   "box": [
+    1629,
+    1096,
+    1715,
+    1240
+   ],
+   "foot": [
+    1672,
+    1240
+   ]
+  },
+  {
+   "sprite": "professor_labcoat_gadget",
+   "kind": "special",
+   "box": [
+    2510,
+    1107,
+    2595,
+    1250
+   ],
+   "foot": [
+    2552,
+    1250
+   ]
+  },
+  {
+   "sprite": "crowd_new_girl_teal_windbreaker_cotton_candy",
+   "kind": "crowd",
+   "box": [
+    1753,
+    1152,
+    1800,
+    1252
+   ],
+   "foot": [
+    1776,
+    1252
    ]
   },
   {
@@ -2855,68 +2169,40 @@
    ]
   },
   {
-   "sprite": "professor_labcoat_gadget",
-   "kind": "special",
-   "box": [
-    2510,
-    1111,
-    2595,
-    1254
-   ],
-   "foot": [
-    2552,
-    1254
-   ]
-  },
-  {
    "sprite": "detective_magnifying_glass",
    "kind": "special",
    "box": [
-    2436,
-    1116,
+    2437,
+    1113,
     2496,
-    1260
+    1256
    ],
    "foot": [
     2466,
-    1260
+    1256
    ]
   },
   {
-   "sprite": "crowd_pack2_43_teen_gray_tee_headphones_walk_side",
+   "sprite": "crowd_pack2_42_woman_cream_knit_phone_map_3q_back",
    "kind": "crowd",
    "box": [
-    2253,
-    1127,
+    2295,
+    1128,
+    2370,
+    1264
+   ],
+   "foot": [
     2332,
     1264
-   ],
-   "foot": [
-    2292,
-    1264
    ]
   },
   {
-   "sprite": "crowd_pack2_58_chef_hat_apron_pretzel_tray_walk_3q",
+   "sprite": "adult_m_backpack_camera",
    "kind": "crowd",
    "box": [
-    1580,
-    1113,
-    1685,
-    1264
-   ],
-   "foot": [
-    1632,
-    1264
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_12_dad_gray_polo_park_map_glasses_3q",
-   "kind": "crowd",
-   "box": [
-    2800,
-    1126,
-    2865,
+    2806,
+    1123,
+    2859,
     1266
    ],
    "foot": [
@@ -2925,156 +2211,156 @@
    ]
   },
   {
+   "sprite": "crowd_pack2_50_security_guard_navy_uniform_gesturing_side",
+   "kind": "crowd",
+   "box": [
+    1373,
+    1126,
+    1460,
+    1268
+   ],
+   "foot": [
+    1416,
+    1268
+   ]
+  },
+  {
    "sprite": "deep_sea_diver_brass_helmet",
    "kind": "special",
    "box": [
-    720,
-    1128,
-    793,
-    1272
+    722,
+    1126,
+    795,
+    1270
    ],
    "foot": [
-    756,
-    1272
+    758,
+    1270
    ]
   },
   {
    "sprite": "crowd_pack2_29_boy_charcoal_tee_sunglasses_walk_3q",
    "kind": "crowd",
    "box": [
-    1436,
-    1166,
-    1492,
-    1272
+    2217,
+    1174,
+    2271,
+    1276
    ],
    "foot": [
-    1464,
-    1272
+    2244,
+    1276
    ]
   },
   {
-   "sprite": "crowd_pack2_25_boy_orange_polo_tying_shoe_crouch_side",
+   "sprite": "crowd_pack2_33_young_man_olive_jacket_backpack_walk_side",
    "kind": "crowd",
    "box": [
-    2886,
-    1210,
-    2935,
-    1284
+    1587,
+    1142,
+    1669,
+    1280
    ],
    "foot": [
-    2910,
-    1284
+    1628,
+    1280
    ]
   },
   {
-   "sprite": "crowd_pack2_37_guy_yellow_windbreaker_poster_tube_3q_back",
+   "sprite": "crowd_new_tourist_hawaiian_camera",
    "kind": "crowd",
    "box": [
-    1980,
-    1146,
-    2060,
-    1292
+    2881,
+    1134,
+    2934,
+    1281
    ],
    "foot": [
-    2020,
-    1292
+    2907,
+    1281
    ]
   },
   {
-   "sprite": "crowd_pack2_30_girl_coral_sundress_churro_side",
+   "sprite": "grandma_sunhat_map",
    "kind": "crowd",
    "box": [
-    1784,
-    1190,
-    1840,
-    1292
+    1823,
+    1158,
+    1881,
+    1300
    ],
    "foot": [
-    1812,
-    1292
+    1852,
+    1300
    ]
   },
   {
-   "sprite": "crowd_pack2_49_churro_vendor_tan_apron_visored_cap_3q",
+   "sprite": "crowd_new_dad_toddler_shoulders",
    "kind": "crowd",
    "box": [
-    2780,
-    1170,
-    2854,
-    1314
+    1990,
+    1132,
+    2067,
+    1304
    ],
    "foot": [
-    2817,
-    1314
+    2028,
+    1304
    ]
   },
   {
-   "sprite": "couple_holding_hands",
+   "sprite": "crowd_pack2_42_woman_cream_knit_phone_map_3q_back",
    "kind": "crowd",
    "box": [
-    2933,
-    1164,
-    3019,
-    1314
-   ],
-   "foot": [
-    2976,
-    1314
-   ]
-  },
-  {
-   "sprite": "park_staff_khaki_pointing",
-   "kind": "crowd",
-   "box": [
-    2177,
-    1181,
-    2256,
-    1324
-   ],
-   "foot": [
-    2216,
-    1324
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_21_boy_explorer_hat_binoculars_3q",
-   "kind": "crowd",
-   "box": [
-    1891,
-    1233,
-    1934,
-    1328
-   ],
-   "foot": [
-    1912,
-    1328
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_03_dad_denim_adjusting_kid_cap_crouch_side",
-   "kind": "crowd",
-   "box": [
-    1475,
-    1217,
-    1582,
-    1328
+    1488,
+    1156,
+    1569,
+    1304
    ],
    "foot": [
     1528,
-    1328
+    1304
    ]
   },
   {
-   "sprite": "boy_red_balloon",
+   "sprite": "crowd_new_grandma_teal_cardigan_iced_coffee",
    "kind": "crowd",
    "box": [
-    2043,
-    1221,
-    2085,
+    1901,
+    1175,
+    1963,
+    1320
+   ],
+   "foot": [
+    1932,
+    1320
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_36_young_woman_rust_jumpsuit_phone_photo_side",
+   "kind": "crowd",
+   "box": [
+    2182,
+    1173,
+    2259,
+    1320
+   ],
+   "foot": [
+    2220,
+    1320
+   ]
+  },
+  {
+   "sprite": "teen_girl_selfie",
+   "kind": "crowd",
+   "box": [
+    1657,
+    1179,
+    1719,
     1332
    ],
    "foot": [
-    2064,
+    1688,
     1332
    ]
   },
@@ -3082,14 +2368,14 @@
    "sprite": "cameo_wenda",
    "kind": "special",
    "box": [
-    2874,
-    1190,
-    2926,
-    1338
+    2876,
+    1186,
+    2928,
+    1334
    ],
    "foot": [
-    2900,
-    1338
+    2902,
+    1334
    ]
   },
   {
@@ -3107,86 +2393,86 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_52_marching_band_drummer_red_gold_snare_3q",
+   "sprite": "crowd_new_boy_mustard_airplane_arms",
    "kind": "crowd",
    "box": [
-    2997,
-    1197,
-    3075,
-    1341
-   ],
-   "foot": [
-    3036,
-    1341
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_28_kid_mustard_raincoat_boots_splash_3q",
-   "kind": "crowd",
-   "box": [
-    1674,
-    1242,
-    1759,
+    2055,
+    1239,
+    2146,
     1344
    ],
    "foot": [
-    1716,
+    2100,
     1344
    ]
   },
   {
-   "sprite": "crowd_pack2_27_toddler_balloon_string_waddle_side",
+   "sprite": "crowd_new_custodian_white_uniform_sweeping",
    "kind": "crowd",
    "box": [
-    2106,
-    1278,
-    2151,
-    1352
+    2966,
+    1217,
+    3058,
+    1368
    ],
    "foot": [
-    2128,
-    1352
+    3012,
+    1368
    ]
   },
   {
-   "sprite": "crowd_pack2_49_churro_vendor_tan_apron_visored_cap_3q",
+   "sprite": "crowd_pack2_53_street_juggler_striped_vest_three_balls_3q",
    "kind": "crowd",
    "box": [
-    1917,
-    1218,
-    1996,
-    1372
+    1703,
+    1222,
+    1794,
+    1368
    ],
    "foot": [
-    1956,
-    1372
+    1748,
+    1368
    ]
   },
   {
-   "sprite": "mother_purple_dress_with_child",
+   "sprite": "crowd_pack2_54_icecream_server_striped_shirt_scoop_side",
    "kind": "crowd",
    "box": [
-    2175,
-    1218,
-    2257,
-    1372
+    1614,
+    1229,
+    1691,
+    1376
    ],
    "foot": [
-    2216,
-    1372
+    1652,
+    1376
    ]
   },
   {
-   "sprite": "crowd_pack2_12_dad_gray_polo_park_map_glasses_3q",
+   "sprite": "crowd_pack2_58_chef_hat_apron_pretzel_tray_walk_3q",
    "kind": "crowd",
    "box": [
-    1847,
-    1235,
-    1914,
+    2118,
+    1223,
+    2227,
     1380
    ],
    "foot": [
-    1880,
+    2172,
+    1380
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_19_boy_blue_jersey_turkey_leg_3q",
+   "kind": "crowd",
+   "box": [
+    1873,
+    1273,
+    1928,
+    1380
+   ],
+   "foot": [
+    1900,
     1380
    ]
   },
@@ -3194,42 +2480,14 @@
    "sprite": "mime",
    "kind": "special",
    "box": [
-    2863,
+    2869,
     1231,
-    2925,
+    2931,
     1382
    ],
    "foot": [
-    2894,
+    2900,
     1382
-   ]
-  },
-  {
-   "sprite": "elderly_man_cane_bucket_hat",
-   "kind": "crowd",
-   "box": [
-    1760,
-    1250,
-    1809,
-    1388
-   ],
-   "foot": [
-    1784,
-    1388
-   ]
-  },
-  {
-   "sprite": "couple_holding_hands",
-   "kind": "crowd",
-   "box": [
-    1671,
-    1255,
-    1754,
-    1400
-   ],
-   "foot": [
-    1712,
-    1400
    ]
   },
   {
@@ -3247,45 +2505,31 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_36_young_woman_rust_jumpsuit_phone_photo_side",
+   "sprite": "crowd_pack2_52_marching_band_drummer_red_gold_snare_3q",
    "kind": "crowd",
    "box": [
-    1598,
-    1264,
-    1674,
-    1408
+    1692,
+    1269,
+    1772,
+    1416
    ],
    "foot": [
-    1636,
-    1408
-   ]
-  },
-  {
-   "sprite": "dyn_backpack_man_walking_away_3q_back",
-   "kind": "crowd",
-   "box": [
-    2921,
-    1265,
-    2996,
-    1413
-   ],
-   "foot": [
-    2958,
-    1413
+    1732,
+    1416
    ]
   },
   {
    "sprite": "airpods",
    "kind": "item",
    "box": [
-    2251,
-    1394,
-    2273,
-    1420
+    2243,
+    1402,
+    2265,
+    1428
    ],
    "foot": [
-    2262,
-    1420
+    2254,
+    1428
    ]
   },
   {
@@ -3320,28 +2564,28 @@
    "sprite": "hoverboard_silver_futuristic",
    "kind": "item",
    "box": [
-    2117,
+    2113,
     1405,
-    2151,
+    2147,
     1428
    ],
    "foot": [
-    2134,
+    2130,
     1428
    ]
   },
   {
-   "sprite": "crowd_pack2_15_dad_brown_vest_popcorn_bucket_side",
+   "sprite": "crowd_pack2_26_girl_green_tee_pigtails_teddy_bear_3q_back",
    "kind": "crowd",
    "box": [
-    1530,
-    1281,
-    1615,
-    1440
+    1595,
+    1341,
+    1651,
+    1443
    ],
    "foot": [
-    1572,
-    1440
+    1623,
+    1443
    ]
   },
   {
@@ -3359,20 +2603,6 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_06_grandpa_plaid_suspenders_camera_side",
-   "kind": "crowd",
-   "box": [
-    2169,
-    1309,
-    2240,
-    1452
-   ],
-   "foot": [
-    2204,
-    1452
-   ]
-  },
-  {
    "sprite": "scooter_foldup_kick",
    "kind": "item",
    "box": [
@@ -3387,73 +2617,31 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_27_toddler_balloon_string_waddle_side",
+   "sprite": "crowd_new_girl_overalls_plush_back",
    "kind": "crowd",
    "box": [
-    2941,
-    1387,
-    2987,
-    1464
+    2042,
+    1366,
+    2098,
+    1473
    ],
    "foot": [
-    2964,
-    1464
+    2070,
+    1473
    ]
   },
   {
-   "sprite": "crowd_pack2_57_senior_woman_blue_sunshirt_wheeled_tote_side",
+   "sprite": "crowd_new_kid_piggyback_brother",
    "kind": "crowd",
    "box": [
-    2031,
-    1325,
-    2121,
-    1470
+    2944,
+    1328,
+    3026,
+    1479
    ],
    "foot": [
-    2076,
-    1470
-   ]
-  },
-  {
-   "sprite": "mother_purple_dress_with_child",
-   "kind": "crowd",
-   "box": [
-    3110,
-    1321,
-    3196,
-    1482
-   ],
-   "foot": [
-    3153,
-    1482
-   ]
-  },
-  {
-   "sprite": "dyn_elderly_woman_back_pointing_up",
-   "kind": "crowd",
-   "box": [
-    1593,
-    1336,
-    1666,
-    1485
-   ],
-   "foot": [
-    1629,
-    1485
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_07_grandma_cream_blouse_lemonade_3q",
-   "kind": "crowd",
-   "box": [
-    1848,
-    1342,
-    1909,
-    1491
-   ],
-   "foot": [
-    1878,
-    1491
+    2985,
+    1479
    ]
   },
   {
@@ -3471,115 +2659,115 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_26_girl_green_tee_pigtails_teddy_bear_3q_back",
+   "sprite": "crowd_pack2_39_tourist_man_cargo_vest_two_cameras_3q",
    "kind": "crowd",
    "box": [
-    2193,
-    1391,
-    2253,
+    1842,
+    1344,
+    1921,
+    1497
+   ],
+   "foot": [
+    1881,
+    1497
+   ]
+  },
+  {
+   "sprite": "dyn_backpack_man_walking_away_3q_back",
+   "kind": "crowd",
+   "box": [
+    3121,
+    1337,
+    3203,
     1500
    ],
    "foot": [
-    2223,
+    3162,
     1500
    ]
   },
   {
-   "sprite": "grandma_sunhat_map",
+   "sprite": "crowd_new_tall_guy_plaid_churros",
    "kind": "crowd",
    "box": [
-    1977,
-    1359,
-    2037,
-    1506
+    1954,
+    1334,
+    2042,
+    1500
    ],
    "foot": [
-    2007,
-    1506
+    1998,
+    1500
    ]
   },
   {
-   "sprite": "teen_girl_selfie",
+   "sprite": "crowd_new_photographer_khaki_vest_dslr",
    "kind": "crowd",
    "box": [
-    1668,
-    1348,
-    1734,
-    1512
+    2015,
+    1376,
+    2114,
+    1527
    ],
    "foot": [
-    1701,
-    1512
+    2064,
+    1527
    ]
   },
   {
-   "sprite": "crowd_pack2_61_man_brown_rain_jacket_fedora_pocket_watch_3q",
+   "sprite": "crowd_pack2_45_man_blue_gingham_two_souvenir_mugs_3q",
    "kind": "crowd",
    "box": [
-    1889,
-    1380,
-    1963,
-    1533
-   ],
-   "foot": [
-    1926,
-    1533
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_08_dad_mustard_tee_double_stroller_3q_back",
-   "kind": "crowd",
-   "box": [
-    2930,
-    1379,
-    3052,
+    2963,
+    1369,
+    3055,
     1536
    ],
    "foot": [
-    2991,
+    3009,
     1536
    ]
   },
   {
-   "sprite": "park_staff_khaki_pointing",
+   "sprite": "crowd_pack2_17_boy_green_striped_pinwheel_skip_side",
    "kind": "crowd",
    "box": [
-    3090,
-    1374,
-    3180,
-    1536
+    3078,
+    1434,
+    3144,
+    1542
    ],
    "foot": [
-    3135,
-    1536
+    3111,
+    1542
    ]
   },
   {
-   "sprite": "crowd_pack2_42_woman_cream_knit_phone_map_3q_back",
+   "sprite": "crowd_pack2_55_tour_guide_plaid_vest_pennant_walk_3q",
    "kind": "crowd",
    "box": [
-    2058,
-    1384,
-    2143,
-    1539
+    3150,
+    1377,
+    3259,
+    1544
    ],
    "foot": [
-    2100,
-    1539
+    3204,
+    1544
    ]
   },
   {
-   "sprite": "crowd_pack2_21_boy_explorer_hat_binoculars_3q",
+   "sprite": "crowd_pack2_37_guy_yellow_windbreaker_poster_tube_3q_back",
    "kind": "crowd",
    "box": [
-    3236,
-    1435,
-    3284,
-    1540
+    1872,
+    1392,
+    1956,
+    1545
    ],
    "foot": [
-    3260,
-    1540
+    1914,
+    1545
    ]
   },
   {
@@ -3597,20 +2785,6 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_04_dad_navy_tee_mickey_ice_cream_bars_walk_3q",
-   "kind": "crowd",
-   "box": [
-    1958,
-    1406,
-    2032,
-    1563
-   ],
-   "foot": [
-    1995,
-    1563
-   ]
-  },
-  {
    "sprite": "jon",
    "kind": "family",
    "box": [
@@ -3625,30 +2799,44 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_53_street_juggler_striped_vest_three_balls_3q",
+   "sprite": "dyn_girl_running_left_chasing_hat",
    "kind": "crowd",
    "box": [
-    3021,
-    1420,
-    3123,
-    1584
+    2059,
+    1452,
+    2198,
+    1568
    ],
    "foot": [
-    3072,
-    1584
+    2128,
+    1568
    ]
   },
   {
-   "sprite": "crowd_pack2_10_uncle_teal_hawaiian_poncho_3q",
+   "sprite": "crowd_pack2_63_grandpa_red_striped_shirt_laughing_3q",
    "kind": "crowd",
    "box": [
-    3199,
-    1428,
-    3282,
+    1969,
+    1419,
+    2040,
+    1575
+   ],
+   "foot": [
+    2004,
+    1575
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_09_mom_rust_top_holding_toddler_hand_side",
+   "kind": "crowd",
+   "box": [
+    3005,
+    1430,
+    3107,
     1592
    ],
    "foot": [
-    3240,
+    3056,
     1592
    ]
   },
@@ -3667,6 +2855,34 @@
    ]
   },
   {
+   "sprite": "crowd_pack2_60_jogger_navy_tee_wiping_brow_side",
+   "kind": "crowd",
+   "box": [
+    3103,
+    1441,
+    3210,
+    1608
+   ],
+   "foot": [
+    3156,
+    1608
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_25_boy_orange_polo_tying_shoe_crouch_side",
+   "kind": "crowd",
+   "box": [
+    2188,
+    1534,
+    2241,
+    1614
+   ],
+   "foot": [
+    2214,
+    1614
+   ]
+  },
+  {
    "sprite": "conductor_tuxedo_baton",
    "kind": "special",
    "box": [
@@ -3681,423 +2897,325 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_53_street_juggler_striped_vest_three_balls_3q",
+   "sprite": "crowd_pack2_61_man_brown_rain_jacket_fedora_pocket_watch_3q",
    "kind": "crowd",
    "box": [
-    2167,
-    1466,
-    2268,
-    1629
+    3191,
+    1448,
+    3274,
+    1620
    ],
    "foot": [
-    2217,
-    1629
+    3232,
+    1620
    ]
   },
   {
-   "sprite": "elderly_man_cane_bucket_hat",
+   "sprite": "crowd_pack2_27_toddler_balloon_string_waddle_side",
    "kind": "crowd",
    "box": [
-    3133,
-    1479,
-    3188,
-    1632
-   ],
-   "foot": [
-    3160,
-    1632
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_02_mom_sage_dress_pushing_stroller_side",
-   "kind": "crowd",
-   "box": [
-    3215,
-    1472,
-    3354,
-    1636
-   ],
-   "foot": [
-    3284,
-    1636
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_50_security_guard_navy_uniform_gesturing_side",
-   "kind": "crowd",
-   "box": [
-    1715,
-    1471,
-    1819,
-    1641
-   ],
-   "foot": [
-    1767,
-    1641
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_54_icecream_server_striped_shirt_scoop_side",
-   "kind": "crowd",
-   "box": [
-    3037,
-    1484,
-    3123,
+    3063,
+    1565,
+    3113,
     1648
    ],
    "foot": [
-    3080,
+    3088,
     1648
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_35_college_guy_navy_varsity_pin_lanyard_3q",
-   "kind": "crowd",
-   "box": [
-    1935,
-    1496,
-    2013,
-    1650
-   ],
-   "foot": [
-    1974,
-    1650
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_05_mom_striped_shirt_diaper_backpack_back",
-   "kind": "crowd",
-   "box": [
-    1847,
-    1492,
-    1915,
-    1662
-   ],
-   "foot": [
-    1881,
-    1662
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_42_woman_cream_knit_phone_map_3q_back",
-   "kind": "crowd",
-   "box": [
-    3350,
-    1494,
-    3443,
-    1664
-   ],
-   "foot": [
-    3396,
-    1664
-   ]
-  },
-  {
-   "sprite": "adult_m_backpack_camera",
-   "kind": "crowd",
-   "box": [
-    2038,
-    1517,
-    2097,
-    1677
-   ],
-   "foot": [
-    2067,
-    1677
    ]
   },
   {
    "sprite": "crowd_pack2_31_two_kids_racing_side",
    "kind": "crowd",
    "box": [
-    3150,
-    1567,
-    3267,
-    1680
+    3254,
+    1551,
+    3371,
+    1664
    ],
    "foot": [
-    3208,
-    1680
+    3312,
+    1664
    ]
   },
   {
-   "sprite": "woman_hijab_shopping_bag",
+   "sprite": "crowd_pack2_22_girl_teal_dress_lollipop_walk_side",
    "kind": "crowd",
    "box": [
-    2193,
-    1534,
-    2259,
-    1689
-   ],
-   "foot": [
-    2226,
-    1689
-   ]
-  },
-  {
-   "sprite": "girl_pink_cotton_candy",
-   "kind": "crowd",
-   "box": [
-    1769,
+    1787,
     1564,
-    1838,
-    1689
+    1850,
+    1668
    ],
    "foot": [
-    1803,
-    1689
+    1818,
+    1668
    ]
   },
   {
-   "sprite": "grandma_sunhat_map",
+   "sprite": "crowd_pack2_07_grandma_cream_blouse_lemonade_3q",
    "kind": "crowd",
    "box": [
-    3079,
-    1549,
-    3146,
-    1712
+    2190,
+    1508,
+    2257,
+    1671
    ],
    "foot": [
-    3112,
-    1712
-   ]
-  },
-  {
-   "sprite": "french_painter_easel",
-   "kind": "special",
-   "box": [
-    3386,
-    1547,
-    3491,
-    1718
-   ],
-   "foot": [
-    3438,
-    1718
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_59_woman_yellow_floral_pointing_3q_back",
-   "kind": "crowd",
-   "box": [
-    3218,
-    1555,
-    3335,
-    1724
-   ],
-   "foot": [
-    3276,
-    1724
-   ]
-  },
-  {
-   "sprite": "dyn_elderly_woman_back_pointing_up",
-   "kind": "crowd",
-   "box": [
-    3156,
-    1581,
-    3234,
-    1740
-   ],
-   "foot": [
-    3195,
-    1740
-   ]
-  },
-  {
-   "sprite": "boy_red_cap_pretzel",
-   "kind": "crowd",
-   "box": [
-    2336,
-    1613,
-    2381,
-    1740
-   ],
-   "foot": [
-    2358,
-    1740
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_21_boy_explorer_hat_binoculars_3q",
-   "kind": "crowd",
-   "box": [
-    1038,
-    1647,
-    1087,
-    1755
-   ],
-   "foot": [
-    1062,
-    1755
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_06_grandpa_plaid_suspenders_camera_side",
-   "kind": "crowd",
-   "box": [
-    3315,
-    1586,
-    3399,
-    1755
-   ],
-   "foot": [
-    3357,
-    1755
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_46_woman_brown_leather_jacket_stretch_side",
-   "kind": "crowd",
-   "box": [
-    3026,
-    1606,
-    3107,
-    1776
-   ],
-   "foot": [
-    3066,
-    1776
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_47_guy_white_linen_fanning_cap_3q",
-   "kind": "crowd",
-   "box": [
-    3212,
-    1610,
-    3298,
-    1782
-   ],
-   "foot": [
-    3255,
-    1782
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_44_young_woman_mustard_dress_mickey_ears_3q_back",
-   "kind": "crowd",
-   "box": [
-    1496,
-    1624,
-    1577,
-    1784
-   ],
-   "foot": [
-    1536,
-    1784
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_17_boy_green_striped_pinwheel_skip_side",
-   "kind": "crowd",
-   "box": [
-    1410,
-    1660,
-    1486,
-    1784
-   ],
-   "foot": [
-    1448,
-    1784
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_01_dad_carrying_sleeping_toddler_3q",
-   "kind": "crowd",
-   "box": [
-    3398,
-    1595,
-    3491,
-    1785
-   ],
-   "foot": [
-    3444,
-    1785
+    2223,
+    1671
    ]
   },
   {
    "sprite": "crowd_pack2_41_guy_green_flannel_beanie_coffee_walk_side",
    "kind": "crowd",
    "box": [
-    1150,
-    1620,
-    1235,
-    1788
+    3129,
+    1519,
+    3208,
+    1676
    ],
    "foot": [
-    1192,
-    1788
+    3168,
+    1676
+   ]
+  },
+  {
+   "sprite": "crowd_new_street_artist_beret_sketchbook",
+   "kind": "crowd",
+   "box": [
+    2002,
+    1511,
+    2085,
+    1677
+   ],
+   "foot": [
+    2043,
+    1677
    ]
   },
   {
    "sprite": "crowd_pack2_55_tour_guide_plaid_vest_pennant_walk_3q",
    "kind": "crowd",
    "box": [
-    2432,
-    1612,
-    2548,
-    1791
+    1902,
+    1505,
+    2016,
+    1680
    ],
    "foot": [
-    2490,
-    1791
+    1959,
+    1680
    ]
   },
   {
-   "sprite": "crowd_pack2_31_two_kids_racing_side",
+   "sprite": "crowd_pack2_11_aunt_blue_cardigan_shopping_bag_side",
    "kind": "crowd",
    "box": [
-    1301,
-    1671,
-    1427,
-    1792
+    3032,
+    1531,
+    3121,
+    1708
    ],
    "foot": [
-    1364,
-    1792
+    3076,
+    1708
    ]
   },
   {
-   "sprite": "tall_man_hawaiian_map",
-   "kind": "crowd",
+   "sprite": "french_painter_easel",
+   "kind": "special",
    "box": [
-    2933,
-    1625,
-    3019,
-    1797
+    3384,
+    1541,
+    3489,
+    1712
    ],
    "foot": [
-    2976,
-    1797
+    3436,
+    1712
    ]
   },
   {
-   "sprite": "crowd_pack2_18_girl_red_overalls_sunhat_pointing_up_3q",
+   "sprite": "crowd_pack2_29_boy_charcoal_tee_sunglasses_walk_3q",
    "kind": "crowd",
    "box": [
-    2299,
-    1679,
-    2369,
+    3238,
+    1620,
+    3302,
+    1740
+   ],
+   "foot": [
+    3270,
+    1740
+   ]
+  },
+  {
+   "sprite": "crowd_new_woman_striped_shirt_water_bottle",
+   "kind": "crowd",
+   "box": [
+    2292,
+    1575,
+    2383,
+    1746
+   ],
+   "foot": [
+    2337,
+    1746
+   ]
+  },
+  {
+   "sprite": "crowd_new_teen_girl_selfie",
+   "kind": "crowd",
+   "box": [
+    3087,
+    1606,
+    3166,
+    1752
+   ],
+   "foot": [
+    3126,
+    1752
+   ]
+  },
+  {
+   "sprite": "elderly_man_cane_bucket_hat",
+   "kind": "crowd",
+   "box": [
+    991,
+    1591,
+    1050,
+    1755
+   ],
+   "foot": [
+    1020,
+    1755
+   ]
+  },
+  {
+   "sprite": "adult_m_bald_green_polo",
+   "kind": "crowd",
+   "box": [
+    3348,
+    1587,
+    3408,
+    1758
+   ],
+   "foot": [
+    3378,
+    1758
+   ]
+  },
+  {
+   "sprite": "crowd_new_boy_mickey_ears_pointing",
+   "kind": "crowd",
+   "box": [
+    1093,
+    1649,
+    1163,
+    1768
+   ],
+   "foot": [
+    1128,
+    1768
+   ]
+  },
+  {
+   "sprite": "couple_holding_hands",
+   "kind": "crowd",
+   "box": [
+    3158,
+    1605,
+    3257,
+    1779
+   ],
+   "foot": [
+    3207,
+    1779
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_54_icecream_server_striped_shirt_scoop_side",
+   "kind": "crowd",
+   "box": [
+    2918,
+    1620,
+    3010,
+    1796
+   ],
+   "foot": [
+    2964,
+    1796
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_08_dad_mustard_tee_double_stroller_3q_back",
+   "kind": "crowd",
+   "box": [
+    1387,
+    1621,
+    1526,
+    1800
+   ],
+   "foot": [
+    1456,
+    1800
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_59_woman_yellow_floral_pointing_3q_back",
+   "kind": "crowd",
+   "box": [
+    2987,
+    1626,
+    3109,
+    1803
+   ],
+   "foot": [
+    3048,
+    1803
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_28_kid_mustard_raincoat_boots_splash_3q",
+   "kind": "crowd",
+   "box": [
+    1168,
+    1687,
+    1265,
+    1804
+   ],
+   "foot": [
+    1216,
+    1804
+   ]
+  },
+  {
+   "sprite": "mother_purple_dress_with_child",
+   "kind": "crowd",
+   "box": [
+    2304,
+    1624,
+    2401,
     1806
    ],
    "foot": [
-    2334,
+    2352,
     1806
    ]
   },
   {
-   "sprite": "crowd_pack2_16_mom_navy_windbreaker_umbrella_3q",
+   "sprite": "crowd_pack2_02_mom_sage_dress_pushing_stroller_side",
    "kind": "crowd",
    "box": [
-    3111,
-    1638,
-    3196,
-    1812
+    1280,
+    1627,
+    1433,
+    1808
    ],
    "foot": [
-    3153,
-    1812
+    1356,
+    1808
    ]
   },
   {
@@ -4105,40 +3223,68 @@
    "kind": "item",
    "box": [
     1035,
-    1787,
+    1783,
     1102,
-    1814
+    1810
    ],
    "foot": [
     1068,
-    1814
+    1810
    ]
   },
   {
-   "sprite": "crowd_pack2_60_jogger_navy_tee_wiping_brow_side",
+   "sprite": "crowd_pack2_14_couple_safari_shirts_walking_away_back",
    "kind": "crowd",
    "box": [
-    2361,
-    1644,
-    2475,
+    3074,
+    1640,
+    3197,
+    1818
+   ],
+   "foot": [
+    3135,
+    1818
+   ]
+  },
+  {
+   "sprite": "grandma_sunhat_map",
+   "kind": "crowd",
+   "box": [
+    2849,
+    1656,
+    2917,
     1821
    ],
    "foot": [
-    2418,
+    2883,
     1821
    ]
   },
   {
-   "sprite": "crowd_pack2_17_boy_green_striped_pinwheel_skip_side",
+   "sprite": "crowd_pack2_12_dad_gray_polo_park_map_glasses_3q",
    "kind": "crowd",
    "box": [
-    2853,
-    1707,
-    2926,
+    3246,
+    1650,
+    3325,
+    1821
+   ],
+   "foot": [
+    3285,
+    1821
+   ]
+  },
+  {
+   "sprite": "crowd_new_mom_denim_stroller",
+   "kind": "crowd",
+   "box": [
+    2390,
+    1644,
+    2524,
     1827
    ],
    "foot": [
-    2889,
+    2457,
     1827
    ]
   },
@@ -4171,59 +3317,31 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_61_man_brown_rain_jacket_fedora_pocket_watch_3q",
+   "sprite": "crowd_pack2_48_woman_striped_rugby_jogging_side",
    "kind": "crowd",
    "box": [
-    3227,
-    1658,
-    3314,
-    1839
+    3437,
+    1656,
+    3548,
+    1836
    ],
    "foot": [
-    3270,
-    1839
+    3492,
+    1836
    ]
   },
   {
-   "sprite": "crowd_pack2_23_teen_boy_red_hoodie_scooter_side",
+   "sprite": "dad_toddler_on_shoulders",
    "kind": "crowd",
    "box": [
-    1424,
-    1687,
-    1545,
-    1840
+    2578,
+    1626,
+    2690,
+    1851
    ],
    "foot": [
-    1484,
-    1840
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_43_teen_gray_tee_headphones_walk_side",
-   "kind": "crowd",
-   "box": [
-    3464,
-    1680,
-    3557,
-    1842
-   ],
-   "foot": [
-    3510,
-    1842
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_33_young_man_olive_jacket_backpack_walk_side",
-   "kind": "crowd",
-   "box": [
-    2684,
-    1673,
-    2788,
-    1848
-   ],
-   "foot": [
-    2736,
-    1848
+    2634,
+    1851
    ]
   },
   {
@@ -4241,30 +3359,16 @@
    ]
   },
   {
-   "sprite": "mother_pushing_stroller",
+   "sprite": "crowd_new_couple_arm_in_arm_back",
    "kind": "crowd",
    "box": [
-    3015,
-    1672,
-    3136,
-    1854
-   ],
-   "foot": [
-    3075,
-    1854
-   ]
-  },
-  {
-   "sprite": "dyn_teen_boy_walking_left_eating_icecream",
-   "kind": "crowd",
-   "box": [
-    2566,
-    1694,
-    2655,
+    3162,
+    1677,
+    3270,
     1863
    ],
    "foot": [
-    2610,
+    3216,
     1863
    ]
   },
@@ -4283,72 +3387,44 @@
    ]
   },
   {
-   "sprite": "dad_toddler_on_shoulders",
-   "kind": "crowd",
-   "box": [
-    2407,
-    1647,
-    2519,
-    1872
-   ],
-   "foot": [
-    2463,
-    1872
-   ]
-  },
-  {
    "sprite": "crowd_pack2_13_mom_yellow_tee_sunscreen_kid_crouch_3q",
    "kind": "crowd",
    "box": [
-    2766,
-    1745,
-    2886,
+    2758,
+    1737,
+    2883,
+    1872
+   ],
+   "foot": [
+    2820,
+    1872
+   ]
+  },
+  {
+   "sprite": "tall_man_hawaiian_map",
+   "kind": "crowd",
+   "box": [
+    3075,
+    1693,
+    3166,
     1875
    ],
    "foot": [
-    2826,
+    3120,
     1875
    ]
   },
   {
-   "sprite": "adult_m_bald_green_polo",
+   "sprite": "crowd_new_girl_teal_windbreaker_cotton_candy",
    "kind": "crowd",
    "box": [
+    3490,
+    1769,
     3548,
-    1700,
-    3610,
-    1878
-   ],
-   "foot": [
-    3579,
-    1878
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_62_woman_green_poncho_backpack_drizzle_3q_back",
-   "kind": "crowd",
-   "box": [
-    3111,
-    1714,
-    3208,
-    1887
-   ],
-   "foot": [
-    3159,
-    1887
-   ]
-  },
-  {
-   "sprite": "boy_red_balloon",
-   "kind": "crowd",
-   "box": [
-    3403,
-    1751,
-    3456,
     1893
    ],
    "foot": [
-    3429,
+    3519,
     1893
    ]
   },
@@ -4367,16 +3443,30 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_28_kid_mustard_raincoat_boots_splash_3q",
+   "sprite": "crowd_new_balloon_seller",
    "kind": "crowd",
    "box": [
-    2269,
-    1777,
-    2370,
+    2263,
+    1713,
+    2387,
     1899
    ],
    "foot": [
-    2319,
+    2325,
+    1899
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_20_girl_yellow_tee_denim_skirt_twirl_side",
+   "kind": "crowd",
+   "box": [
+    3383,
+    1779,
+    3457,
+    1899
+   ],
+   "foot": [
+    3420,
     1899
    ]
   },
@@ -4409,17 +3499,59 @@
    ]
   },
   {
+   "sprite": "crowd_pack2_49_churro_vendor_tan_apron_visored_cap_3q",
+   "kind": "crowd",
+   "box": [
+    2487,
+    1722,
+    2584,
+    1911
+   ],
+   "foot": [
+    2535,
+    1911
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_03_dad_denim_adjusting_kid_cap_crouch_side",
+   "kind": "crowd",
+   "box": [
+    2828,
+    1774,
+    2963,
+    1914
+   ],
+   "foot": [
+    2895,
+    1914
+   ]
+  },
+  {
    "sprite": "chef_pastry_tray",
    "kind": "special",
    "box": [
     1434,
-    1742,
+    1738,
     1535,
-    1926
+    1922
    ],
    "foot": [
     1484,
-    1926
+    1922
+   ]
+  },
+  {
+   "sprite": "scooter_mobility_ecv_red_blue",
+   "kind": "item",
+   "box": [
+    2363,
+    1821,
+    2449,
+    1922
+   ],
+   "foot": [
+    2406,
+    1922
    ]
   },
   {
@@ -4437,101 +3569,73 @@
    ]
   },
   {
-   "sprite": "scooter_mobility_ecv_red_blue",
-   "kind": "item",
+   "sprite": "crowd_new_woman_olive_overalls_watch",
+   "kind": "crowd",
    "box": [
-    2363,
-    1825,
-    2449,
+    2589,
+    1743,
+    2679,
     1926
    ],
    "foot": [
-    2406,
+    2634,
     1926
    ]
   },
   {
-   "sprite": "crowd_pack2_58_chef_hat_apron_pretzel_tray_walk_3q",
+   "sprite": "boy_red_cap_pretzel",
    "kind": "crowd",
    "box": [
-    2998,
-    1746,
-    3123,
-    1926
+    1257,
+    1795,
+    1304,
+    1928
    ],
    "foot": [
-    3060,
-    1926
+    1280,
+    1928
    ]
   },
   {
-   "sprite": "crowd_pack2_02_mom_sage_dress_pushing_stroller_side",
+   "sprite": "crowd_pack2_35_college_guy_navy_varsity_pin_lanyard_3q",
    "kind": "crowd",
    "box": [
-    2428,
-    1747,
-    2582,
+    3035,
+    1757,
+    3122,
     1929
    ],
    "foot": [
-    2505,
+    3078,
     1929
-   ]
-  },
-  {
-   "sprite": "baba",
-   "kind": "family",
-   "box": [
-    985,
-    1759,
-    1047,
-    1936
-   ],
-   "foot": [
-    1016,
-    1936
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_14_couple_safari_shirts_walking_away_back",
-   "kind": "crowd",
-   "box": [
-    1224,
-    1751,
-    1352,
-    1936
-   ],
-   "foot": [
-    1288,
-    1936
    ]
   },
   {
    "sprite": "alex",
    "kind": "family",
    "box": [
-    3243,
+    3247,
     1797,
-    3290,
+    3294,
     1938
    ],
    "foot": [
-    3266,
+    3270,
     1938
    ]
   },
   {
-   "sprite": "crowd_pack2_20_girl_yellow_tee_denim_skirt_twirl_side",
-   "kind": "crowd",
+   "sprite": "baba",
+   "kind": "family",
    "box": [
-    2901,
-    1819,
-    2974,
-    1938
+    983,
+    1763,
+    1045,
+    1940
    ],
    "foot": [
-    2937,
-    1938
+    1014,
+    1940
    ]
   },
   {
@@ -4549,87 +3653,129 @@
    ]
   },
   {
-   "sprite": "crowd_pack2_48_woman_striped_rugby_jogging_side",
+   "sprite": "crowd_pack2_01_dad_carrying_sleeping_toddler_3q",
    "kind": "crowd",
    "box": [
-    2768,
-    1762,
-    2884,
-    1950
+    2946,
+    1754,
+    3043,
+    1953
    ],
    "foot": [
-    2826,
-    1950
+    2994,
+    1953
    ]
   },
   {
-   "sprite": "girl_pink_cotton_candy",
+   "sprite": "crowd_pack2_34_young_woman_white_tank_iced_matcha_3q",
    "kind": "crowd",
    "box": [
-    3441,
-    1818,
-    3514,
-    1950
+    3397,
+    1777,
+    3498,
+    1959
    ],
    "foot": [
-    3477,
-    1950
-   ]
-  },
-  {
-   "sprite": "dyn_girl_running_left_chasing_hat",
-   "kind": "crowd",
-   "box": [
-    2579,
-    1813,
-    2750,
-    1956
-   ],
-   "foot": [
-    2664,
-    1956
-   ]
-  },
-  {
-   "sprite": "woman_hijab_shopping_bag",
-   "kind": "crowd",
-   "box": [
-    3664,
-    1795,
-    3736,
-    1964
-   ],
-   "foot": [
-    3700,
-    1964
+    3447,
+    1959
    ]
   },
   {
    "sprite": "pirate_captain_treasure_map",
    "kind": "special",
    "box": [
-    883,
-    1787,
-    973,
+    917,
+    1778,
+    1007,
+    1964
+   ],
+   "foot": [
+    962,
+    1964
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_06_grandpa_plaid_suspenders_camera_side",
+   "kind": "crowd",
+   "box": [
+    2801,
+    1794,
+    2888,
+    1968
+   ],
+   "foot": [
+    2844,
+    1968
+   ]
+  },
+  {
+   "sprite": "donut",
+   "kind": "item",
+   "box": [
+    937,
+    1929,
+    975,
+    1970
+   ],
+   "foot": [
+    956,
+    1970
+   ]
+  },
+  {
+   "sprite": "dyn_mariachi_3q_back_guitar",
+   "kind": "special",
+   "box": [
+    904,
+    1784,
+    1009,
+    1970
+   ],
+   "foot": [
+    956,
+    1970
+   ]
+  },
+  {
+   "sprite": "moroccan_storyteller_lantern",
+   "kind": "special",
+   "box": [
+    911,
+    1784,
+    1002,
+    1970
+   ],
+   "foot": [
+    956,
+    1970
+   ]
+  },
+  {
+   "sprite": "crowd_pack2_47_guy_white_linen_fanning_cap_3q",
+   "kind": "crowd",
+   "box": [
+    2694,
+    1793,
+    2784,
     1974
    ],
    "foot": [
-    928,
+    2739,
     1974
    ]
   },
   {
-   "sprite": "crowd_pack2_38_woman_teal_blouse_phone_laugh_side",
+   "sprite": "boy_red_cap_pretzel",
    "kind": "crowd",
    "box": [
-    2438,
-    1809,
-    2524,
-    1989
+    2475,
+    1842,
+    2523,
+    1977
    ],
    "foot": [
-    2481,
-    1989
+    2499,
+    1977
    ]
   },
   {
@@ -4644,6 +3790,20 @@
    "foot": [
     1326,
     1992
+   ]
+  },
+  {
+   "sprite": "dyn_woman_walking_right_drinking_bottle",
+   "kind": "crowd",
+   "box": [
+    2594,
+    1816,
+    2704,
+    2001
+   ],
+   "foot": [
+    2649,
+    2001
    ]
   },
   {
@@ -4675,115 +3835,31 @@
    ]
   },
   {
-   "sprite": "dyn_woman_walking_right_drinking_bottle",
+   "sprite": "boy_red_cap_pretzel",
    "kind": "crowd",
    "box": [
-    2513,
-    1815,
-    2629,
-    2010
+    3708,
+    1881,
+    3756,
+    2016
    ],
    "foot": [
-    2571,
-    2010
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_15_dad_brown_vest_popcorn_bucket_side",
-   "kind": "crowd",
-   "box": [
-    2796,
-    1819,
-    2898,
-    2010
-   ],
-   "foot": [
-    2847,
-    2010
-   ]
-  },
-  {
-   "sprite": "young_man_wheelchair",
-   "kind": "crowd",
-   "box": [
-    2660,
-    1843,
-    2764,
-    2010
-   ],
-   "foot": [
-    2712,
-    2010
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_24_teen_girl_cream_sweater_guidebook_walk_3q",
-   "kind": "crowd",
-   "box": [
-    3648,
-    1886,
     3732,
-    2052
-   ],
-   "foot": [
-    3690,
-    2052
+    2016
    ]
   },
   {
-   "sprite": "donut",
-   "kind": "item",
-   "box": [
-    823,
-    2012,
-    862,
-    2054
-   ],
-   "foot": [
-    842,
-    2054
-   ]
-  },
-  {
-   "sprite": "dyn_mariachi_3q_back_guitar",
-   "kind": "special",
-   "box": [
-    788,
-    1863,
-    896,
-    2054
-   ],
-   "foot": [
-    842,
-    2054
-   ]
-  },
-  {
-   "sprite": "moroccan_storyteller_lantern",
-   "kind": "special",
-   "box": [
-    789,
-    1868,
-    883,
-    2060
-   ],
-   "foot": [
-    836,
-    2060
-   ]
-  },
-  {
-   "sprite": "crowd_pack2_64_guest_wheelchair_tan_jacket_waving_map_3q",
+   "sprite": "crowd_new_grandma_teal_cardigan_iced_coffee",
    "kind": "crowd",
    "box": [
-    3417,
-    1919,
-    3535,
-    2068
+    3462,
+    1886,
+    3539,
+    2064
    ],
    "foot": [
-    3476,
-    2068
+    3500,
+    2064
    ]
   }
  ]

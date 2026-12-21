@@ -11,9 +11,11 @@ h, s, v = [hsv[..., i].astype(int) for i in range(3)]
 # Warm tan/beige cobblestone & brick pavement
 pavement = ((h >= 7) & (h <= 25) & (s >= 32) & (s <= 135) & (v >= 110)).astype(np.uint8) * 255
 # Stone bridges & wooden boardwalks (slightly warmer/grayer or darker wood)
-bridge_col = ((h >= 5) & (h <= 30) & (s >= 12) & (s <= 155) & (v >= 42)).astype(np.uint8) * 255
+bridge_col = ((h >= 5) & (h <= 30) & (s >= 12) & (s <= 155) & (v >= 55)).astype(np.uint8) * 255
 # Water (blue moat & river)
-waterc = ((h >= 86) & (h <= 116) & (s >= 55) & (v >= 55)).astype(np.uint8) * 255
+waterc = ((h >= 84) & (h <= 118) & (s >= 45) & (v >= 45)).astype(np.uint8) * 255
+# Green bushes / shrubs / foliage (exclude with buffer so feet/strollers never sit on bushes)
+bushc = ((h >= 35) & (h <= 88) & (s >= 42) & (v <= 185)).astype(np.uint8) * 255
 
 S = 3
 def poly(lst):
@@ -31,10 +33,10 @@ INC = [
      (500, 225), (455, 240), (425, 275), (410, 320), (425, 365), (465, 395), (430, 430), (365, 425)],
     # 3. Carousel front & west Fantasyland path
     [(420, 175), (542, 175), (545, 210), (420, 210)],
-    # 4. East Fantasyland path (strictly east of castle x >= 752)
-    [(752, 178), (855, 192), (935, 215), (960, 255), (920, 285), (840, 265), (755, 232)],
+    # 4. East Fantasyland path (strictly east of castle x >= 752, staying well north of the NE moat bushes & wall!)
+    [(752, 178), (855, 192), (935, 215), (960, 255), (925, 272), (860, 236), (762, 220)],
     # 5. Castle front entrance courtyard & straight bridge to hub
-    [(614, 298), (668, 298), (674, 360), (608, 360)],
+    [(616, 298), (666, 298), (670, 360), (612, 360)],
     # 6. Central Hub Plaza (wide circle around fountain & benches)
     [(425, 365), (505, 355), (600, 352), (700, 352), (785, 360), (855, 378),
      (890, 415), (875, 460), (805, 488), (720, 500), (560, 500), (485, 480), (430, 445), (415, 405)],
@@ -53,22 +55,24 @@ INC = [
     [(920, 420), (1010, 445), (1085, 505), (1040, 545), (960, 515), (900, 465)],
 ]
 
-# Explicit bridge polygons (use relaxed bridge_col so stone & wood bridges are 100% populated!)
+# Tightened bridge deck polygons (ONLY the walkable center plank/stone footpath, strictly inside railings & above arch walls!)
 BRIDGES = [
     # Upper wooden boardwalk bridge (Villains Land / Big Thunder -> Frontierland)
-    [(192, 252), (212, 244), (355, 312), (342, 330)],
+    [(212, 265), (222, 260), (350, 315), (342, 325)],
     # Lower wooden boardwalk bridge (Riverboat pier -> Adventureland / Main St West)
-    [(198, 398), (212, 386), (305, 430), (292, 448)],
-    # Left arched stone bridge over moat
-    [(468, 355), (508, 332), (558, 322), (612, 325), (614, 344), (562, 340), (518, 348), (482, 370)],
-    # Right arched stone bridge over moat
-    [(668, 325), (725, 322), (775, 334), (812, 356), (798, 370), (764, 349), (720, 340), (668, 344)],
+    [(202, 400), (212, 392), (300, 433), (292, 443)],
+    # Left arched stone bridge over moat (strictly top walkway deck, above front stone arch wall!)
+    [(480, 355), (514, 335), (560, 325), (610, 327), (612, 336), (562, 334), (518, 343), (488, 362)],
+    # Right arched stone bridge over moat (strictly top walkway deck, stopping before eastern bush bank!)
+    [(668, 327), (722, 325), (766, 335), (792, 350), (784, 359), (760, 344), (720, 334), (668, 336)],
 ]
 
-# Exclusion polygons (buildings, roofs, awnings, castle, fountain, benches, trees)
+# Exclusion polygons (buildings, roofs, awnings, castle, fountain, benches, trees, moat walls & bush rims)
 EXC = [
     # Cinderella Castle full footprint (extra generous so ZERO sprites stand on walls/turrets/spires!)
     [(538, 0), (760, 0), (760, 305), (674, 305), (670, 294), (612, 294), (608, 305), (538, 305)],
+    # NE curved moat stone wall & bushes (Jeff's screenshot area!)
+    [(760, 224), (835, 232), (885, 255), (922, 302), (898, 330), (842, 295), (775, 265)],
     # Carousel
     [(405, 110), (528, 110), (528, 182), (405, 182)],
     # Main Street front train station (bottom center)
@@ -109,21 +113,6 @@ inc_m = poly(INC)
 br_m = poly(BRIDGES)
 exc_m = poly(EXC)
 
-walk_pave = ((inc_m > 0) & (exc_m == 0) & (pavement > 0) & (waterc == 0)).astype(np.uint8) * 255
-walk_br = ((br_m > 0) & (exc_m == 0) & (bridge_col > 0) & (waterc == 0)).astype(np.uint8) * 255
-walk = cv2.bitwise_or(walk_pave, walk_br)
-walk = cv2.morphologyEx(walk, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7)))
-# Central hub fountain exclusion ellipse
-cv2.ellipse(walk, (640 * S, 408 * S), (42 * S, 24 * S), 0, 0, 360, 0, -1)
-
-# Drop tiny noise specks (< 1200 px)
-n, lab, st, _ = cv2.connectedComponentsWithStats(walk)
-for i in range(1, n):
-    if st[i, 4] < 1200:
-        walk[lab == i] = 0
-
-cv2.imwrite(os.path.join(_WD, 'mk_walk_mask.png'), walk)
-
 # Water mask (river + moat, excluding bridges & boat)
 WAT = [
     [(0, 140), (390, 140), (390, 520), (0, 520)],
@@ -133,13 +122,38 @@ wm = ((poly(WAT) > 0) & (waterc > 0) & (br_m == 0)).astype(np.uint8) * 255
 wm = cv2.morphologyEx(wm, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15)))
 cv2.imwrite(os.path.join(_WD, 'mk_water_mask.png'), wm)
 
+# Generous buffers around water (covers stone moat walls & wrought-iron railings!) and bushes
+water_buf = cv2.dilate(wm, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (75, 75)))  # ~37px radius around moat/river
+bush_buf = cv2.dilate(bushc, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (17, 17)))  # ~8px radius around true green bushes
+
+# Non-bridge pavement: strictly inside INC, outside EXC, outside water_buf & bush_buf, AND eroded inward 10px
+walk_pave = ((inc_m > 0) & (exc_m == 0) & (pavement > 0) & (water_buf == 0) & (bush_buf == 0)).astype(np.uint8) * 255
+walk_pave = cv2.morphologyEx(walk_pave, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))
+walk_pave = cv2.erode(walk_pave, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))  # 4px inward safety margin (plus full foot-width check in compositor)
+
+# Bridge walkways: strictly inside tightened BRIDGES deck polygons, outside bushes & water, slightly eroded
+bush_buf_sm = cv2.dilate(bushc, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15)))
+walk_br = ((br_m > 0) & (exc_m == 0) & (bridge_col > 0) & (waterc == 0) & (bush_buf_sm == 0)).astype(np.uint8) * 255
+walk_br = cv2.morphologyEx(walk_br, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5)))
+walk_br = cv2.erode(walk_br, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7)))
+
+walk = cv2.bitwise_or(walk_pave, walk_br)
+# Central hub fountain exclusion ellipse (slightly more generous)
+cv2.ellipse(walk, (640 * S, 408 * S), (46 * S, 27 * S), 0, 0, 360, 0, -1)
+
+# Drop tiny noise specks (< 1200 px)
+n, lab, st, _ = cv2.connectedComponentsWithStats(walk)
+for i in range(1, n):
+    if st[i, 4] < 1200:
+        walk[lab == i] = 0
+
+cv2.imwrite(os.path.join(_WD, 'mk_walk_mask.png'), walk)
+
 # Cinderella Castle foreground occluder mask (pixel-accurate spires + towers + stone walls)
-# Inside the castle bounding box, keep everything that is NOT sky (light blue/white clouds) and NOT bright green trees
 castle_roi = poly([
     [(538, 175), (558, 155), (585, 140), (610, 95), (635, 70), (660, 5), (678, 5),
      (695, 75), (725, 130), (755, 175), (758, 298), (538, 298)]
 ])
-# Sky is high value, low-to-med saturation blue/white; trees are green hue (30..80)
 sky = ((v > 185) & ((s < 45) | ((h >= 88) & (h <= 115) & (s < 115))))
 trees = ((h >= 28) & (h <= 82) & (s >= 40))
 castle_occ = ((castle_roi > 0) & (~sky) & (~trees)).astype(np.uint8) * 255

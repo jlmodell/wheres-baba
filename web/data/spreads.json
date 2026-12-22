@@ -1185,9 +1185,9 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/epcot-world-nature/full-g1p52yo.webp",
-    "mid": "/spreads/epcot-world-nature/mid-g1p52yo.webp",
-    "thumb": "/spreads/epcot-world-nature/thumb-g1p52yo.webp",
+    "full": "/spreads/epcot-world-nature/full-cwfr2yo.webp",
+    "mid": "/spreads/epcot-world-nature/mid-cwfr2yo.webp",
+    "thumb": "/spreads/epcot-world-nature/thumb-cwfr2yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -1195,10 +1195,10 @@
         "name": "Baba",
         "hint": null,
         "box": [
-          532,
-          1430,
-          588,
-          1575
+          2590,
+          1312,
+          2641,
+          1445
         ],
         "art": "/cast/F1.webp"
       },
@@ -1234,9 +1234,9 @@
         "name": "Meagan",
         "hint": null,
         "box": [
-          1188,
+          1194,
           1530,
-          1242,
+          1236,
           1670
         ],
         "art": "/cast/F4.webp"
@@ -1247,10 +1247,10 @@
         "name": "Hannah",
         "hint": null,
         "box": [
-          2868,
-          1717,
-          2913,
-          1865
+          847,
+          1404,
+          883,
+          1525
         ],
         "art": "/cast/F5.webp"
       },
@@ -1260,10 +1260,10 @@
         "name": "Alex",
         "hint": null,
         "box": [
-          2537,
-          1731,
-          2583,
-          1870
+          2292,
+          1773,
+          2339,
+          1915
         ],
         "art": "/cast/F6.webp"
       },

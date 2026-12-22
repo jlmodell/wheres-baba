@@ -188,6 +188,34 @@
         "B6b": "Pizza slice 2",
         "B6c": "Pizza slice 3"
       }
+    },
+    {
+      "slug": "epcot-world-nature",
+      "title": "EPCOT: World Nature",
+      "order": 6,
+      "status": "draft",
+      "image": "spreads/06-epcot-world-nature/sprite-proof-v1/epcot_world_nature_4k.png",
+      "key": "spreads/06-epcot-world-nature/sprite-proof-v1/answer_key.json",
+      "names": {
+        "F1": "Baba",
+        "F2": "Mimi",
+        "F3": "Jeff",
+        "F4": "Meagan",
+        "F5": "Hannah",
+        "F6": "Alex",
+        "F7": "Joey",
+        "F8": "Jon",
+        "F9": "Pretzel",
+        "B1": "Pretzel's pink donut",
+        "B2": "Alex's magic wand",
+        "B3": "Dance shoes & compact",
+        "B4": "Mimi's mini vacuum",
+        "B5": "Baba's AirPods",
+        "B6a": "Pizza slice 1",
+        "B6b": "Pizza slice 2",
+        "B6c": "Pizza slice 3",
+        "E1": "Ffej (Evil Jeff engineer)"
+      }
     }
   ],
   "comingSoon": [

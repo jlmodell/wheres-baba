@@ -378,6 +378,48 @@ print(f'crowd placed: {n} (seeded={seeded}, unique_used={len(usage)}, max_repeat
 if warn:
     print(f'snap warnings ({len(warn)}):', warn[:8])
 
+# ===== Magic Kingdom fixes (Dec 22, 2026) =====
+NEWKIT = KIT + 'sprites/'
+def _find_placed(name, fx, fy):
+    c = [p for p in placed if p['name'] == name and abs(p['x'] - fx) <= 3 and abs(p['y'] - fy) <= 3]
+    assert len(c) == 1, (name, fx, fy)
+    return c[0]
+
+def _swap_clean(p, rel, flip=False):
+    # Replace with the cleaned kit sprite (trapped white pockets removed), same on-canvas size.
+    s = load(NEWKIT + rel)
+    h, w = p['im'].shape[:2]
+    s = cv2.resize(s, (w, h), interpolation=cv2.INTER_AREA)
+    if flip:
+        s = np.ascontiguousarray(s[:, ::-1])
+    p['im'] = s
+
+GIRL_D = (25, 45)
+DIVER_D = (25, 35)
+BRIDGE_DY = 18
+TUBE_DY = 24
+
+# 1) Riverboat dock: pink cotton-candy girl + deep-sea diver down & right onto the flat dock planks
+for nm, fx, fy in [('girl_pink_cotton_candy', 702, 1236), ('deep_sea_diver_brass_helmet', 758, 1270)]:
+    p = _find_placed(nm, fx, fy)
+    p["x"] += (GIRL_D if nm.startswith("girl") else DIVER_D)[0]
+    p["y"] += (GIRL_D if nm.startswith("girl") else DIVER_D)[1]
+
+# 2) Bridge: crouching navy-hoodie guy - cleaned sprite (no white pocket between legs), moved down onto walkway
+p = _find_placed('crowd_new_man_navy_hoodie_tying_sneaker', 2259, 1014)
+_swap_clean(p, 'crowd/crowd_new_man_navy_hoodie_tying_sneaker.png')
+p['y'] += BRIDGE_DY
+
+# 3) Swim ring under the bridge: cleaned sprite (no pale bottom fringe), moved down into open water
+p = _find_placed('float_striped_inner_tube', 1695, 1065)
+_swap_clean(p, 'props/float_striped_inner_tube.png')
+p['y'] += TUBE_DY
+
+# 4) Corndog boy left of Wizard Whitebeard: cleaned sprite (no white pockets at arm/hip)
+p = _find_placed('crowd_pack2_19_boy_blue_jersey_turkey_leg_3q', 2296, 552)
+_swap_clean(p, 'crowd/crowd_pack2_19_boy_blue_jersey_turkey_leg_3q.png')
+# ===== end fixes =====
+
 canvas = bg.copy()
 render(canvas)
 

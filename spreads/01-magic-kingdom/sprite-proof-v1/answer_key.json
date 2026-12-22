@@ -1454,20 +1454,6 @@
    ]
   },
   {
-   "sprite": "crowd_new_man_navy_hoodie_tying_sneaker",
-   "kind": "crowd",
-   "box": [
-    2228,
-    928,
-    2291,
-    1014
-   ],
-   "foot": [
-    2259,
-    1014
-   ]
-  },
-  {
    "sprite": "crowd_new_woman_yellow_poncho_laughing",
    "kind": "crowd",
    "box": [
@@ -1520,6 +1506,20 @@
    ],
    "foot": [
     2718,
+    1032
+   ]
+  },
+  {
+   "sprite": "crowd_new_man_navy_hoodie_tying_sneaker",
+   "kind": "crowd",
+   "box": [
+    2228,
+    946,
+    2291,
+    1032
+   ],
+   "foot": [
+    2259,
     1032
    ]
   },
@@ -1622,20 +1622,6 @@
    ]
   },
   {
-   "sprite": "float_striped_inner_tube",
-   "kind": "float",
-   "box": [
-    1666,
-    1017,
-    1725,
-    1065
-   ],
-   "foot": [
-    1695,
-    1065
-   ]
-  },
-  {
    "sprite": "dyn_astronaut_running_right_side",
    "kind": "special",
    "box": [
@@ -1675,6 +1661,20 @@
    "foot": [
     188,
     1076
+   ]
+  },
+  {
+   "sprite": "float_striped_inner_tube",
+   "kind": "float",
+   "box": [
+    1666,
+    1041,
+    1725,
+    1089
+   ],
+   "foot": [
+    1695,
+    1089
    ]
   },
   {
@@ -2098,20 +2098,6 @@
    ]
   },
   {
-   "sprite": "girl_pink_cotton_candy",
-   "kind": "crowd",
-   "box": [
-    675,
-    1137,
-    730,
-    1236
-   ],
-   "foot": [
-    702,
-    1236
-   ]
-  },
-  {
    "sprite": "crowd_pack2_58_chef_hat_apron_pretzel_tray_walk_3q",
    "kind": "crowd",
    "box": [
@@ -2252,20 +2238,6 @@
    ]
   },
   {
-   "sprite": "deep_sea_diver_brass_helmet",
-   "kind": "special",
-   "box": [
-    722,
-    1126,
-    795,
-    1270
-   ],
-   "foot": [
-    758,
-    1270
-   ]
-  },
-  {
    "sprite": "crowd_pack2_20_girl_yellow_tee_denim_skirt_twirl_side",
    "kind": "crowd",
    "box": [
@@ -2291,6 +2263,20 @@
    "foot": [
     1628,
     1280
+   ]
+  },
+  {
+   "sprite": "girl_pink_cotton_candy",
+   "kind": "crowd",
+   "box": [
+    700,
+    1182,
+    755,
+    1281
+   ],
+   "foot": [
+    727,
+    1281
    ]
   },
   {
@@ -2347,6 +2333,20 @@
    "foot": [
     1528,
     1304
+   ]
+  },
+  {
+   "sprite": "deep_sea_diver_brass_helmet",
+   "kind": "special",
+   "box": [
+    747,
+    1161,
+    820,
+    1305
+   ],
+   "foot": [
+    783,
+    1305
    ]
   },
   {

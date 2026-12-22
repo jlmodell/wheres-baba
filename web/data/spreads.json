@@ -950,9 +950,9 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/magic-kingdom-tomorrowland/full-9cjc2yo.webp",
-    "mid": "/spreads/magic-kingdom-tomorrowland/mid-9cjc2yo.webp",
-    "thumb": "/spreads/magic-kingdom-tomorrowland/thumb-9cjc2yo.webp",
+    "full": "/spreads/magic-kingdom-tomorrowland/full-3dlq2yo.webp",
+    "mid": "/spreads/magic-kingdom-tomorrowland/mid-3dlq2yo.webp",
+    "thumb": "/spreads/magic-kingdom-tomorrowland/thumb-3dlq2yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -986,10 +986,10 @@
         "name": "Jeff",
         "hint": null,
         "box": [
-          3082,
-          1360,
-          3136,
-          1451
+          2497,
+          1566,
+          2573,
+          1740
         ],
         "art": "/cast/F3.webp"
       },
@@ -999,10 +999,10 @@
         "name": "Meagan",
         "hint": null,
         "box": [
-          3143,
-          1368,
-          3193,
-          1466
+          2590,
+          1600,
+          2641,
+          1748
         ],
         "art": "/cast/F4.webp"
       },

@@ -6,10 +6,10 @@ EX=WD+'/ex'
 BG=WD+'/tomorrowland_blank_bg_4k.png'
 OUT=sys.argv[1] if len(sys.argv)>1 else WD+'/out'
 os.makedirs(OUT,exist_ok=True)
-SEED=int(sys.argv[2]) if len(sys.argv)>2 else 7
+SEED=int(sys.argv[2]) if len(sys.argv)>2 else 5
 rng=random.Random(SEED)
 bg=cv2.imread(BG); H,W=bg.shape[:2]
-walk=cv2.imread(WD+'/'+os.environ.get('WALK','walk18.png'),0)>0
+walk=cv2.imread(WD+'/'+os.environ.get('WALK','walk19.png'),0)>0
 
 def load(p):
     im=cv2.imread(p,cv2.IMREAD_UNCHANGED)
@@ -48,11 +48,9 @@ def car_fg_mask():
 F={}
 F['F1']=put('baba_doc_brown',load(EX+'/famC_00.png'),1250,1100,1.0,kind='family',tid='F1',label='Baba (Doc Brown)')
 F['F2']=put('mimi_hoverboard',load(EX+'/mimi_a.png'),3150,1046,1.05,hpx=112,kind='family',tid='F2',label='Mimi on hoverboard to TRON',shadow=False)
-# Jeff & Meagan seated in PeopleMover: fixed pixel heights, tops anchored
-jf=load(EX+'/jeff_a.png'); mf=load(EX+'/famB_01.png')
-F['F3']=put('jeff_peoplemover',jf,3106,1464,kind='family',tid='F3',label='Jeff (PeopleMover)',hpx=104,shadow=False,anchor='top')
-F['F4']=put('meagan_peoplemover',mf,3168,1466,kind='family',tid='F4',label='Meagan (PeopleMover)',hpx=98,shadow=False,anchor='top')
-restore.append(car_fg_mask())
+# Jeff & Meagan standing on dry Tomorrowland plaza pavement (PeopleMover left empty)
+F['F3']=put('jeff_tomorrowland',load(EX+'/jeff_standing_v1.png'),2535,1740,1.05,kind='family',tid='F3',label='Jeff')
+F['F4']=put('meagan_tomorrowland',load(EX+'/famA_03.png'),2615,1748,0.89,kind='family',tid='F4',label='Meagan')
 F['F5']=put('hannah',load(EX+'/pmh_01.png'),1560,1860,0.98,kind='family',tid='F5',label='Hannah')
 put('princess_parade',load(EX+'/pr_00.png'),1560+330,1872,0.98,kind='special',label='Princess parade')
 F['F6']=put('alex',load(EX+'/famS_alex.png'),900,1760,0.82,kind='family',tid='F6',label='Alex')
@@ -61,8 +59,8 @@ F['F7']=put('joey',load(EX+'/famS_joey.png'),560,1960,1.05,kind='family',tid='F7
 F['F8']=put('jon',load(EX+'/famS_jon.png'),720,1975,1.05,kind='family',tid='F8',label='Jon')
 F['F9']=put('pretzel',load(EX+'/famS_pretzel.png'),640,2060,0.35,kind='family',tid='F9',label='Pretzel')
 # Ffej cameo + OFF box
-ff=put('ffej_evil_jeff',load(EX+'/ffej_a.png'),1875,1395,kind='cameo',tid='E1',label='Ffej (Evil Jeff engineer)',hpx=134)
-put('off_control_box',load(WD+'/off_box11.png'),1815,1393,kind='prop',hpx=87)
+ff=put('ffej_evil_jeff',load(EX+'/ffej_a.png'),1875,1380,kind='cameo',tid='E1',label='Ffej (Evil Jeff engineer)',hpx=134)
+put('off_control_box',load(WD+'/off_box11.png'),1815,1378,kind='prop',hpx=87)
 
 # ---------- BONUS ITEMS ----------
 BON='/workspace/wb-tomorrowland-work/kits/epcot-sprite-kit/sprites/bonus/'
@@ -108,6 +106,7 @@ RIDERS=[
  ('ride_09',3432,1648,72,False,[]),
  ('ride_04',3486,1652,74,True, []),
 ]
+RIDERS=[]  # all PeopleMover riders removed
 for n,x,y,h,fl,polys in RIDERS:
     put(n,load(EX+f'/{n}.png'),x,y,kind='rider',hpx=h,flip=fl,shadow=False)
 
@@ -136,6 +135,7 @@ PM_CLIPS=[
       region=[(2110,1000),(2250,1000),(2250,1140),(2110,1140)], fg=[]),
 ]
 PM_MASKS=[]
+PM_CLIPS=[]  # no PeopleMover riders to clip
 for c in PM_CLIPS:
     allow=poly_mask(c['allow']); region=poly_mask([c['region']])
     m=((region>0)&(allow==0)).astype(np.uint8)*255
@@ -147,10 +147,10 @@ BTTF=[]
 def bttf(name,x,y,ratio,flip=False,hpx=None):
     p=put(name,load(EX+f'/{name}.png'),x,y,ratio,flip=flip,kind='easter',hpx=hpx,shadow=False)
     BTTF.append(p); return p
-_st_y=1600
-bttf('bttf_strickland',252,_st_y,0.80)
+_st_y=1610
+bttf('bttf_strickland',202,_st_y,0.78)
 bttf('bttf_marty_1985',560,1450,0.92)
-bttf('bttf_marty_2015',2070,1640,0.92)
+bttf('bttf_marty_2015',2095,1640,0.92)
 bttf('bttf_marty_1885',2990,2010,0.92)
 bttf('bttf_biff',1080,1880,1.05)
 
@@ -174,7 +174,33 @@ def _walkm(o):
         for v in o: _walkm(v)
 _walkm(_json.load(open('/workspace/wb-tomorrowland-work/kits/epcot-sprite-kit/manifest.json')))
 # crouching/kneeling sprites: scale by the crouching body, 0.62-0.70x standing adult
-for _b,_r in {'crowd_pack2_25_boy_orange_polo_tying_shoe_crouch_side':0.64,'dyn_man_kneeling_tying_shoe_3q_back':0.68,'crowd_new_man_navy_hoodie_tying_sneaker':0.68}.items(): hr[_b]=_r
+for _b,_r in {
+    'crowd_pack2_25_boy_orange_polo_tying_shoe_crouch_side':0.46,
+    'dyn_man_kneeling_tying_shoe_3q_back':0.64,
+    'crowd_new_man_navy_hoodie_tying_sneaker':0.64,
+    'crowd_pack2_27_toddler_balloon_string_waddle_side':0.72,
+    'girl_pink_cotton_candy':0.58,
+    'crowd_new_boy_mickey_ears_pointing':0.62,
+    'crowd_new_girl_overalls_plush_back':0.60,
+    'boy_red_balloon':0.66,
+    'boy_red_cap_pretzel':0.62,
+    'crowd_pack2_20_girl_yellow_tee_denim_skirt_twirl_side':0.60,
+    'crowd_pack2_26_girl_green_tee_pigtails_teddy_bear_3q_back':0.60,
+    'crowd_pack2_17_boy_green_striped_pinwheel_skip_side':0.60,
+    'crowd_pack2_18_girl_red_overalls_sunhat_pointing_up_3q':0.60,
+    'crowd_pack2_19_boy_blue_jersey_turkey_leg_3q':0.62,
+    'crowd_pack2_21_boy_explorer_hat_binoculars_3q':0.58,
+    'crowd_pack2_22_girl_teal_dress_lollipop_walk_side':0.58,
+    'crowd_pack2_28_kid_mustard_raincoat_boots_splash_3q':0.58,
+    'crowd_pack2_29_boy_charcoal_tee_sunglasses_walk_3q':0.62,
+    'crowd_pack2_30_girl_coral_sundress_churro_side':0.60,
+    'crowd_pack2_31_two_kids_racing_side':0.62,
+    'crowd_new_boy_mustard_airplane_arms':0.60,
+    'crowd_new_girl_teal_windbreaker_cotton_candy':0.60,
+    'crowd_new_girl_yellow_sundress_bubbles':0.58,
+    'dyn_boy_climbing_steps_3q_side':0.62,
+    'dyn_girl_running_left_chasing_hat':0.60,
+}.items(): hr[_b]=_r
 # sprite record: name, im, ratio, cap, natural, base
 SPR={}
 for f in sorted(glob.glob(NAT+'*.png')):
@@ -206,8 +232,8 @@ def feet_ok(x,y,hw):
     return True
 def boxes_overlap(a,b,m=0):
     return not (a[2]+m<=b[0] or b[2]+m<=a[0] or a[3]+m<=b[1] or b[3]+m<=a[1])
-NCROWD=int(os.environ.get('NCROWD','262'))
-MIN_SAME_DIST=int(os.environ.get('MSD','950'))
+NCROWD=int(os.environ.get('NCROWD','152'))
+MIN_SAME_DIST=int(os.environ.get('MSD','750'))
 OV=float(os.environ.get('OV','0.16'))
 MIX_FRAC=0.26
 ys,xs=np.nonzero(walk)

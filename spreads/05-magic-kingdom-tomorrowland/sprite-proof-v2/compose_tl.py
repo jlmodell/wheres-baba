@@ -297,6 +297,79 @@ def _swap_sprite(p,path):
     p['im']=cv2.resize(im,(max(4,int(round(im.shape[1]*sc))),h),interpolation=cv2.INTER_AREA)
 _swap_sprite(F['F7'],EX+'/famS_joey_v3.png')
 _swap_sprite(F['F8'],EX+'/famS_jon_v2.png')
+# ---------- FOLLOWUP_13_FIXES_START ----------
+def _rescale(p, new_h):
+    im = p['im']
+    sc = new_h / im.shape[0]
+    p['im'] = cv2.resize(im, (max(4, int(round(im.shape[1] * sc))), int(round(new_h))), interpolation=cv2.INTER_AREA)
+
+def _rescale_from_src(p, new_h):
+    nm = p['name']
+    src_im = SPR[nm]['im'] if nm in SPR else None
+    if src_im is None or new_h <= p['im'].shape[0]:
+        _rescale(p, new_h); return
+    sc = new_h / src_im.shape[0]
+    s = cv2.resize(src_im, (max(4, int(round(src_im.shape[1] * sc))), int(round(new_h))), interpolation=cv2.INTER_AREA)
+    t0 = cv2.resize(src_im, (p['im'].shape[1], p['im'].shape[0]), interpolation=cv2.INTER_AREA)
+    d_norm = np.abs(t0.astype(np.int16) - p['im'].astype(np.int16)).mean()
+    d_flip = np.abs(t0[:,::-1].astype(np.int16) - p['im'].astype(np.int16)).mean()
+    if d_flip < d_norm:
+        s = np.ascontiguousarray(s[:,::-1])
+    p['im'] = s
+
+# Removals (Fixes #1, #2, #3, #4, #12)
+_REMOVE_EXACT = {
+    ('nat_crowd_pack2_63_grandpa_red_striped_shirt_laughing_3q', 1189, 1675),
+    ('nat_crowd_pack2_35_college_guy_navy_varsity_pin_lanyard_3q', 1276, 1751),
+    ('nat_crowd_pack2_24_teen_girl_cream_sweater_guidebook_walk_3q', 1169, 1785),
+    ('nat_crowd_pack2_22_girl_teal_dress_lollipop_walk_side', 1192, 1874),
+    ('nat_crowd_pack2_61_man_brown_rain_jacket_fedora_pocket_watch_3q', 2238, 1897),
+    ('nat_crowd_pack2_03_dad_denim_adjusting_kid_cap_crouch_side', 2486, 1905),
+    ('nat_crowd_new_man_navy_hoodie_tying_sneaker', 214, 1963),
+    ('nat_crowd_new_boy_mickey_ears_pointing', 310, 2019),
+    ('nat_crowd_pack2_36_young_woman_rust_jumpsuit_phone_photo_side', 98, 1429),
+    ('nat_crowd_new_tourist_hawaiian_camera', 1738, 1305),
+}
+placed[:] = [p for p in placed if (p['name'], p['x'], p['y']) not in _REMOVE_EXACT]
+
+for p in placed:
+    key = (p['name'], p['x'], p['y'])
+    # Fix #1: move explorer binoculars boy cleanly to open pavement right of Palm #1
+    if key == ('nat_crowd_pack2_21_boy_explorer_hat_binoculars_3q', 1339, 1866):
+        p['x'], p['y'] = 1392, 1882
+    # Fix #2: nudge Palm #2 neighbors cleanly off fronds/planter
+    elif key == ('nat_crowd_new_guy_red_varsity_headphones', 2164, 1846):
+        p['x'], p['y'] = 2142, 1846
+    elif key == ('nat_crowd_new_senior_couple_windbreakers_map', 2375, 1898):
+        p['x'], p['y'] = 2490, 1885
+    # Fix #5: move old plaid-shirt camera guy down onto dry walking path + match depth scale
+    elif key == ('nat_crowd_pack2_06_grandpa_plaid_suspenders_camera_side', 3344, 1342):
+        p['x'], p['y'] = 2700, 1755
+        _rescale_from_src(p, int(round(adult_h(1755) * 0.96)))
+    # Fix #6: move coral-sundress churro girl off pillar onto dry tan walkway + match depth scale
+    elif key == ('nat_crowd_pack2_30_girl_coral_sundress_churro_side', 2819, 1727):
+        p['x'], p['y'] = 3050, 1985
+        _rescale_from_src(p, int(round(adult_h(1985) * 0.58)))
+    # Fix #7: nudge Marty McFly 2015 cleanly off water-feature rim onto dry plaza pavement
+    elif p['name'] == 'bttf_marty_2015':
+        p['x'], p['y'] = 2138, 1644
+    # Fix #8: scale down green-plaid beanie mug guy
+    elif key == ('nat_crowd_pack2_41_guy_green_flannel_beanie_coffee_walk_side', 922, 1547):
+        _rescale_from_src(p, 118)
+    # Fix #9: scale up teal-windbreaker cotton-candy girl
+    elif key == ('nat_crowd_new_girl_teal_windbreaker_cotton_candy', 979, 2149):
+        _rescale_from_src(p, 156)
+    # Fix #10: scale down red-hoodie scooter boy
+    elif key == ('nat_crowd_pack2_23_teen_boy_red_hoodie_scooter_side', 1463, 2147):
+        _rescale_from_src(p, 132)
+    # Fix #11: swap 5 princesses to Wreck-It Ralph comfy princesses + Rapunzel
+    elif p['name'] == 'princess_parade':
+        _swap_sprite(p, EX + '/pr_comfy_v1.png')
+    # Fix #13: nudge blue-shirt churro vendor left away from curved white wall
+    elif key == ('nat_crowd_pack2_49_churro_vendor_tan_apron_visored_cap_3q', 1571, 1138):
+        p['x'], p['y'] = 1536, 1138
+# ---------- FOLLOWUP_13_FIXES_END ----------
+
 # ---------- RENDER ----------
 canvas=bg.copy()
 for p in sorted(placed,key=lambda p:p['y']):
@@ -318,9 +391,11 @@ for m in restore:
 # Pixel-tight occluder masks traced on tomorrowland_blank_bg_4k.png (globe + blue band +
 # collar + pole + base). Any sprite whose feet are above the lamp base bottom stands
 # behind the lamp, so the lamp's background pixels are restored on top of it.
-LAMP_OCCLUDERS=[  # (mask file, lamp_base_y = bottom of the lamp base)
+LAMP_OCCLUDERS=[  # (mask file, base_y = bottom of the lamp base or palm trunk)
     ('lamp_occ_br.png',2160),
     ('lamp_occ_bl.png',2143),
+    ('palm_occ_1.png',1965),
+    ('palm_occ_2.png',2000),
 ]
 LAMP_MASKS={fn:cv2.imread(WD+'/'+fn,0) for fn,_ in LAMP_OCCLUDERS}
 for fn,lamp_base_y in LAMP_OCCLUDERS:

@@ -1185,9 +1185,9 @@
     "status": "draft",
     "width": 3840,
     "height": 2160,
-    "full": "/spreads/epcot-world-nature/full-j7v32yo.webp",
-    "mid": "/spreads/epcot-world-nature/mid-j7v32yo.webp",
-    "thumb": "/spreads/epcot-world-nature/thumb-j7v32yo.webp",
+    "full": "/spreads/epcot-world-nature/full-g1p52yo.webp",
+    "mid": "/spreads/epcot-world-nature/mid-g1p52yo.webp",
+    "thumb": "/spreads/epcot-world-nature/thumb-g1p52yo.webp",
     "targets": [
       {
         "id": "F1",
@@ -1195,10 +1195,10 @@
         "name": "Baba",
         "hint": null,
         "box": [
-          442,
-          1416,
-          498,
-          1560
+          532,
+          1430,
+          588,
+          1575
         ],
         "art": "/cast/F1.webp"
       },
@@ -1208,10 +1208,10 @@
         "name": "Mimi",
         "hint": null,
         "box": [
-          1097,
-          1511,
-          1144,
-          1660
+          943,
+          1465,
+          988,
+          1610
         ],
         "art": "/cast/F2.webp"
       },
@@ -1234,10 +1234,10 @@
         "name": "Meagan",
         "hint": null,
         "box": [
-          2781,
-          1671,
-          2839,
-          1820
+          1188,
+          1530,
+          1242,
+          1670
         ],
         "art": "/cast/F4.webp"
       },
@@ -1247,10 +1247,10 @@
         "name": "Hannah",
         "hint": null,
         "box": [
-          2918,
-          1712,
-          2963,
-          1860
+          2868,
+          1717,
+          2913,
+          1865
         ],
         "art": "/cast/F5.webp"
       },
@@ -1273,10 +1273,10 @@
         "name": "Joey",
         "hint": null,
         "box": [
-          606,
-          1656,
-          675,
-          1830
+          632,
+          1661,
+          718,
+          1835
         ],
         "art": "/cast/F7.webp"
       },
@@ -1286,9 +1286,9 @@
         "name": "Jon",
         "hint": null,
         "box": [
-          766,
+          797,
           1670,
-          834,
+          854,
           1845
         ],
         "art": "/cast/F8.webp"
@@ -1299,9 +1299,9 @@
         "name": "Pretzel",
         "hint": null,
         "box": [
-          707,
+          722,
           1803,
-          744,
+          778,
           1865
         ],
         "art": "/cast/F9.webp"
@@ -1338,10 +1338,10 @@
         "name": "Dance shoes & compact",
         "hint": null,
         "box": [
-          326,
-          1469,
-          375,
-          1500
+          516,
+          1459,
+          565,
+          1490
         ],
         "art": "/cast/B3.webp"
       },
@@ -1351,10 +1351,10 @@
         "name": "Mimi's mini vacuum",
         "hint": null,
         "box": [
-          1196,
-          1567,
-          1225,
-          1600
+          1021,
+          1518,
+          1050,
+          1550
         ],
         "art": "/cast/B4.webp"
       },
@@ -1364,10 +1364,10 @@
         "name": "Baba's AirPods",
         "hint": null,
         "box": [
-          547,
-          1609,
-          573,
-          1640
+          552,
+          1614,
+          578,
+          1645
         ],
         "art": "/cast/B5.webp"
       },
@@ -1377,10 +1377,10 @@
         "name": "Pizza slice 1",
         "hint": null,
         "box": [
-          1148,
-          1655,
-          1172,
-          1690
+          1108,
+          1709,
+          1133,
+          1745
         ],
         "art": "/cast/B6.webp"
       },
@@ -1390,10 +1390,10 @@
         "name": "Pizza slice 2",
         "hint": null,
         "box": [
-          2997,
-          1841,
-          3024,
-          1880
+          2962,
+          1831,
+          2989,
+          1870
         ],
         "art": "/cast/B6.webp"
       },
@@ -1403,10 +1403,10 @@
         "name": "Pizza slice 3",
         "hint": null,
         "box": [
-          3089,
-          1562,
-          3112,
-          1595
+          2894,
+          1523,
+          2916,
+          1555
         ],
         "art": "/cast/B6.webp"
       }
